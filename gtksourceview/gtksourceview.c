@@ -1646,6 +1646,24 @@ gtk_source_view_dispose (GObject *object)
 	GtkSourceViewPrivate *priv = gtk_source_view_get_instance_private (view);
 	GtkSourceCompletion *completion = NULL;
 
+	g_signal_handlers_disconnect_by_func (view, gtk_source_view_adj_property_changed, NULL);
+
+	if (priv->vadj != NULL)
+	{
+		g_signal_handlers_disconnect_by_func (priv->vadj,
+		                                      gtk_source_view_adjustment_changed,
+		                                      view);
+		g_clear_object (&priv->vadj);
+	}
+
+	if (priv->hadj != NULL)
+	{
+		g_signal_handlers_disconnect_by_func (priv->hadj,
+		                                      gtk_source_view_adjustment_changed,
+		                                      view);
+		g_clear_object (&priv->hadj);
+	}
+
 	priv->im_commit_text[0] = 0;
 	priv->im_commit_len = 0;
 
