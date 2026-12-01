@@ -1680,6 +1680,8 @@ gtk_source_map_css_changed (GtkWidget         *widget,
                             GtkCssStyleChange *change)
 {
 	GtkSourceMapPrivate *priv = gtk_source_map_get_instance_private (GTK_SOURCE_MAP (widget));
+	PangoContext *rtl_context;
+	PangoContext *ltr_context;
 
 	g_assert (GTK_IS_WIDGET (widget));
 
@@ -1691,22 +1693,15 @@ gtk_source_map_css_changed (GtkWidget         *widget,
 	priv->slider_min_height = -1;
 	priv->slider_allocated = FALSE;
 
-#if GTK_CHECK_VERSION(4,3,1)
-	{
-		PangoContext *rtl_context;
-		PangoContext *ltr_context;
+	/* Ensure rounding so that BuilderBlocks aligns properly within
+	 * rounding errors between glyphs.
+	 */
 
-		/* Ensure rounding so that BuilderBlocks aligns properly within
-		 * rounding errors between glyphs.
-		 */
+	rtl_context = gtk_text_view_get_rtl_context (GTK_TEXT_VIEW (widget));
+	ltr_context = gtk_text_view_get_ltr_context (GTK_TEXT_VIEW (widget));
 
-		rtl_context = gtk_text_view_get_rtl_context (GTK_TEXT_VIEW (widget));
-		ltr_context = gtk_text_view_get_ltr_context (GTK_TEXT_VIEW (widget));
-
-		pango_context_set_round_glyph_positions (rtl_context, TRUE);
-		pango_context_set_round_glyph_positions (ltr_context, TRUE);
-	}
-#endif
+	pango_context_set_round_glyph_positions (rtl_context, TRUE);
+	pango_context_set_round_glyph_positions (ltr_context, TRUE);
 }
 
 static void
