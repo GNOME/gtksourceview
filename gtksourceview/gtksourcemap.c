@@ -1034,30 +1034,6 @@ gtk_source_map_measure (GtkWidget      *widget,
 	}
 }
 
-/*
- * This scrolls using buffer coordinates.
- * Translate your event location to a buffer coordinate before
- * calling this function.
- */
-static void
-scroll_to_child_point (GtkSourceMap *map,
-                       double        x,
-                       double        y)
-{
-	GtkSourceMapPrivate *priv;
-
-	priv = gtk_source_map_get_instance_private (map);
-
-	if (priv->view != NULL)
-	{
-		GtkTextIter iter;
-
-		gtk_text_view_get_iter_at_location (GTK_TEXT_VIEW (map), &iter, x, y);
-		_gtk_source_view_jump_to_iter (GTK_TEXT_VIEW (priv->view), &iter,
-		                               0.0, TRUE, 1.0, 0.5);
-	}
-}
-
 static gboolean
 scale_margin (GBinding     *binding,
               const GValue *source_value,
@@ -1066,7 +1042,9 @@ scale_margin (GBinding     *binding,
 {
 	int source_value_int = g_value_get_int (source_value);
 	int scaled_margin = source_value_int / 4.35;
+
 	g_value_set_int (target_value, scaled_margin);
+
 	return TRUE;
 }
 
@@ -1424,14 +1402,20 @@ gtk_source_map_drag_update (GtkSourceMap   *map,
                             GtkGestureDrag *drag)
 {
 	GtkSourceMapPrivate *priv = gtk_source_map_get_instance_private (map);
+	GtkAdjustment *vadj;
 	double yratio;
 	double begin_x;
 	double begin_y;
 	double pointer_y;
-	int ignored;
-	int real_height;
-	int height;
+	double lower;
+	double range;
+	int slider_height;
 	int widget_height;
+
+	if (priv->view == NULL)
+	{
+		return;
+	}
 
 	if (!priv->reached_drag_threshold && ABS (y) < DRAG_THRESHOLD)
 	{
@@ -1463,18 +1447,16 @@ gtk_source_map_drag_update (GtkSourceMap   *map,
 	}
 
 	gtk_source_map_stop_edge_scroll (map);
-	y = ceil (pointer_y);
 
-	GTK_WIDGET_CLASS (gtk_source_map_parent_class)->measure (GTK_WIDGET (map),
-	                                                         GTK_ORIENTATION_VERTICAL,
-	                                                         gtk_widget_get_width (GTK_WIDGET (map)),
-	                                                         &ignored, &real_height, &ignored, &ignored);
+	slider_height = priv->slider_area.height;
+	yratio = (pointer_y - priv->slider_y_shift) / MAX (1, widget_height - slider_height);
 
-	height = MIN (real_height, widget_height) - gtk_text_view_get_bottom_margin (GTK_TEXT_VIEW (map));
-
-	yratio = (y - priv->slider_y_shift) / (double)height;
-
-	scroll_to_child_point (map, 0, real_height * yratio);
+	vadj = gtk_scrollable_get_vadjustment (GTK_SCROLLABLE (priv->view));
+	lower = gtk_adjustment_get_lower (vadj);
+	range = MAX (0.0, gtk_adjustment_get_upper (vadj)
+	                  - lower
+	                  - gtk_adjustment_get_page_size (vadj));
+	gtk_adjustment_set_value (vadj, lower + CLAMP (yratio, 0.0, 1.0) * range);
 }
 
 static void
