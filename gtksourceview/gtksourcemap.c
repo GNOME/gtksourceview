@@ -1059,10 +1059,10 @@ scroll_to_child_point (GtkSourceMap *map,
 }
 
 static gboolean
-scale_margin (GBinding *binding,
-		const GValue *source_value,
-		GValue *target_value,
-		gpointer user_data)
+scale_margin (GBinding     *binding,
+              const GValue *source_value,
+              GValue       *target_value,
+              gpointer      user_data)
 {
 	int source_value_int = g_value_get_int (source_value);
 	int scaled_margin = source_value_int / 4.35;
