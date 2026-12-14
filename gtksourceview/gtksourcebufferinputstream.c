@@ -40,10 +40,10 @@ struct _GtkSourceBufferInputStream
 
 	GtkTextBuffer *buffer;
 	GtkTextMark *pos;
-	gint bytes_partial;
 
 	GtkSourceNewlineType newline_type;
 
+	guint partial_line : 1;
 	guint newline_added : 1;
 	guint is_initialized : 1;
 	guint add_trailing_newline : 1;
@@ -140,13 +140,7 @@ read_line (GtkSourceBufferInputStream *stream,
 
 	buf = gtk_text_iter_get_slice (&start, &end);
 
-	/* the bytes of a line includes also the newline, so with the
-	   offsets we remove the newline and we add the new newline size */
-	bytes = gtk_text_iter_get_bytes_in_line (&start) - stream->bytes_partial;
-
-	/* bytes_in_line includes the newlines, so we remove that assuming that
-	   they are single byte characters */
-	bytes -= gtk_text_iter_get_offset (&next) - gtk_text_iter_get_offset (&end);
+	bytes = gtk_text_iter_get_line_index (&end) - gtk_text_iter_get_line_index (&start);
 	is_last = gtk_text_iter_is_end (&end);
 
 	/* bytes_to_write contains the amount of bytes we would like to write.
@@ -200,7 +194,7 @@ read_line (GtkSourceBufferInputStream *stream,
 
 		/* Note: offset is one past what we wrote */
 		gtk_text_iter_forward_chars (&start, char_offset);
-		stream->bytes_partial += written;
+		stream->partial_line = TRUE;
 		read = written;
 	}
 	else
@@ -215,7 +209,7 @@ read_line (GtkSourceBufferInputStream *stream,
 		}
 
 		start = next;
-		stream->bytes_partial = 0;
+		stream->partial_line = FALSE;
 		read = bytes_to_write;
 	}
 
@@ -277,7 +271,7 @@ _gtk_source_buffer_input_stream_read (GInputStream  *input_stream,
 		n = read_line (stream, (gchar *)buffer + read, space_left);
 		read += n;
 		space_left -= n;
-	} while (space_left > 0 && n != 0 && stream->bytes_partial == 0);
+	} while (space_left > 0 && n != 0 && !stream->partial_line);
 
 	/* Make sure that non-empty files are always terminated with \n (see bug #95676).
 	 * Note that we strip the trailing \n when loading the file */

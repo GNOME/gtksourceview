@@ -59,42 +59,23 @@ struct _SaverTestData
 
 static GMainLoop *main_loop;
 
-static const gchar *
-read_file (GFile *location)
-{
-	/* TODO use g_file_load_contents() */
-	GError *error = NULL;
-	static gchar buffer[4096];
-	gsize read;
-
-	GInputStream *stream = G_INPUT_STREAM (g_file_read (location, NULL, &error));
-
-	g_assert_no_error (error);
-
-	g_input_stream_read_all (stream, buffer, sizeof (buffer) - 1, &read, NULL, &error);
-	g_assert_no_error (error);
-
-	buffer[read] = '\0';
-
-	g_input_stream_close (stream, NULL, NULL);
-
-	g_object_unref (stream);
-
-	return buffer;
-}
-
 static void
 save_file_cb (GtkSourceFileSaver *saver,
-	      GAsyncResult       *result,
-	      SaverTestData      *data)
+              GAsyncResult       *result,
+              SaverTestData      *data)
 {
 	GError *error = NULL;
+	char *contents = NULL;
+	gsize length;
 
 	gtk_source_file_saver_save_finish (saver, result, &error);
-
 	g_assert_no_error (error);
 
-	g_assert_cmpstr (data->expected_file_contents, ==, read_file (data->location));
+	g_file_load_contents (data->location, NULL, &contents, &length, NULL, &error);
+	g_assert_no_error (error);
+	g_assert_cmpmem (contents, length,
+	                 data->expected_file_contents, strlen (data->expected_file_contents));
+	g_free (contents);
 
 	if (data->saved_callback != NULL)
 	{
@@ -229,6 +210,9 @@ static NewLineTestData newline_test_data[] = {
 	{GTK_SOURCE_NEWLINE_TYPE_LF, "\rhello\rworld\r", "\nhello\nworld\n\n"},
 	{GTK_SOURCE_NEWLINE_TYPE_LF, "\nhello\r\nworld", "\nhello\nworld\n"},
 	{GTK_SOURCE_NEWLINE_TYPE_LF, "\nhello\r\nworld\r", "\nhello\nworld\n\n"},
+
+	{GTK_SOURCE_NEWLINE_TYPE_LF, "a\xe2\x80\xa9" "b\n", "a\nb\n\n"},
+	{GTK_SOURCE_NEWLINE_TYPE_CR_LF, "\xc3\xa9\xe2\x80\xa9" "b", "\xc3\xa9\r\nb\r\n"},
 
 	{GTK_SOURCE_NEWLINE_TYPE_CR_LF, "\nhello\nworld", "\r\nhello\r\nworld\r\n"},
 	{GTK_SOURCE_NEWLINE_TYPE_CR_LF, "\nhello\nworld\n", "\r\nhello\r\nworld\r\n\r\n"},
