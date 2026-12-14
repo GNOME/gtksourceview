@@ -135,6 +135,13 @@ test_consecutive_multibyte_big_read (void)
 	test_consecutive_read ("hello\nhello\xe6\x96\x87\nworld\n", "hello\nhello\xe6\x96\x87\nworld\n\n", GTK_SOURCE_NEWLINE_TYPE_LF, 200);
 }
 
+static void
+test_partial_paragraph_separator (void)
+{
+	test_consecutive_read ("hello\xc3\xa9x\xe2\x80\xa9" "b\n", "hello\xc3\xa9x\nb\n\n",
+	                       GTK_SOURCE_NEWLINE_TYPE_LF, 6);
+}
+
 gint
 main (gint   argc,
       gchar *argv[])
@@ -149,6 +156,7 @@ main (gint   argc,
 
 	g_test_add_func ("/buffer-input-stream/consecutive_multibyte_cut", test_consecutive_multibyte_cut);
 	g_test_add_func ("/buffer-input-stream/consecutive_multibyte_big_read", test_consecutive_multibyte_big_read);
+	g_test_add_func ("/buffer-input-stream/partial_paragraph_separator", test_partial_paragraph_separator);
 
 	return g_test_run ();
 }
