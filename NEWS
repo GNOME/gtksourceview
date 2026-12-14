@@ -1,3 +1,30 @@
+News in 5.22.1, 2026-12-14
+--------------------------
+
+This is a stable release for GNOME 51.
+
+ * Save UTF-8 paragraph separators without writing stray bytes
+ * Handle CRLF split across reads when loading UTF-16 files
+ * Handle embedded NULs when detecting UTF-8 and preserve valid text
+   between invalid bytes
+ * Validate encoding converters before loading or replacing files
+ * Check stream read sizes and handle successful aligned allocations
+   even when the allocator leaves errno set
+ * Fix highlighting for languages with empty main contexts
+ * Fix current-line highlighting when the cursor moves or the window
+   changes active state
+ * Measure line numbers using the gutter renderer's font
+ * Keep GtkSourceMap in sync when the view's scroll adjustment changes
+ * Release scroll adjustments and completion resources during teardown
+ * Keep the selected completion row visible in clipped popovers
+ * Fix Backspace at snippet boundaries, avoid deleting detached snippet
+   marks, and keep snippet tooltips in sync
+ * Preserve fractional tab widths and right-margin placement
+ * Fix counted Vim motions and preserve macOS word navigation
+ * Fix GdkRGBA color drops
+ * Fix MSVC builds and MSYS2 subproject linking
+ * Translation updates, including a new Māori translation
+
 News in 5.22.0, 2026-09-18
 --------------------------
 
