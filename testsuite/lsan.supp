@@ -4,6 +4,9 @@ leak:fc_thread_func
 leak:ensure_families
 leak:ensure_languages
 
+# GTK 4.25.2 leaks GFile references while parsing CSS image URLs.
+leak:gtk_css_image_url_parse
+
 # Appears to be libxml issue currently and does not occur with 2.12.10
 leak:xmlText*
 leak:xmlReader*
