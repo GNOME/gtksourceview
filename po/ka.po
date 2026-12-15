@@ -1,22 +1,22 @@
 # Georgian translation for gtksourceview.
 # Copyright (C) 2022 gtksourceview authors
 # This file is distributed under the same license as the gtksourceview package.
-# Ekaterine Papava <papava.e@gtu.ge>, 2022-2025.
+# Ekaterine Papava <papava.e@gtu.ge>, 2022-2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: \n"
+"Project-Id-Version: gtksourceview main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gtksourceview/issues\n"
-"POT-Creation-Date: 2025-02-13 02:30+0000\n"
-"PO-Revision-Date: 2025-02-23 07:45+0100\n"
+"POT-Creation-Date: 2026-12-14 09:25+0000\n"
+"PO-Revision-Date: 2026-12-15 07:24+0100\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
-"Language-Team: \n"
+"Language-Team: Georgian <(nothing)>\n"
 "Language: ka\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.10\n"
 
 #. (itstool) path: abnf.lang/language@_section
 #. (itstool) path: actionscript.lang/language@_section
@@ -403,30 +403,40 @@ msgstr "ფრაგმენტები"
 msgid "Document Words"
 msgstr "დოკუმენტის სიტყვები"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:920
+#: gtksourceview/gtksourcebufferoutputstream.c:648
+#: gtksourceview/gtksourcefileloader.c:301
+#: gtksourceview/gtksourcefileloader.c:678
+#: gtksourceview/gtksourcefileloader.c:707
+#: gtksourceview/gtksourcefileloader.c:720
+#: gtksourceview/gtksourcefileloader.c:730
+#: gtksourceview/gtksourcefileloader.c:1384
+msgid "File too big."
+msgstr "ფაილი .ძალიან დიდია."
+
+#: gtksourceview/gtksourcebufferoutputstream.c:992
 msgid "Invalid byte sequence in conversion input"
 msgstr "შეტანილ ტექსტში ბაიტების მიმდევრობა მცდარია"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:926
+#: gtksourceview/gtksourcebufferoutputstream.c:998
 #, c-format
 msgid "Error during conversion: %s"
 msgstr "გარდაქმნის შეცდომა: %s"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1019
+#: gtksourceview/gtksourcebufferoutputstream.c:1092
 #, c-format
 msgid "Conversion from character set “%s” to “UTF-8” is not supported"
 msgstr "%s-დან UTF-8-ზე გარდაქმნა მხარდაუჭერელია"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1025
+#: gtksourceview/gtksourcebufferoutputstream.c:1098
 #, c-format
 msgid "Could not open converter from “%s” to “UTF-8”"
 msgstr "%s-დან UTF-8-ზე გარდაქმნის შეცდომა"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1085
+#: gtksourceview/gtksourcebufferoutputstream.c:1138
 msgid "Invalid object, not initialized"
 msgstr "ობიექტი არასწორია. ინიციალიზებული არაა"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1287
+#: gtksourceview/gtksourcebufferoutputstream.c:1394
 #, c-format
 msgid "Incomplete UTF-8 sequence in input"
 msgstr "შეყვანილია UTF-8-ის არასწორი მიმდევრობა"
@@ -445,7 +455,7 @@ msgstr "_დეტალები"
 #. * named sub-patterns with the same name or if resulting regex is
 #. * too long. In this case fixing lang file helps (e.g. renaming
 #. * subpatterns, making huge keywords use bigger prefixes, etc.)
-#: gtksourceview/gtksourcecontextengine.c:3128
+#: gtksourceview/gtksourcecontextengine.c:3524
 #, c-format
 msgid ""
 "Cannot create a regex for all the transitions, the syntax highlighting "
@@ -456,7 +466,7 @@ msgstr ""
 "გამოკვეთის პროცესი ჩვეულებრივზე ნელი იქნება.\n"
 "შეცდომა: %s"
 
-#: gtksourceview/gtksourcecontextengine.c:4462
+#: gtksourceview/gtksourcecontextengine.c:5033
 msgid ""
 "Highlighting a single line took too much time, syntax highlighting will be "
 "disabled"
@@ -464,19 +474,19 @@ msgstr ""
 "ერთი ხაზის გამოკვეთამ მეტისმეტად დიდი დრო წაიღო. სინტაქსის გამოკვეთა "
 "გაითიშება"
 
-#: gtksourceview/gtksourcecontextengine.c:5712
+#: gtksourceview/gtksourcecontextengine.c:6348
 #, c-format
 msgid "context “%s” cannot contain a \\%%{...@start} command"
 msgstr "\"%s\" კონტექსტი %%{..@start} ბრძანებას არ შეიძლება შეიცავდეს"
 
-#: gtksourceview/gtksourcecontextengine.c:5875
-#: gtksourceview/gtksourcecontextengine.c:5965
+#: gtksourceview/gtksourcecontextengine.c:6531
+#: gtksourceview/gtksourcecontextengine.c:6621
 #, c-format
 msgid "duplicated context id “%s”"
 msgstr "კონტექსტის დუბლირებული ID: %s"
 
-#: gtksourceview/gtksourcecontextengine.c:6079
-#: gtksourceview/gtksourcecontextengine.c:6139
+#: gtksourceview/gtksourcecontextengine.c:6735
+#: gtksourceview/gtksourcecontextengine.c:6797
 #, c-format
 msgid ""
 "style override used with wildcard context reference in language “%s” in ref "
@@ -485,135 +495,139 @@ msgstr ""
 "ენაში \"%s\" მიმართვაში \"%s\" ვაილდკარდის კონტექსტის მიმართვა სტილის "
 "გადაფარვასთან ერთად გამოიყენება"
 
-#: gtksourceview/gtksourcecontextengine.c:6153
+#: gtksourceview/gtksourcecontextengine.c:6811
 #, c-format
 msgid "invalid context reference “%s”"
 msgstr "არასწორი კონტექსტის მიმართვა \"%s\""
 
-#: gtksourceview/gtksourcecontextengine.c:6172
-#: gtksourceview/gtksourcecontextengine.c:6182
+#: gtksourceview/gtksourcecontextengine.c:6830
+#: gtksourceview/gtksourcecontextengine.c:6840
 #, c-format
 msgid "unknown context “%s”"
 msgstr "უცნობი კონტექსტი %s"
 
-#: gtksourceview/gtksourcecontextengine.c:6283
+#: gtksourceview/gtksourcecontextengine.c:6941
 #, c-format
 msgid "Missing main language definition (id = “%s”)."
 msgstr "აკლია მთავარი ენის აღწერა (id = %s)"
 
-#: gtksourceview/gtksourceencoding.c:136 gtksourceview/gtksourceencoding.c:179
-#: gtksourceview/gtksourceencoding.c:181 gtksourceview/gtksourceencoding.c:183
-#: gtksourceview/gtksourceencoding.c:185 gtksourceview/gtksourceencoding.c:187
+#: gtksourceview/gtksourceencoding.c:139 gtksourceview/gtksourceencoding.c:187
 #: gtksourceview/gtksourceencoding.c:189 gtksourceview/gtksourceencoding.c:191
+#: gtksourceview/gtksourceencoding.c:193 gtksourceview/gtksourceencoding.c:195
+#: gtksourceview/gtksourceencoding.c:197 gtksourceview/gtksourceencoding.c:199
 msgid "Unicode"
 msgstr "უნიკოდი"
 
-#: gtksourceview/gtksourceencoding.c:150 gtksourceview/gtksourceencoding.c:174
-#: gtksourceview/gtksourceencoding.c:224 gtksourceview/gtksourceencoding.c:267
+#: gtksourceview/gtksourceencoding.c:153
+msgid "ASCII"
+msgstr "ASCII"
+
+#: gtksourceview/gtksourceencoding.c:156 gtksourceview/gtksourceencoding.c:182
+#: gtksourceview/gtksourceencoding.c:232 gtksourceview/gtksourceencoding.c:275
 msgid "Western"
 msgstr "დასავლური"
 
-#: gtksourceview/gtksourceencoding.c:152 gtksourceview/gtksourceencoding.c:226
-#: gtksourceview/gtksourceencoding.c:263
+#: gtksourceview/gtksourceencoding.c:158 gtksourceview/gtksourceencoding.c:234
+#: gtksourceview/gtksourceencoding.c:271
 msgid "Central European"
 msgstr "ცენტრალურ ევროპული"
 
-#: gtksourceview/gtksourceencoding.c:154
+#: gtksourceview/gtksourceencoding.c:160
 msgid "South European"
 msgstr "სამხრეთ ევროპული"
 
-#: gtksourceview/gtksourceencoding.c:156 gtksourceview/gtksourceencoding.c:170
-#: gtksourceview/gtksourceencoding.c:277
+#: gtksourceview/gtksourceencoding.c:162 gtksourceview/gtksourceencoding.c:178
+#: gtksourceview/gtksourceencoding.c:285
 msgid "Baltic"
 msgstr "ბალტიური"
 
-#: gtksourceview/gtksourceencoding.c:158 gtksourceview/gtksourceencoding.c:228
-#: gtksourceview/gtksourceencoding.c:241 gtksourceview/gtksourceencoding.c:245
-#: gtksourceview/gtksourceencoding.c:247 gtksourceview/gtksourceencoding.c:265
+#: gtksourceview/gtksourceencoding.c:164 gtksourceview/gtksourceencoding.c:236
+#: gtksourceview/gtksourceencoding.c:249 gtksourceview/gtksourceencoding.c:253
+#: gtksourceview/gtksourceencoding.c:255 gtksourceview/gtksourceencoding.c:273
 msgid "Cyrillic"
 msgstr "კირილიცა"
 
-#: gtksourceview/gtksourceencoding.c:160 gtksourceview/gtksourceencoding.c:234
-#: gtksourceview/gtksourceencoding.c:275
+#: gtksourceview/gtksourceencoding.c:166 gtksourceview/gtksourceencoding.c:242
+#: gtksourceview/gtksourceencoding.c:283
 msgid "Arabic"
 msgstr "არაბული"
 
-#: gtksourceview/gtksourceencoding.c:162 gtksourceview/gtksourceencoding.c:269
+#: gtksourceview/gtksourceencoding.c:168 gtksourceview/gtksourceencoding.c:277
 msgid "Greek"
 msgstr "ბერძნული"
 
-#: gtksourceview/gtksourceencoding.c:164
+#: gtksourceview/gtksourceencoding.c:170
 msgid "Hebrew Visual"
 msgstr "ივრით ვიზუალი"
 
-#: gtksourceview/gtksourceencoding.c:166 gtksourceview/gtksourceencoding.c:230
-#: gtksourceview/gtksourceencoding.c:271
+#: gtksourceview/gtksourceencoding.c:172 gtksourceview/gtksourceencoding.c:238
+#: gtksourceview/gtksourceencoding.c:279
 msgid "Turkish"
 msgstr "თურქული"
 
-#: gtksourceview/gtksourceencoding.c:168
+#: gtksourceview/gtksourceencoding.c:174
 msgid "Nordic"
 msgstr "სკანდინავიური"
 
-#: gtksourceview/gtksourceencoding.c:172
-msgid "Celtic"
-msgstr "კელტური"
-
-#: gtksourceview/gtksourceencoding.c:176
-msgid "Romanian"
-msgstr "რუმინული"
-
-#: gtksourceview/gtksourceencoding.c:194
-msgid "Armenian"
-msgstr "სომხური"
-
-#: gtksourceview/gtksourceencoding.c:196 gtksourceview/gtksourceencoding.c:198
-#: gtksourceview/gtksourceencoding.c:212
-msgid "Chinese Traditional"
-msgstr "ჩინური ტრადიციული"
-
-#: gtksourceview/gtksourceencoding.c:200
-msgid "Cyrillic/Russian"
-msgstr "კირილიცა რუსული"
-
-#: gtksourceview/gtksourceencoding.c:203 gtksourceview/gtksourceencoding.c:205
-#: gtksourceview/gtksourceencoding.c:207 gtksourceview/gtksourceencoding.c:237
-#: gtksourceview/gtksourceencoding.c:252
-msgid "Japanese"
-msgstr "იაპონური"
-
-#: gtksourceview/gtksourceencoding.c:210 gtksourceview/gtksourceencoding.c:239
-#: gtksourceview/gtksourceencoding.c:243 gtksourceview/gtksourceencoding.c:258
-msgid "Korean"
-msgstr "კორეული"
-
-#: gtksourceview/gtksourceencoding.c:215 gtksourceview/gtksourceencoding.c:217
-#: gtksourceview/gtksourceencoding.c:219
-msgid "Chinese Simplified"
-msgstr "ჩინური გაადვილებული"
-
-#: gtksourceview/gtksourceencoding.c:221
-msgid "Georgian"
-msgstr "ქართული"
-
-#: gtksourceview/gtksourceencoding.c:232 gtksourceview/gtksourceencoding.c:273
-msgid "Hebrew"
-msgstr "ივრითი"
-
-#: gtksourceview/gtksourceencoding.c:249
-msgid "Cyrillic/Ukrainian"
-msgstr "კირილიცა უკრაინული"
-
-#: gtksourceview/gtksourceencoding.c:254 gtksourceview/gtksourceencoding.c:260
-#: gtksourceview/gtksourceencoding.c:279
-msgid "Vietnamese"
-msgstr "ვიეტნამური"
-
-#: gtksourceview/gtksourceencoding.c:256
+#: gtksourceview/gtksourceencoding.c:176 gtksourceview/gtksourceencoding.c:264
 msgid "Thai"
 msgstr "ტაილანდური"
 
-#: gtksourceview/gtksourceencoding.c:485
+#: gtksourceview/gtksourceencoding.c:180
+msgid "Celtic"
+msgstr "კელტური"
+
+#: gtksourceview/gtksourceencoding.c:184
+msgid "Romanian"
+msgstr "რუმინული"
+
+#: gtksourceview/gtksourceencoding.c:202
+msgid "Armenian"
+msgstr "სომხური"
+
+#: gtksourceview/gtksourceencoding.c:204 gtksourceview/gtksourceencoding.c:206
+#: gtksourceview/gtksourceencoding.c:220
+msgid "Chinese Traditional"
+msgstr "ჩინური ტრადიციული"
+
+#: gtksourceview/gtksourceencoding.c:208
+msgid "Cyrillic/Russian"
+msgstr "კირილიცა რუსული"
+
+#: gtksourceview/gtksourceencoding.c:211 gtksourceview/gtksourceencoding.c:213
+#: gtksourceview/gtksourceencoding.c:215 gtksourceview/gtksourceencoding.c:245
+#: gtksourceview/gtksourceencoding.c:260
+msgid "Japanese"
+msgstr "იაპონური"
+
+#: gtksourceview/gtksourceencoding.c:218 gtksourceview/gtksourceencoding.c:247
+#: gtksourceview/gtksourceencoding.c:251 gtksourceview/gtksourceencoding.c:266
+msgid "Korean"
+msgstr "კორეული"
+
+#: gtksourceview/gtksourceencoding.c:223 gtksourceview/gtksourceencoding.c:225
+#: gtksourceview/gtksourceencoding.c:227
+msgid "Chinese Simplified"
+msgstr "ჩინური გაადვილებული"
+
+#: gtksourceview/gtksourceencoding.c:229
+msgid "Georgian"
+msgstr "ქართული"
+
+#: gtksourceview/gtksourceencoding.c:240 gtksourceview/gtksourceencoding.c:281
+msgid "Hebrew"
+msgstr "ივრითი"
+
+#: gtksourceview/gtksourceencoding.c:257
+msgid "Cyrillic/Ukrainian"
+msgstr "კირილიცა უკრაინული"
+
+#: gtksourceview/gtksourceencoding.c:262 gtksourceview/gtksourceencoding.c:268
+#: gtksourceview/gtksourceencoding.c:287
+msgid "Vietnamese"
+msgstr "ვიეტნამური"
+
+#: gtksourceview/gtksourceencoding.c:506
 msgid "Unknown"
 msgstr "უცნობი"
 
@@ -631,30 +645,34 @@ msgstr "უცნობი"
 #. * for a list of supported encodings.
 #. * Keep the same format: square brackets, single quotes, commas.
 #.
-#: gtksourceview/gtksourceencoding.c:628
+#: gtksourceview/gtksourceencoding.c:649
 msgid "['UTF-8', 'CURRENT', 'ISO-8859-15', 'UTF-16']"
 msgstr "['UTF-8', 'CURRENT', 'ISO-8859-15', 'UTF-16']"
 
-#: gtksourceview/gtksourcefileloader.c:502
+#: gtksourceview/gtksourcefileloader.c:305
+msgid "File has a line that is too long."
+msgstr "ფაილი შეიცავს ხაზს, რომელიც მეტისმეტად გრძელია."
+
+#: gtksourceview/gtksourcefileloader.c:309
+msgid "File has too many lines."
+msgstr "ფაილი მეტისმეტად ბევრ ხაზს შეიცავს."
+
+#: gtksourceview/gtksourcefileloader.c:1242
 msgid ""
 "There was an encoding conversion error so a fallback character was used."
 msgstr ""
 "დაფიქსირდა სიმბოლოების კოდირების გადაყვანის შეცდომა და ის გადასართავი "
 "სიმბოლოს გამოსაყენებლად იყო საჭირო."
 
-#: gtksourceview/gtksourcefileloader.c:616
-msgid "File too big."
-msgstr "ფაილი .ძალიან დიდია."
-
-#: gtksourceview/gtksourcefileloader.c:771
+#: gtksourceview/gtksourcefileloader.c:1524
 msgid "Not a regular file."
 msgstr "ფაილი ჩვეულებრივი არაა."
 
-#: gtksourceview/gtksourcefilesaver.c:962
+#: gtksourceview/gtksourcefilesaver.c:1001
 msgid "The file is externally modified."
 msgstr "ფაილი გარედან შეიცვალა."
 
-#: gtksourceview/gtksourcefilesaver.c:1403
+#: gtksourceview/gtksourcefilesaver.c:1442
 msgid "The buffer contains invalid characters."
 msgstr "ბაფერი არასწორ სიმბოლოებს შეიცავს."
 
@@ -668,101 +686,106 @@ msgstr "ბაფერი არასწორ სიმბოლოებს 
 #. *
 #. * Use [class@LanguageManager] to obtain a `GtkSourceLanguage` instance, and
 #. * [method@Buffer.set_language] to apply it to a [class@Buffer].
+#. *
+#. * Since 5.24, assigning a language to a buffer prepares it asynchronously.
+#. * Use [method@Language.prepare_async] to wait until its highlighting data and
+#. * styles are available. Style queries return %NULL while preparation is pending;
+#. * when no preparation is pending, they can load the language synchronously.
 #.
-#: gtksourceview/gtksourcelanguage.c:52
+#: gtksourceview/gtksourcelanguage.c:57
 msgid "Others"
 msgstr "სხვები"
 
-#: gtksourceview/gtksourcelanguage-parser-2.c:946
+#: gtksourceview/gtksourcelanguage-parser-2.c:960
 #, c-format
 msgid "Unknown id “%s” in regex “%s”"
 msgstr "რეგულარულ გამოსახულებაში \"%2$s\" ნაპოვნი id \"%1$s\" უცნობია"
 
-#: gtksourceview/gtksourcelanguage-parser-2.c:1176
+#: gtksourceview/gtksourcelanguage-parser-2.c:1203
 #, c-format
 msgid "in regex “%s”: backreferences are not supported"
 msgstr "რეგულარულ გამოსახულებაში \"%s\" უკუმიმართვა მხარდაუჭერელია"
 
-#: gtksourceview/gtksourceregex.c:128
+#: gtksourceview/gtksourceregex.c:129
 msgid "using \\C is not supported in language definitions"
 msgstr "ენის აღწერაში \\C-ის გამოყენება მხარდაუჭერელია"
 
 #. TODO: have a ChooserDialog?
-#: gtksourceview/gtksourcestyleschemechooserbutton.c:178
+#: gtksourceview/gtksourcestyleschemechooserbutton.c:180
 msgid "Select a Style"
 msgstr "აირჩიეთ სტილი"
 
-#: gtksourceview/gtksourcestyleschemechooserbutton.c:182
+#: gtksourceview/gtksourcestyleschemechooserbutton.c:184
 msgid "_Cancel"
 msgstr "_გაუქმება"
 
-#: gtksourceview/gtksourcestyleschemechooserbutton.c:183
+#: gtksourceview/gtksourcestyleschemechooserbutton.c:185
 msgid "_Select"
 msgstr "_აირჩიეთ"
 
-#: gtksourceview/gtksourceview.c:1931
+#: gtksourceview/gtksourceview.c:2017
 msgid "All _Upper Case"
 msgstr "დიდ ასოებში გადაყვანა"
 
-#: gtksourceview/gtksourceview.c:1935
+#: gtksourceview/gtksourceview.c:2021
 msgid "All _Lower Case"
 msgstr "პატარა ასოებში გადაყვანა"
 
-#: gtksourceview/gtksourceview.c:1939
+#: gtksourceview/gtksourceview.c:2025
 msgid "_Invert Case"
 msgstr "ზომის ინვერსია"
 
-#: gtksourceview/gtksourceview.c:1943
+#: gtksourceview/gtksourceview.c:2029
 msgid "_Title Case"
 msgstr "სათაურის ზომა"
 
-#: gtksourceview/gtksourceview.c:1947
+#: gtksourceview/gtksourceview.c:2033
 msgid "C_hange Case"
 msgstr "ზომის შეცვლა"
 
-#: gtksourceview/implregex.c:615
+#: gtksourceview/implregex.c:702
 msgid "hexadecimal digit or “}” expected"
 msgstr "მოსალოდნელია თექვსმეტობითი რიცხვი, ან '}'"
 
-#: gtksourceview/implregex.c:631
+#: gtksourceview/implregex.c:718
 msgid "hexadecimal digit expected"
 msgstr "მოსალოდნელია თექვსმეტობითი სიმბოლო"
 
-#: gtksourceview/implregex.c:671
+#: gtksourceview/implregex.c:758
 msgid "missing “<” in symbolic reference"
 msgstr "არ მოიძებნა '<', სიმბოლურ მითითებაში"
 
-#: gtksourceview/implregex.c:680
+#: gtksourceview/implregex.c:767
 msgid "unfinished symbolic reference"
 msgstr "დაუსრულებელი სიმბოლური მითითება"
 
-#: gtksourceview/implregex.c:687
+#: gtksourceview/implregex.c:774
 msgid "zero-length symbolic reference"
 msgstr "ნულოვანი სიგრძის სიმბოლური მითითება"
 
-#: gtksourceview/implregex.c:698
+#: gtksourceview/implregex.c:785
 msgid "digit expected"
 msgstr "მოველოდი ციფრს"
 
-#: gtksourceview/implregex.c:716
+#: gtksourceview/implregex.c:803
 msgid "illegal symbolic reference"
 msgstr "მიუღებელი სიმბოლური მითითება"
 
-#: gtksourceview/implregex.c:779
+#: gtksourceview/implregex.c:866
 msgid "stray final “\\”"
 msgstr "დაბოლოვება '\\'"
 
-#: gtksourceview/implregex.c:783
+#: gtksourceview/implregex.c:870
 msgid "unknown escape sequence"
 msgstr "უცნობი escape სეკვენცია"
 
-#: gtksourceview/implregex.c:793
+#: gtksourceview/implregex.c:880
 #, c-format
 msgid "Error while parsing replacement text “%s” at char %lu: %s"
 msgstr ""
 "შეცდომა ჩასანაცვლებელი ტექსტის \"%s\" განაალიზებისას, სიმბოლო ნომრით %lu: %s"
 
-#: gtksourceview/vim/gtksourceviminsert.c:502
+#: gtksourceview/vim/gtksourceviminsert.c:523
 msgid "-- INSERT --"
 msgstr "-- ჩასმა --"
 
