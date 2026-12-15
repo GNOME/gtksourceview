@@ -4,22 +4,22 @@
 # Maxim Dziumanenko <dziumanenko@gmail.com>, 2003-2008.
 # wanderlust <wanderlust@ukr.net>, 2009.
 # Korostil Daniel <ted.korostiled@gmail.com>, 2011, 2012.
-# Yuri Chornoivan <yurchor@ukr.net>, 2020, 2021, 2022, 2025.
+# SPDX-FileCopyrightText: 2020, 2021, 2022, 2025, 2026 Yuri Chornoivan <yurchor@ukr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: gtksourceview\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gtksourceview/issues\n"
-"POT-Creation-Date: 2025-02-13 02:30+0000\n"
-"PO-Revision-Date: 2025-02-24 16:35+0200\n"
+"POT-Creation-Date: 2026-12-14 10:03+0000\n"
+"PO-Revision-Date: 2026-12-15 16:08+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
-"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Lokalize 23.04.3\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<"
+"=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Lokalize 25.12.1\n"
 
 #. (itstool) path: abnf.lang/language@_section
 #. (itstool) path: actionscript.lang/language@_section
@@ -406,31 +406,40 @@ msgstr "Фрагменти"
 msgid "Document Words"
 msgstr "Слова документу"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:920
+#: gtksourceview/gtksourcebufferoutputstream.c:648
+#: gtksourceview/gtksourcefileloader.c:242
+#: gtksourceview/gtksourcefileloader.c:271
+#: gtksourceview/gtksourcefileloader.c:284
+#: gtksourceview/gtksourcefileloader.c:294
+#: gtksourceview/gtksourcefileloader.c:762
+msgid "File too big."
+msgstr "Файл є надто великим."
+
+#: gtksourceview/gtksourcebufferoutputstream.c:992
 msgid "Invalid byte sequence in conversion input"
 msgstr "Некоректна послідовність байтів у вхідних даних перетворення"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:926
+#: gtksourceview/gtksourcebufferoutputstream.c:998
 #, c-format
 msgid "Error during conversion: %s"
 msgstr "Помилка під час спроби перетворення: %s"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1019
+#: gtksourceview/gtksourcebufferoutputstream.c:1092
 #, c-format
 msgid "Conversion from character set “%s” to “UTF-8” is not supported"
 msgstr ""
 "Підтримки перетворення з набору символів «%s» до «UTF-8» не передбачено"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1025
+#: gtksourceview/gtksourcebufferoutputstream.c:1098
 #, c-format
 msgid "Could not open converter from “%s” to “UTF-8”"
 msgstr "Не вдалося запустити засіб перетворення з «%s» до «UTF-8»"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1085
+#: gtksourceview/gtksourcebufferoutputstream.c:1138
 msgid "Invalid object, not initialized"
 msgstr "Некоректний об'єкт, не ініціалізовано"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1287
+#: gtksourceview/gtksourcebufferoutputstream.c:1394
 #, c-format
 msgid "Incomplete UTF-8 sequence in input"
 msgstr "Незавершена послідовність байтів UTF-8 у вхідних даних"
@@ -468,19 +477,19 @@ msgstr ""
 "Виділення кольором одного рядка займає багато часу, виділення кольором буде "
 "вимкнено"
 
-#: gtksourceview/gtksourcecontextengine.c:5712
+#: gtksourceview/gtksourcecontextengine.c:5716
 #, c-format
 msgid "context “%s” cannot contain a \\%%{...@start} command"
 msgstr "контекст «%s» не може містити команду \\%%{...@start}"
 
-#: gtksourceview/gtksourcecontextengine.c:5875
-#: gtksourceview/gtksourcecontextengine.c:5965
+#: gtksourceview/gtksourcecontextengine.c:5879
+#: gtksourceview/gtksourcecontextengine.c:5969
 #, c-format
 msgid "duplicated context id “%s”"
 msgstr "дублювання ідентифікатора контексту «%s»"
 
-#: gtksourceview/gtksourcecontextengine.c:6079
-#: gtksourceview/gtksourcecontextengine.c:6139
+#: gtksourceview/gtksourcecontextengine.c:6083
+#: gtksourceview/gtksourcecontextengine.c:6143
 #, c-format
 msgid ""
 "style override used with wildcard context reference in language “%s” in ref "
@@ -489,135 +498,139 @@ msgstr ""
 "використано перевизначення стилю із посиланням на контекст замінника у мові "
 "«%s», посилання «%s»"
 
-#: gtksourceview/gtksourcecontextengine.c:6153
+#: gtksourceview/gtksourcecontextengine.c:6157
 #, c-format
 msgid "invalid context reference “%s”"
 msgstr "некоректне посилання на контекст «%s»"
 
-#: gtksourceview/gtksourcecontextengine.c:6172
-#: gtksourceview/gtksourcecontextengine.c:6182
+#: gtksourceview/gtksourcecontextengine.c:6176
+#: gtksourceview/gtksourcecontextengine.c:6186
 #, c-format
 msgid "unknown context “%s”"
 msgstr "невідомий контекст «%s»"
 
-#: gtksourceview/gtksourcecontextengine.c:6283
+#: gtksourceview/gtksourcecontextengine.c:6287
 #, c-format
 msgid "Missing main language definition (id = “%s”)."
 msgstr "Немає визначення основної мови (id=«%s»)."
 
-#: gtksourceview/gtksourceencoding.c:136 gtksourceview/gtksourceencoding.c:179
-#: gtksourceview/gtksourceencoding.c:181 gtksourceview/gtksourceencoding.c:183
-#: gtksourceview/gtksourceencoding.c:185 gtksourceview/gtksourceencoding.c:187
+#: gtksourceview/gtksourceencoding.c:139 gtksourceview/gtksourceencoding.c:187
 #: gtksourceview/gtksourceencoding.c:189 gtksourceview/gtksourceencoding.c:191
+#: gtksourceview/gtksourceencoding.c:193 gtksourceview/gtksourceencoding.c:195
+#: gtksourceview/gtksourceencoding.c:197 gtksourceview/gtksourceencoding.c:199
 msgid "Unicode"
 msgstr "Юнікод"
 
-#: gtksourceview/gtksourceencoding.c:150 gtksourceview/gtksourceencoding.c:174
-#: gtksourceview/gtksourceencoding.c:224 gtksourceview/gtksourceencoding.c:267
+#: gtksourceview/gtksourceencoding.c:153
+msgid "ASCII"
+msgstr "ASCII"
+
+#: gtksourceview/gtksourceencoding.c:156 gtksourceview/gtksourceencoding.c:182
+#: gtksourceview/gtksourceencoding.c:232 gtksourceview/gtksourceencoding.c:275
 msgid "Western"
 msgstr "західноєвропейське"
 
-#: gtksourceview/gtksourceencoding.c:152 gtksourceview/gtksourceencoding.c:226
-#: gtksourceview/gtksourceencoding.c:263
+#: gtksourceview/gtksourceencoding.c:158 gtksourceview/gtksourceencoding.c:234
+#: gtksourceview/gtksourceencoding.c:271
 msgid "Central European"
 msgstr "центральноєвропейське"
 
-#: gtksourceview/gtksourceencoding.c:154
+#: gtksourceview/gtksourceencoding.c:160
 msgid "South European"
 msgstr "південноєвропейське"
 
-#: gtksourceview/gtksourceencoding.c:156 gtksourceview/gtksourceencoding.c:170
-#: gtksourceview/gtksourceencoding.c:277
+#: gtksourceview/gtksourceencoding.c:162 gtksourceview/gtksourceencoding.c:178
+#: gtksourceview/gtksourceencoding.c:285
 msgid "Baltic"
 msgstr "балтійське"
 
-#: gtksourceview/gtksourceencoding.c:158 gtksourceview/gtksourceencoding.c:228
-#: gtksourceview/gtksourceencoding.c:241 gtksourceview/gtksourceencoding.c:245
-#: gtksourceview/gtksourceencoding.c:247 gtksourceview/gtksourceencoding.c:265
+#: gtksourceview/gtksourceencoding.c:164 gtksourceview/gtksourceencoding.c:236
+#: gtksourceview/gtksourceencoding.c:249 gtksourceview/gtksourceencoding.c:253
+#: gtksourceview/gtksourceencoding.c:255 gtksourceview/gtksourceencoding.c:273
 msgid "Cyrillic"
 msgstr "кирилиця"
 
-#: gtksourceview/gtksourceencoding.c:160 gtksourceview/gtksourceencoding.c:234
-#: gtksourceview/gtksourceencoding.c:275
+#: gtksourceview/gtksourceencoding.c:166 gtksourceview/gtksourceencoding.c:242
+#: gtksourceview/gtksourceencoding.c:283
 msgid "Arabic"
 msgstr "арабське"
 
-#: gtksourceview/gtksourceencoding.c:162 gtksourceview/gtksourceencoding.c:269
+#: gtksourceview/gtksourceencoding.c:168 gtksourceview/gtksourceencoding.c:277
 msgid "Greek"
 msgstr "грецьке"
 
-#: gtksourceview/gtksourceencoding.c:164
+#: gtksourceview/gtksourceencoding.c:170
 msgid "Hebrew Visual"
 msgstr "іврит (візуальне)"
 
-#: gtksourceview/gtksourceencoding.c:166 gtksourceview/gtksourceencoding.c:230
-#: gtksourceview/gtksourceencoding.c:271
+#: gtksourceview/gtksourceencoding.c:172 gtksourceview/gtksourceencoding.c:238
+#: gtksourceview/gtksourceencoding.c:279
 msgid "Turkish"
 msgstr "турецьке"
 
-#: gtksourceview/gtksourceencoding.c:168
+#: gtksourceview/gtksourceencoding.c:174
 msgid "Nordic"
 msgstr "нордичне"
 
-#: gtksourceview/gtksourceencoding.c:172
-msgid "Celtic"
-msgstr "кельтське"
-
-#: gtksourceview/gtksourceencoding.c:176
-msgid "Romanian"
-msgstr "румунське"
-
-#: gtksourceview/gtksourceencoding.c:194
-msgid "Armenian"
-msgstr "вірменське"
-
-#: gtksourceview/gtksourceencoding.c:196 gtksourceview/gtksourceencoding.c:198
-#: gtksourceview/gtksourceencoding.c:212
-msgid "Chinese Traditional"
-msgstr "традиційне китайське"
-
-#: gtksourceview/gtksourceencoding.c:200
-msgid "Cyrillic/Russian"
-msgstr "кирилиця/російське"
-
-#: gtksourceview/gtksourceencoding.c:203 gtksourceview/gtksourceencoding.c:205
-#: gtksourceview/gtksourceencoding.c:207 gtksourceview/gtksourceencoding.c:237
-#: gtksourceview/gtksourceencoding.c:252
-msgid "Japanese"
-msgstr "японське"
-
-#: gtksourceview/gtksourceencoding.c:210 gtksourceview/gtksourceencoding.c:239
-#: gtksourceview/gtksourceencoding.c:243 gtksourceview/gtksourceencoding.c:258
-msgid "Korean"
-msgstr "корейське"
-
-#: gtksourceview/gtksourceencoding.c:215 gtksourceview/gtksourceencoding.c:217
-#: gtksourceview/gtksourceencoding.c:219
-msgid "Chinese Simplified"
-msgstr "спрощене китайське"
-
-#: gtksourceview/gtksourceencoding.c:221
-msgid "Georgian"
-msgstr "грузинське"
-
-#: gtksourceview/gtksourceencoding.c:232 gtksourceview/gtksourceencoding.c:273
-msgid "Hebrew"
-msgstr "іврит"
-
-#: gtksourceview/gtksourceencoding.c:249
-msgid "Cyrillic/Ukrainian"
-msgstr "кирилиця/українське"
-
-#: gtksourceview/gtksourceencoding.c:254 gtksourceview/gtksourceencoding.c:260
-#: gtksourceview/gtksourceencoding.c:279
-msgid "Vietnamese"
-msgstr "в'єтнамське"
-
-#: gtksourceview/gtksourceencoding.c:256
+#: gtksourceview/gtksourceencoding.c:176 gtksourceview/gtksourceencoding.c:264
 msgid "Thai"
 msgstr "тайське"
 
-#: gtksourceview/gtksourceencoding.c:485
+#: gtksourceview/gtksourceencoding.c:180
+msgid "Celtic"
+msgstr "кельтське"
+
+#: gtksourceview/gtksourceencoding.c:184
+msgid "Romanian"
+msgstr "румунське"
+
+#: gtksourceview/gtksourceencoding.c:202
+msgid "Armenian"
+msgstr "вірменське"
+
+#: gtksourceview/gtksourceencoding.c:204 gtksourceview/gtksourceencoding.c:206
+#: gtksourceview/gtksourceencoding.c:220
+msgid "Chinese Traditional"
+msgstr "традиційне китайське"
+
+#: gtksourceview/gtksourceencoding.c:208
+msgid "Cyrillic/Russian"
+msgstr "кирилиця/російське"
+
+#: gtksourceview/gtksourceencoding.c:211 gtksourceview/gtksourceencoding.c:213
+#: gtksourceview/gtksourceencoding.c:215 gtksourceview/gtksourceencoding.c:245
+#: gtksourceview/gtksourceencoding.c:260
+msgid "Japanese"
+msgstr "японське"
+
+#: gtksourceview/gtksourceencoding.c:218 gtksourceview/gtksourceencoding.c:247
+#: gtksourceview/gtksourceencoding.c:251 gtksourceview/gtksourceencoding.c:266
+msgid "Korean"
+msgstr "корейське"
+
+#: gtksourceview/gtksourceencoding.c:223 gtksourceview/gtksourceencoding.c:225
+#: gtksourceview/gtksourceencoding.c:227
+msgid "Chinese Simplified"
+msgstr "спрощене китайське"
+
+#: gtksourceview/gtksourceencoding.c:229
+msgid "Georgian"
+msgstr "грузинське"
+
+#: gtksourceview/gtksourceencoding.c:240 gtksourceview/gtksourceencoding.c:281
+msgid "Hebrew"
+msgstr "іврит"
+
+#: gtksourceview/gtksourceencoding.c:257
+msgid "Cyrillic/Ukrainian"
+msgstr "кирилиця/українське"
+
+#: gtksourceview/gtksourceencoding.c:262 gtksourceview/gtksourceencoding.c:268
+#: gtksourceview/gtksourceencoding.c:287
+msgid "Vietnamese"
+msgstr "в'єтнамське"
+
+#: gtksourceview/gtksourceencoding.c:506
 msgid "Unknown"
 msgstr "Невідомо"
 
@@ -635,33 +648,26 @@ msgstr "Невідомо"
 #. * for a list of supported encodings.
 #. * Keep the same format: square brackets, single quotes, commas.
 #.
-#: gtksourceview/gtksourceencoding.c:628
+#: gtksourceview/gtksourceencoding.c:649
 msgid "['UTF-8', 'CURRENT', 'ISO-8859-15', 'UTF-16']"
 msgstr "['UTF-8', 'CURRENT', 'ISO-8859-15', 'UTF-16']"
 
-#: gtksourceview/gtksourcefileloader.c:502
-#| msgid ""
-#| "There was a character encoding conversion error and it was needed to use "
-#| "a fallback character."
+#: gtksourceview/gtksourcefileloader.c:634
 msgid ""
 "There was an encoding conversion error so a fallback character was used."
 msgstr ""
-"Під час спроби перетворення кодування символів сталася помилка. Через це"
-" було використано резервний символ."
+"Під час спроби перетворення кодування символів сталася помилка. Через це "
+"було використано резервний символ."
 
-#: gtksourceview/gtksourcefileloader.c:616
-msgid "File too big."
-msgstr "Файл є надто великим."
-
-#: gtksourceview/gtksourcefileloader.c:771
+#: gtksourceview/gtksourcefileloader.c:899
 msgid "Not a regular file."
 msgstr "Не є звичайним файлом."
 
-#: gtksourceview/gtksourcefilesaver.c:962
+#: gtksourceview/gtksourcefilesaver.c:958
 msgid "The file is externally modified."
 msgstr "До файла внесено зміни сторонньою програмою."
 
-#: gtksourceview/gtksourcefilesaver.c:1403
+#: gtksourceview/gtksourcefilesaver.c:1399
 msgid "The buffer contains invalid characters."
 msgstr "У буфері містяться некоректні символи."
 
@@ -680,12 +686,12 @@ msgstr "У буфері містяться некоректні символи."
 msgid "Others"
 msgstr "Інше"
 
-#: gtksourceview/gtksourcelanguage-parser-2.c:946
+#: gtksourceview/gtksourcelanguage-parser-2.c:957
 #, c-format
 msgid "Unknown id “%s” in regex “%s”"
 msgstr "Невідомий ідентифікатор «%s» у формальному виразі «%s»"
 
-#: gtksourceview/gtksourcelanguage-parser-2.c:1176
+#: gtksourceview/gtksourcelanguage-parser-2.c:1187
 #, c-format
 msgid "in regex “%s”: backreferences are not supported"
 msgstr ""
@@ -696,35 +702,35 @@ msgid "using \\C is not supported in language definitions"
 msgstr "Використання \\C не підтримується  у визначеннях мови"
 
 #. TODO: have a ChooserDialog?
-#: gtksourceview/gtksourcestyleschemechooserbutton.c:178
+#: gtksourceview/gtksourcestyleschemechooserbutton.c:180
 msgid "Select a Style"
 msgstr "Виберіть стиль"
 
-#: gtksourceview/gtksourcestyleschemechooserbutton.c:182
+#: gtksourceview/gtksourcestyleschemechooserbutton.c:184
 msgid "_Cancel"
 msgstr "_Скасувати"
 
-#: gtksourceview/gtksourcestyleschemechooserbutton.c:183
+#: gtksourceview/gtksourcestyleschemechooserbutton.c:185
 msgid "_Select"
 msgstr "_Вибрати"
 
-#: gtksourceview/gtksourceview.c:1931
+#: gtksourceview/gtksourceview.c:2022
 msgid "All _Upper Case"
 msgstr "Усі _великі літери"
 
-#: gtksourceview/gtksourceview.c:1935
+#: gtksourceview/gtksourceview.c:2026
 msgid "All _Lower Case"
 msgstr "Усі _малі літери"
 
-#: gtksourceview/gtksourceview.c:1939
+#: gtksourceview/gtksourceview.c:2030
 msgid "_Invert Case"
 msgstr "_Інвертувати регістр"
 
-#: gtksourceview/gtksourceview.c:1943
+#: gtksourceview/gtksourceview.c:2034
 msgid "_Title Case"
 msgstr "Зробити _першу букву велику"
 
-#: gtksourceview/gtksourceview.c:1947
+#: gtksourceview/gtksourceview.c:2038
 msgid "C_hange Case"
 msgstr "З_мінити регістр"
 
@@ -771,7 +777,7 @@ msgstr ""
 "Під час розбору тексту заміни «%s» сталася помилка у символі з номером %lu: "
 "%s"
 
-#: gtksourceview/vim/gtksourceviminsert.c:502
+#: gtksourceview/vim/gtksourceviminsert.c:523
 msgid "-- INSERT --"
 msgstr "-- ВСТАВЛЕННЯ --"
 
