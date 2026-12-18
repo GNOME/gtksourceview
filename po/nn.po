@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gtksourceview 1.2.x\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gtksourceview/issues\n"
-"POT-Creation-Date: 2026-07-28 17:20+0000\n"
+"POT-Creation-Date: 2026-12-14 10:03+0000\n"
 "PO-Revision-Date: 2026-09-18 14:27+0200\n"
 "Last-Translator: Roy-Magne Mo <rmo@sunnmore.net>\n"
 "Language-Team: Norwegian Nynorsk <i18n-nn@lister.ping.uio.no>\n"
@@ -105,7 +105,6 @@ msgstr ""
 #: solidity.lang:28 sparql.lang:23 sql.lang:23 swift.lang:24
 #: systemverilog.lang:21 thrift.lang:20 vala.lang:27 vbnet.lang:23
 #: verilog.lang:23 vhdl.lang:23
-#| msgid "Sources"
 msgid "Source"
 msgstr "Kjeldekode"
 
@@ -184,7 +183,6 @@ msgstr "Merking"
 #: typescript-js-statements.lang:23 typescript-jsx.lang:23 typescript.lang:23
 #: typescript-type-expressions.lang:23 typescript-type-generics.lang:23
 #: typescript-type-literals.lang:23
-#| msgid "Scripts"
 msgid "Script"
 msgstr "Skript"
 
@@ -228,25 +226,21 @@ msgstr "CG Shader-språk"
 #: logcat.lang:23 nsis.lang:23 ocl.lang:32 pkgconfig.lang:23 po.lang:23
 #: protobuf.lang:21 puppet.lang:23 rpmspec.lang:24 scss.lang:23
 #: terraform.lang:23 toml.lang:23 yacc.lang:23 yaml.lang:21 yara.lang:26
-#| msgid "Others"
 msgid "Other"
 msgstr "Anna"
 
 #. (itstool) path: chdr.lang/language@_name
 #: chdr.lang:24
-#| msgid "C/C++/ObjC Header"
 msgid "C/ObjC Header"
 msgstr "C/ObjC-deklarasjonsfil"
 
 #. (itstool) path: cpphdr.lang/language@_name
 #: cpphdr.lang:24
-#| msgid "Header"
 msgid "C++ Header"
 msgstr "C++-deklarasjonsfil"
 
 #. (itstool) path: dosbatch.lang/language@_name
 #: dosbatch.lang:23
-#| msgid "Dos Batch"
 msgid "DOS Batch"
 msgstr "DOS-batch"
 
@@ -310,7 +304,6 @@ msgstr "Adwaita mørk"
 
 #. (itstool) path: style-scheme/_description
 #: Adwaita-dark.xml:22 Adwaita.xml:22
-#| msgid "Style scheme search path"
 msgid "An style scheme for Adwaita"
 msgstr "Eit stilskjema for Adwaita"
 
@@ -321,13 +314,11 @@ msgstr "Adwaita"
 
 #. (itstool) path: classic-dark.xml/style-scheme@_name
 #: classic-dark.xml:22
-#| msgid "Classic"
 msgid "Classic Dark"
 msgstr "Klassisk mørk"
 
 #. (itstool) path: style-scheme/_description
 #: classic-dark.xml:24
-#| msgid "Classic color scheme"
 msgid "Classic dark color scheme"
 msgstr "Klassisk mørkt fargeskjema"
 
@@ -343,7 +334,6 @@ msgstr "Klassisk fargeskjema"
 
 #. (itstool) path: cobalt-light.xml/style-scheme@_name
 #: cobalt-light.xml:20
-#| msgid "Cobalt"
 msgid "Cobalt Light"
 msgstr "Cobalt lys"
 
@@ -359,14 +349,13 @@ msgstr "Cobalt"
 
 #. (itstool) path: style-scheme/_description
 #: kate-dark.xml:24
-#| msgid "Color scheme used in the Kate text editor"
 msgid "Dark color scheme used in the Kate text editor"
-msgstr "Mørkt fargeskjema som vert brukt i teksthandsamaren Kate"
+msgstr "Mørkt fargeskjema som vert brukt i tekstredigeringsprogrammet Kate"
 
 #. (itstool) path: style-scheme/_description
 #: kate.xml:25
 msgid "Color scheme used in the Kate text editor"
-msgstr "Fargeschema som brukast i tekstredigeringsprogrammet Kate"
+msgstr "Fargeskjema som vert brukt i tekstredigeringsprogrammet Kate"
 
 #. (itstool) path: oblivion.xml/style-scheme@_name
 #: oblivion.xml:23
@@ -385,7 +374,6 @@ msgstr "Solarized mørk"
 
 #. (itstool) path: style-scheme/_description
 #: solarized-dark.xml:25
-#| msgid "Color scheme using Tango color palette"
 msgid "Color scheme using Solarized dark color palette"
 msgstr "Fargeskjema som brukar den mørke Solarized-fargepaletten"
 
@@ -396,7 +384,6 @@ msgstr "Solarized lys"
 
 #. (itstool) path: style-scheme/_description
 #: solarized-light.xml:25
-#| msgid "Color scheme using Tango color palette"
 msgid "Color scheme using Solarized light color palette"
 msgstr "Fargeskjema som brukar den lyse Solarized-fargepaletten"
 
@@ -408,52 +395,52 @@ msgstr "Tango"
 #. (itstool) path: style-scheme/_description
 #: tango.xml:25
 msgid "Color scheme using Tango color palette"
-msgstr "Fargeschema som brukar Tango-fargepaletten"
+msgstr "Fargeskjema som brukar Tango-fargepaletten"
 
 #: gtksourceview/completion-providers/snippets/gtksourcecompletionsnippets.c:461
 msgid "Snippets"
-msgstr "Snippets"
+msgstr "Tekstsnuttar"
 
 #: gtksourceview/completion-providers/words/gtksourcecompletionwords.c:222
 msgid "Document Words"
 msgstr "Dokumentord"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:607
+#: gtksourceview/gtksourcebufferoutputstream.c:648
 #: gtksourceview/gtksourcefileloader.c:242
-#: gtksourceview/gtksourcefileloader.c:275
-#: gtksourceview/gtksourcefileloader.c:285
-#: gtksourceview/gtksourcefileloader.c:753
+#: gtksourceview/gtksourcefileloader.c:271
+#: gtksourceview/gtksourcefileloader.c:284
+#: gtksourceview/gtksourcefileloader.c:294
+#: gtksourceview/gtksourcefileloader.c:762
 msgid "File too big."
 msgstr "Fila er for stor."
 
-#: gtksourceview/gtksourcebufferoutputstream.c:949
+#: gtksourceview/gtksourcebufferoutputstream.c:992
 msgid "Invalid byte sequence in conversion input"
 msgstr "Ugyldig bytesekvens i inndata for konvertering"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:955
+#: gtksourceview/gtksourcebufferoutputstream.c:998
 #, c-format
-#| msgid "string-conversion"
 msgid "Error during conversion: %s"
 msgstr "Feil under konvertering: %s"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1048
+#: gtksourceview/gtksourcebufferoutputstream.c:1092
 #, c-format
 msgid "Conversion from character set “%s” to “UTF-8” is not supported"
 msgstr "Konvertering frå teiknsett «%s» til «UTF-8» er ikkje støtta"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1054
+#: gtksourceview/gtksourcebufferoutputstream.c:1098
 #, c-format
 msgid "Could not open converter from “%s” to “UTF-8”"
 msgstr "Klarte ikkje opne konverteraren frå «%s» til «UTF-8»"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1122
+#: gtksourceview/gtksourcebufferoutputstream.c:1138
 msgid "Invalid object, not initialized"
 msgstr "Ugyldig objekt, ikkje initialisert"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1343
+#: gtksourceview/gtksourcebufferoutputstream.c:1394
 #, c-format
 msgid "Incomplete UTF-8 sequence in input"
-msgstr "Ufullstendig UTF-8-sekvens i inndataa"
+msgstr "Ufullstendig UTF-8-sekvens i inndata"
 
 #: gtksourceview/gtksourcecompletionlist.c:248
 #: gtksourceview/gtksourcecompletionlist.c:252
@@ -476,8 +463,7 @@ msgid ""
 "process will be slower than usual.\n"
 "The error was: %s"
 msgstr ""
-"Klarte ikkje oppretta eit regulært uttrykk for alle transisjonane. Merking "
-"av syntaks vil vera langsamare enn vanleg.\n"
+"Klarte ikkje opprette eit regulært uttrykk for alle transisjonane. Merking av syntaks vil vere langsamare enn vanleg.\n"
 "Feilen var: %s"
 
 #: gtksourceview/gtksourcecontextengine.c:4462
@@ -485,27 +471,22 @@ msgid ""
 "Highlighting a single line took too much time, syntax highlighting will be "
 "disabled"
 msgstr ""
-"Å framheva ei enkel linje tok for lang tid. Syntaksframheving vil slåast av"
+"Å framheve ei enkelt linje tok for lang tid. Syntaksframheving vert slått av"
 
 #: gtksourceview/gtksourcecontextengine.c:5716
 #, c-format
-#| msgid "context '%s' cannot contain a \\%%{...@start} command"
 msgid "context “%s” cannot contain a \\%%{...@start} command"
 msgstr "kontekst «%s» kan ikkje innehalde ein \\%%{...@start}-kommando"
 
 #: gtksourceview/gtksourcecontextengine.c:5879
 #: gtksourceview/gtksourcecontextengine.c:5969
 #, c-format
-#| msgid "duplicated context id '%s'"
 msgid "duplicated context id “%s”"
 msgstr "duplisert kontekst-id «%s»"
 
 #: gtksourceview/gtksourcecontextengine.c:6083
 #: gtksourceview/gtksourcecontextengine.c:6143
 #, c-format
-#| msgid ""
-#| "style override used with wildcard context reference in language '%s' in "
-#| "ref '%s'"
 msgid ""
 "style override used with wildcard context reference in language “%s” in ref "
 "“%s”"
@@ -515,136 +496,137 @@ msgstr ""
 
 #: gtksourceview/gtksourcecontextengine.c:6157
 #, c-format
-#| msgid "invalid context reference '%s'"
 msgid "invalid context reference “%s”"
 msgstr "ugyldig kontekstreferanse «%s»"
 
 #: gtksourceview/gtksourcecontextengine.c:6176
 #: gtksourceview/gtksourcecontextengine.c:6186
 #, c-format
-#| msgid "unknown context '%s'"
 msgid "unknown context “%s”"
 msgstr "ukjend kontekst «%s»"
 
 #: gtksourceview/gtksourcecontextengine.c:6287
 #, c-format
-#| msgid "Missing main language definition (id = \"%s\".)"
 msgid "Missing main language definition (id = “%s”)."
 msgstr "Manglar hovudspråkdefinisjon (id = «%s»)."
 
-#: gtksourceview/gtksourceencoding.c:136 gtksourceview/gtksourceencoding.c:179
-#: gtksourceview/gtksourceencoding.c:181 gtksourceview/gtksourceencoding.c:183
-#: gtksourceview/gtksourceencoding.c:185 gtksourceview/gtksourceencoding.c:187
+#: gtksourceview/gtksourceencoding.c:139 gtksourceview/gtksourceencoding.c:187
 #: gtksourceview/gtksourceencoding.c:189 gtksourceview/gtksourceencoding.c:191
+#: gtksourceview/gtksourceencoding.c:193 gtksourceview/gtksourceencoding.c:195
+#: gtksourceview/gtksourceencoding.c:197 gtksourceview/gtksourceencoding.c:199
 msgid "Unicode"
 msgstr "Unicode"
 
-#: gtksourceview/gtksourceencoding.c:150 gtksourceview/gtksourceencoding.c:174
-#: gtksourceview/gtksourceencoding.c:224 gtksourceview/gtksourceencoding.c:267
+#: gtksourceview/gtksourceencoding.c:153
+msgid "ASCII"
+msgstr "ASCII"
+
+#: gtksourceview/gtksourceencoding.c:156 gtksourceview/gtksourceencoding.c:182
+#: gtksourceview/gtksourceencoding.c:232 gtksourceview/gtksourceencoding.c:275
 msgid "Western"
 msgstr "Vestleg"
 
-#: gtksourceview/gtksourceencoding.c:152 gtksourceview/gtksourceencoding.c:226
-#: gtksourceview/gtksourceencoding.c:263
+#: gtksourceview/gtksourceencoding.c:158 gtksourceview/gtksourceencoding.c:234
+#: gtksourceview/gtksourceencoding.c:271
 msgid "Central European"
 msgstr "Sentraleuropeisk"
 
-#: gtksourceview/gtksourceencoding.c:154
+#: gtksourceview/gtksourceencoding.c:160
 msgid "South European"
 msgstr "Søreuropeisk"
 
-#: gtksourceview/gtksourceencoding.c:156 gtksourceview/gtksourceencoding.c:170
-#: gtksourceview/gtksourceencoding.c:277
+#: gtksourceview/gtksourceencoding.c:162 gtksourceview/gtksourceencoding.c:178
+#: gtksourceview/gtksourceencoding.c:285
 msgid "Baltic"
 msgstr "Baltisk"
 
-#: gtksourceview/gtksourceencoding.c:158 gtksourceview/gtksourceencoding.c:228
-#: gtksourceview/gtksourceencoding.c:241 gtksourceview/gtksourceencoding.c:245
-#: gtksourceview/gtksourceencoding.c:247 gtksourceview/gtksourceencoding.c:265
+#: gtksourceview/gtksourceencoding.c:164 gtksourceview/gtksourceencoding.c:236
+#: gtksourceview/gtksourceencoding.c:249 gtksourceview/gtksourceencoding.c:253
+#: gtksourceview/gtksourceencoding.c:255 gtksourceview/gtksourceencoding.c:273
 msgid "Cyrillic"
 msgstr "Kyrillisk"
 
-#: gtksourceview/gtksourceencoding.c:160 gtksourceview/gtksourceencoding.c:234
-#: gtksourceview/gtksourceencoding.c:275
+#: gtksourceview/gtksourceencoding.c:166 gtksourceview/gtksourceencoding.c:242
+#: gtksourceview/gtksourceencoding.c:283
 msgid "Arabic"
 msgstr "Arabisk"
 
-#: gtksourceview/gtksourceencoding.c:162 gtksourceview/gtksourceencoding.c:269
+#: gtksourceview/gtksourceencoding.c:168 gtksourceview/gtksourceencoding.c:277
 msgid "Greek"
 msgstr "Gresk"
 
-#: gtksourceview/gtksourceencoding.c:164
+#: gtksourceview/gtksourceencoding.c:170
 msgid "Hebrew Visual"
 msgstr "Visuell hebraisk"
 
-#: gtksourceview/gtksourceencoding.c:166 gtksourceview/gtksourceencoding.c:230
-#: gtksourceview/gtksourceencoding.c:271
+#: gtksourceview/gtksourceencoding.c:172 gtksourceview/gtksourceencoding.c:238
+#: gtksourceview/gtksourceencoding.c:279
 msgid "Turkish"
 msgstr "Tyrkisk"
 
-#: gtksourceview/gtksourceencoding.c:168
+#: gtksourceview/gtksourceencoding.c:174
 msgid "Nordic"
 msgstr "Nordisk"
 
-#: gtksourceview/gtksourceencoding.c:172
-msgid "Celtic"
-msgstr "Keltisk"
-
-#: gtksourceview/gtksourceencoding.c:176
-msgid "Romanian"
-msgstr "Rumensk"
-
-#: gtksourceview/gtksourceencoding.c:194
-msgid "Armenian"
-msgstr "Armensk"
-
-#: gtksourceview/gtksourceencoding.c:196 gtksourceview/gtksourceencoding.c:198
-#: gtksourceview/gtksourceencoding.c:212
-msgid "Chinese Traditional"
-msgstr "Kinesisk tradisjonell"
-
-#: gtksourceview/gtksourceencoding.c:200
-msgid "Cyrillic/Russian"
-msgstr "Kyrillisk/Russisk"
-
-#: gtksourceview/gtksourceencoding.c:203 gtksourceview/gtksourceencoding.c:205
-#: gtksourceview/gtksourceencoding.c:207 gtksourceview/gtksourceencoding.c:237
-#: gtksourceview/gtksourceencoding.c:252
-msgid "Japanese"
-msgstr "Japansk"
-
-#: gtksourceview/gtksourceencoding.c:210 gtksourceview/gtksourceencoding.c:239
-#: gtksourceview/gtksourceencoding.c:243 gtksourceview/gtksourceencoding.c:258
-msgid "Korean"
-msgstr "Koreansk"
-
-#: gtksourceview/gtksourceencoding.c:215 gtksourceview/gtksourceencoding.c:217
-#: gtksourceview/gtksourceencoding.c:219
-msgid "Chinese Simplified"
-msgstr "Kinesisk, forenkla"
-
-#: gtksourceview/gtksourceencoding.c:221
-msgid "Georgian"
-msgstr "Georgisk"
-
-#: gtksourceview/gtksourceencoding.c:232 gtksourceview/gtksourceencoding.c:273
-msgid "Hebrew"
-msgstr "Hebraisk"
-
-#: gtksourceview/gtksourceencoding.c:249
-msgid "Cyrillic/Ukrainian"
-msgstr "Kyrillisk/Ukrainsk"
-
-#: gtksourceview/gtksourceencoding.c:254 gtksourceview/gtksourceencoding.c:260
-#: gtksourceview/gtksourceencoding.c:279
-msgid "Vietnamese"
-msgstr "Vietnamesisk"
-
-#: gtksourceview/gtksourceencoding.c:256
+#: gtksourceview/gtksourceencoding.c:176 gtksourceview/gtksourceencoding.c:264
 msgid "Thai"
 msgstr "Thai"
 
-#: gtksourceview/gtksourceencoding.c:485
+#: gtksourceview/gtksourceencoding.c:180
+msgid "Celtic"
+msgstr "Keltisk"
+
+#: gtksourceview/gtksourceencoding.c:184
+msgid "Romanian"
+msgstr "Rumensk"
+
+#: gtksourceview/gtksourceencoding.c:202
+msgid "Armenian"
+msgstr "Armensk"
+
+#: gtksourceview/gtksourceencoding.c:204 gtksourceview/gtksourceencoding.c:206
+#: gtksourceview/gtksourceencoding.c:220
+msgid "Chinese Traditional"
+msgstr "Kinesisk tradisjonell"
+
+#: gtksourceview/gtksourceencoding.c:208
+msgid "Cyrillic/Russian"
+msgstr "Kyrillisk/Russisk"
+
+#: gtksourceview/gtksourceencoding.c:211 gtksourceview/gtksourceencoding.c:213
+#: gtksourceview/gtksourceencoding.c:215 gtksourceview/gtksourceencoding.c:245
+#: gtksourceview/gtksourceencoding.c:260
+msgid "Japanese"
+msgstr "Japansk"
+
+#: gtksourceview/gtksourceencoding.c:218 gtksourceview/gtksourceencoding.c:247
+#: gtksourceview/gtksourceencoding.c:251 gtksourceview/gtksourceencoding.c:266
+msgid "Korean"
+msgstr "Koreansk"
+
+#: gtksourceview/gtksourceencoding.c:223 gtksourceview/gtksourceencoding.c:225
+#: gtksourceview/gtksourceencoding.c:227
+msgid "Chinese Simplified"
+msgstr "Kinesisk, forenkla"
+
+#: gtksourceview/gtksourceencoding.c:229
+msgid "Georgian"
+msgstr "Georgisk"
+
+#: gtksourceview/gtksourceencoding.c:240 gtksourceview/gtksourceencoding.c:281
+msgid "Hebrew"
+msgstr "Hebraisk"
+
+#: gtksourceview/gtksourceencoding.c:257
+msgid "Cyrillic/Ukrainian"
+msgstr "Kyrillisk/Ukrainsk"
+
+#: gtksourceview/gtksourceencoding.c:262 gtksourceview/gtksourceencoding.c:268
+#: gtksourceview/gtksourceencoding.c:287
+msgid "Vietnamese"
+msgstr "Vietnamesisk"
+
+#: gtksourceview/gtksourceencoding.c:506
 msgid "Unknown"
 msgstr "Ukjend"
 
@@ -662,28 +644,28 @@ msgstr "Ukjend"
 #. * for a list of supported encodings.
 #. * Keep the same format: square brackets, single quotes, commas.
 #.
-#: gtksourceview/gtksourceencoding.c:628
+#: gtksourceview/gtksourceencoding.c:649
 msgid "['UTF-8', 'CURRENT', 'ISO-8859-15', 'UTF-16']"
 msgstr "['UTF-8', 'CURRENT', 'ISO-8859-15', 'UTF-16']"
 
-#: gtksourceview/gtksourcefileloader.c:625
+#: gtksourceview/gtksourcefileloader.c:634
 msgid ""
 "There was an encoding conversion error so a fallback character was used."
 msgstr ""
-"Det oppstod ein feil ved konvertering av teiknkoding, så ein reservebokstav "
+"Det oppstod ein feil ved konvertering av teiknkoding, så eit reserveteikn "
 "vart brukt."
 
-#: gtksourceview/gtksourcefileloader.c:890
+#: gtksourceview/gtksourcefileloader.c:899
 msgid "Not a regular file."
 msgstr "Ikkje ei vanleg fil."
 
-#: gtksourceview/gtksourcefilesaver.c:962
+#: gtksourceview/gtksourcefilesaver.c:958
 msgid "The file is externally modified."
 msgstr "Fila er endra utanfrå."
 
-#: gtksourceview/gtksourcefilesaver.c:1403
+#: gtksourceview/gtksourcefilesaver.c:1399
 msgid "The buffer contains invalid characters."
-msgstr "Bufra inneheld ugyldige teikn."
+msgstr "Bufferen inneheld ugyldige teikn."
 
 #. *
 #. * GtkSourceLanguage:
@@ -700,15 +682,13 @@ msgstr "Bufra inneheld ugyldige teikn."
 msgid "Others"
 msgstr "Andre"
 
-#: gtksourceview/gtksourcelanguage-parser-2.c:946
+#: gtksourceview/gtksourcelanguage-parser-2.c:957
 #, c-format
-#| msgid "Unknown id '%s' in regex '%s'"
 msgid "Unknown id “%s” in regex “%s”"
 msgstr "Ukjend id «%s» i regex «%s»"
 
-#: gtksourceview/gtksourcelanguage-parser-2.c:1176
+#: gtksourceview/gtksourcelanguage-parser-2.c:1187
 #, c-format
-#| msgid "in regex '%s': backreferences are not supported"
 msgid "in regex “%s”: backreferences are not supported"
 msgstr "i regex «%s»: bakreferansar er ikkje støtta"
 
@@ -729,34 +709,33 @@ msgstr "_Avbryt"
 msgid "_Select"
 msgstr "_Vel"
 
-#: gtksourceview/gtksourceview.c:1977
+#: gtksourceview/gtksourceview.c:2022
 msgid "All _Upper Case"
-msgstr "_Alt med store bokstavar"
+msgstr "Berre st_ore bokstavar"
 
-#: gtksourceview/gtksourceview.c:1981
+#: gtksourceview/gtksourceview.c:2026
 msgid "All _Lower Case"
-msgstr "_Alt små bokstavar"
+msgstr "Berre _små bokstavar"
 
-#: gtksourceview/gtksourceview.c:1985
+#: gtksourceview/gtksourceview.c:2030
 msgid "_Invert Case"
-msgstr "_Inverter skrift"
+msgstr "_Byt om store og små bokstavar"
 
-#: gtksourceview/gtksourceview.c:1989
+#: gtksourceview/gtksourceview.c:2034
 msgid "_Title Case"
-msgstr "_Tittel-tilfelle"
+msgstr "S_tor forbokstav i kvart ord"
 
-#: gtksourceview/gtksourceview.c:1993
-#| msgid "Changed line"
+#: gtksourceview/gtksourceview.c:2038
 msgid "C_hange Case"
 msgstr "_Endre store/små bokstavar"
 
 #: gtksourceview/implregex.c:615
 msgid "hexadecimal digit or “}” expected"
-msgstr "heksadesimalt tal eller «}» forventa"
+msgstr "venta heksadesimalt siffer eller «}»"
 
 #: gtksourceview/implregex.c:631
 msgid "hexadecimal digit expected"
-msgstr "heksadesimalt teikn venta"
+msgstr "venta heksadesimalt siffer"
 
 #: gtksourceview/implregex.c:671
 msgid "missing “<” in symbolic reference"
@@ -780,7 +759,7 @@ msgstr "ugyldig symbolsk referanse"
 
 #: gtksourceview/implregex.c:779
 msgid "stray final “\\”"
-msgstr "stray siste «\\»"
+msgstr "malplassert «\\» til slutt"
 
 #: gtksourceview/implregex.c:783
 msgid "unknown escape sequence"
@@ -789,7 +768,7 @@ msgstr "ukjend skiftesekvens"
 #: gtksourceview/implregex.c:793
 #, c-format
 msgid "Error while parsing replacement text “%s” at char %lu: %s"
-msgstr "Feil under parsing av erstatningstekst «%s» ved teikn %lu: %s"
+msgstr "Feil under tolking av erstatningstekst «%s» ved teikn %lu: %s"
 
 #: gtksourceview/vim/gtksourceviminsert.c:523
 msgid "-- INSERT --"
