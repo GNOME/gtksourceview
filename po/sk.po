@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gtksourceview\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gtksourceview/issues\n"
-"POT-Creation-Date: 2026-02-09 20:24+0000\n"
+"POT-Creation-Date: 2026-12-14 10:03+0000\n"
 "PO-Revision-Date: 2025-08-13 06:51+0200\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
@@ -111,7 +111,7 @@ msgstr ""
 #: systemverilog.lang:21 thrift.lang:20 vala.lang:27 vbnet.lang:23
 #: verilog.lang:23 vhdl.lang:23
 msgid "Source"
-msgstr "Zdroj"
+msgstr "Zdrojové kódy"
 
 # Language section
 #. (itstool) path: asciidoc.lang/language@_section
@@ -145,7 +145,7 @@ msgstr "Zdroj"
 #: markdown.lang:25 mediawiki.lang:22 mxml.lang:23 rst.lang:22 sweave.lang:24
 #: t2t.lang:23 tera.lang:23 texinfo.lang:24 xml.lang:26 xslt.lang:23
 msgid "Markup"
-msgstr "Značkovacie"
+msgstr "Značkovacie jazyky"
 
 # MČ: Názov sekcie zahrňujúcej skriptovacie jazyky.
 # language sections
@@ -192,7 +192,7 @@ msgstr "Značkovacie"
 #: typescript-type-expressions.lang:23 typescript-type-generics.lang:23
 #: typescript-type-literals.lang:23
 msgid "Script"
-msgstr "Skript"
+msgstr "Skriptovacie jazyky"
 
 # language name
 #. (itstool) path: cg.lang/language@_name
@@ -249,7 +249,7 @@ msgstr "Hlavičkový súbor C/ObjC"
 #. (itstool) path: cpphdr.lang/language@_name
 #: cpphdr.lang:24
 msgid "C++ Header"
-msgstr "Hlavička C++"
+msgstr "Hlavičkový súbor C++"
 
 #  PK: nie je batch skript?
 # MČ: Microsoft používe pre svoje skripty pojem „dávka“ http://www.microsoft.com/language/en-us/Search.aspx?sString=batch&langID=sk-sk
@@ -257,7 +257,7 @@ msgstr "Hlavička C++"
 #. (itstool) path: dosbatch.lang/language@_name
 #: dosbatch.lang:23
 msgid "DOS Batch"
-msgstr "Dávka systému DOS"
+msgstr "Dávkový súbor DOS"
 
 #. (itstool) path: dtl.lang/language@_name
 #: dtl.lang:25
@@ -287,7 +287,7 @@ msgstr "Vedecké"
 #. (itstool) path: gdb-log.lang/language@_name
 #: gdb-log.lang:18
 msgid "GDB Log"
-msgstr "GDB Log"
+msgstr "Záznam GDB"
 
 # language name
 #. (itstool) path: glsl.lang/language@_name
@@ -327,7 +327,7 @@ msgstr "Adwaita tmavá"
 #. (itstool) path: style-scheme/_description
 #: Adwaita-dark.xml:22 Adwaita.xml:22
 msgid "An style scheme for Adwaita"
-msgstr "Štýl schémy Adwaita"
+msgstr "Schéma štýlov Adwaita"
 
 #. (itstool) path: Adwaita.xml/style-scheme@_name
 #: Adwaita.xml:20
@@ -344,7 +344,7 @@ msgstr "Klasická tmavá"
 #. (itstool) path: style-scheme/_description
 #: classic-dark.xml:24
 msgid "Classic dark color scheme"
-msgstr "Klasická schéma tmavých farieb"
+msgstr "Klasická tmavá farebná schéma"
 
 # scheme name
 #. (itstool) path: classic.xml/style-scheme@_name
@@ -381,7 +381,7 @@ msgstr "Kobalt"
 #. (itstool) path: style-scheme/_description
 #: kate-dark.xml:24
 msgid "Dark color scheme used in the Kate text editor"
-msgstr "Schéma tmavých farieb používaná v textovom editore Kate"
+msgstr "Tmavá farebná schéma používaná v textovom editore Kate"
 
 # shceme desc
 #. (itstool) path: style-scheme/_description
@@ -404,24 +404,24 @@ msgstr "Tmavá schéma farieb využívajúca paletu farieb Tango"
 #. (itstool) path: solarized-dark.xml/style-scheme@_name
 #: solarized-dark.xml:23
 msgid "Solarized Dark"
-msgstr "Tmavo solarizovaná"
+msgstr "Solarized tmavá"
 
 # shceme desc
 #. (itstool) path: style-scheme/_description
 #: solarized-dark.xml:25
 msgid "Color scheme using Solarized dark color palette"
-msgstr "Schéma farieb využívajúca paletu tmavo solarizovaných farieb"
+msgstr "Farebná schéma využívajúca tmavú paletu Solarized"
 
 #. (itstool) path: solarized-light.xml/style-scheme@_name
 #: solarized-light.xml:23
 msgid "Solarized Light"
-msgstr "Svetlo solarizovaná"
+msgstr "Solarized svetlá"
 
 # shceme desc
 #. (itstool) path: style-scheme/_description
 #: solarized-light.xml:25
 msgid "Color scheme using Solarized light color palette"
-msgstr "Schéma farieb využívajúca paletu svetlo solarizovaných farieb"
+msgstr "Farebná schéma využívajúca svetlú paletu Solarized"
 
 # scheme name
 #. (itstool) path: tango.xml/style-scheme@_name
@@ -444,36 +444,45 @@ msgstr "Úryvky"
 msgid "Document Words"
 msgstr "Slová dokumentu"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:920
+#: gtksourceview/gtksourcebufferoutputstream.c:648
+#: gtksourceview/gtksourcefileloader.c:242
+#: gtksourceview/gtksourcefileloader.c:271
+#: gtksourceview/gtksourcefileloader.c:284
+#: gtksourceview/gtksourcefileloader.c:294
+#: gtksourceview/gtksourcefileloader.c:762
+msgid "File too big."
+msgstr "Súbor je príliš veľký."
+
+#: gtksourceview/gtksourcebufferoutputstream.c:992
 msgid "Invalid byte sequence in conversion input"
-msgstr "Neplatná postupnosť znakov vo vstupe konverzie"
+msgstr "Neplatná postupnosť bajtov na vstupe konverzie"
 
 # https://bugzilla.gnome.org/show_bug.cgi?id=629284
-#: gtksourceview/gtksourcebufferoutputstream.c:926
+#: gtksourceview/gtksourcebufferoutputstream.c:998
 #, c-format
 msgid "Error during conversion: %s"
 msgstr "Chyba počas konverzie: %s"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1019
+#: gtksourceview/gtksourcebufferoutputstream.c:1092
 #, c-format
 msgid "Conversion from character set “%s” to “UTF-8” is not supported"
 msgstr "Konverzia zo znakovej sady „%s“ na „UTF-8“ nie je podporovaná"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1025
+#: gtksourceview/gtksourcebufferoutputstream.c:1098
 #, c-format
 msgid "Could not open converter from “%s” to “UTF-8”"
 msgstr "Nepodarilo sa otvoriť nástroj na konverziu z „%s“ na „UTF-8“"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1085
+#: gtksourceview/gtksourcebufferoutputstream.c:1138
 msgid "Invalid object, not initialized"
-msgstr "Neplatný objekt, neinicializované"
+msgstr "Neplatný objekt, nie je inicializovaný"
 
 # PM: nebude lepšia postupnosť?
 #  style name
-#: gtksourceview/gtksourcebufferoutputstream.c:1293
+#: gtksourceview/gtksourcebufferoutputstream.c:1394
 #, c-format
 msgid "Incomplete UTF-8 sequence in input"
-msgstr "Neúplná sekvencia v kódovaní UTF-8 na vstupe"
+msgstr "Neúplná postupnosť UTF-8 na vstupe"
 
 #: gtksourceview/gtksourcecompletionlist.c:248
 #: gtksourceview/gtksourcecompletionlist.c:252
@@ -509,19 +518,19 @@ msgstr ""
 "Zvýrazňovanie jedného riadku zabralo príliš veľa času, zvýrazňovanie syntaxe "
 "bude zakázané"
 
-#: gtksourceview/gtksourcecontextengine.c:5712
+#: gtksourceview/gtksourcecontextengine.c:5716
 #, c-format
 msgid "context “%s” cannot contain a \\%%{...@start} command"
 msgstr "kontext „%s“ nemôže obsahovať príkaz \\%%{...@start}"
 
-#: gtksourceview/gtksourcecontextengine.c:5875
-#: gtksourceview/gtksourcecontextengine.c:5965
+#: gtksourceview/gtksourcecontextengine.c:5879
+#: gtksourceview/gtksourcecontextengine.c:5969
 #, c-format
 msgid "duplicated context id “%s”"
 msgstr "duplicitný identifikátor kontextu „%s“"
 
-#: gtksourceview/gtksourcecontextengine.c:6079
-#: gtksourceview/gtksourcecontextengine.c:6139
+#: gtksourceview/gtksourcecontextengine.c:6083
+#: gtksourceview/gtksourcecontextengine.c:6143
 #, c-format
 msgid ""
 "style override used with wildcard context reference in language “%s” in ref "
@@ -530,136 +539,140 @@ msgstr ""
 "prepisovanie štýlu použité s odkazmi na kontext pomocou náhradných znakov v "
 "jazyku „%s“ v odkaze „%s“"
 
-#: gtksourceview/gtksourcecontextengine.c:6153
+#: gtksourceview/gtksourcecontextengine.c:6157
 #, c-format
 msgid "invalid context reference “%s”"
 msgstr "neplatný kontextový odkaz „%s“"
 
-#: gtksourceview/gtksourcecontextengine.c:6172
-#: gtksourceview/gtksourcecontextengine.c:6182
+#: gtksourceview/gtksourcecontextengine.c:6176
+#: gtksourceview/gtksourcecontextengine.c:6186
 #, c-format
 msgid "unknown context “%s”"
 msgstr "neznámy kontext „%s“"
 
-#: gtksourceview/gtksourcecontextengine.c:6283
+#: gtksourceview/gtksourcecontextengine.c:6287
 #, c-format
 msgid "Missing main language definition (id = “%s”)."
 msgstr "Chýba hlavná definícia jazyka (identifikátor = „%s“)."
 
-#: gtksourceview/gtksourceencoding.c:136 gtksourceview/gtksourceencoding.c:179
-#: gtksourceview/gtksourceencoding.c:181 gtksourceview/gtksourceencoding.c:183
-#: gtksourceview/gtksourceencoding.c:185 gtksourceview/gtksourceencoding.c:187
+#: gtksourceview/gtksourceencoding.c:139 gtksourceview/gtksourceencoding.c:187
 #: gtksourceview/gtksourceencoding.c:189 gtksourceview/gtksourceencoding.c:191
+#: gtksourceview/gtksourceencoding.c:193 gtksourceview/gtksourceencoding.c:195
+#: gtksourceview/gtksourceencoding.c:197 gtksourceview/gtksourceencoding.c:199
 msgid "Unicode"
 msgstr "Unicode"
 
-#: gtksourceview/gtksourceencoding.c:150 gtksourceview/gtksourceencoding.c:174
-#: gtksourceview/gtksourceencoding.c:224 gtksourceview/gtksourceencoding.c:267
+#: gtksourceview/gtksourceencoding.c:153
+msgid "ASCII"
+msgstr "ASCII"
+
+#: gtksourceview/gtksourceencoding.c:156 gtksourceview/gtksourceencoding.c:182
+#: gtksourceview/gtksourceencoding.c:232 gtksourceview/gtksourceencoding.c:275
 msgid "Western"
 msgstr "západné"
 
-#: gtksourceview/gtksourceencoding.c:152 gtksourceview/gtksourceencoding.c:226
-#: gtksourceview/gtksourceencoding.c:263
+#: gtksourceview/gtksourceencoding.c:158 gtksourceview/gtksourceencoding.c:234
+#: gtksourceview/gtksourceencoding.c:271
 msgid "Central European"
 msgstr "stredoeurópske"
 
-#: gtksourceview/gtksourceencoding.c:154
+#: gtksourceview/gtksourceencoding.c:160
 msgid "South European"
 msgstr "juhoeurópske"
 
-#: gtksourceview/gtksourceencoding.c:156 gtksourceview/gtksourceencoding.c:170
-#: gtksourceview/gtksourceencoding.c:277
+#: gtksourceview/gtksourceencoding.c:162 gtksourceview/gtksourceencoding.c:178
+#: gtksourceview/gtksourceencoding.c:285
 msgid "Baltic"
 msgstr "pobaltské"
 
-#: gtksourceview/gtksourceencoding.c:158 gtksourceview/gtksourceencoding.c:228
-#: gtksourceview/gtksourceencoding.c:241 gtksourceview/gtksourceencoding.c:245
-#: gtksourceview/gtksourceencoding.c:247 gtksourceview/gtksourceencoding.c:265
+#: gtksourceview/gtksourceencoding.c:164 gtksourceview/gtksourceencoding.c:236
+#: gtksourceview/gtksourceencoding.c:249 gtksourceview/gtksourceencoding.c:253
+#: gtksourceview/gtksourceencoding.c:255 gtksourceview/gtksourceencoding.c:273
 msgid "Cyrillic"
 msgstr "Cyrilika"
 
-#: gtksourceview/gtksourceencoding.c:160 gtksourceview/gtksourceencoding.c:234
-#: gtksourceview/gtksourceencoding.c:275
+#: gtksourceview/gtksourceencoding.c:166 gtksourceview/gtksourceencoding.c:242
+#: gtksourceview/gtksourceencoding.c:283
 msgid "Arabic"
 msgstr "arabské"
 
-#: gtksourceview/gtksourceencoding.c:162 gtksourceview/gtksourceencoding.c:269
+#: gtksourceview/gtksourceencoding.c:168 gtksourceview/gtksourceencoding.c:277
 msgid "Greek"
 msgstr "grécke"
 
-#: gtksourceview/gtksourceencoding.c:164
+#: gtksourceview/gtksourceencoding.c:170
 msgid "Hebrew Visual"
 msgstr "hebrejské vizuálne"
 
-#: gtksourceview/gtksourceencoding.c:166 gtksourceview/gtksourceencoding.c:230
-#: gtksourceview/gtksourceencoding.c:271
+#: gtksourceview/gtksourceencoding.c:172 gtksourceview/gtksourceencoding.c:238
+#: gtksourceview/gtksourceencoding.c:279
 msgid "Turkish"
 msgstr "turecké"
 
-#: gtksourceview/gtksourceencoding.c:168
+#: gtksourceview/gtksourceencoding.c:174
 msgid "Nordic"
-msgstr "nordické"
+msgstr "severské"
 
-#: gtksourceview/gtksourceencoding.c:172
+#: gtksourceview/gtksourceencoding.c:176 gtksourceview/gtksourceencoding.c:264
+msgid "Thai"
+msgstr "thajské"
+
+#: gtksourceview/gtksourceencoding.c:180
 msgid "Celtic"
 msgstr "keltské"
 
-#: gtksourceview/gtksourceencoding.c:176
+#: gtksourceview/gtksourceencoding.c:184
 msgid "Romanian"
 msgstr "rumunské"
 
-#: gtksourceview/gtksourceencoding.c:194
+#: gtksourceview/gtksourceencoding.c:202
 msgid "Armenian"
 msgstr "arménske"
 
-#: gtksourceview/gtksourceencoding.c:196 gtksourceview/gtksourceencoding.c:198
-#: gtksourceview/gtksourceencoding.c:212
+#: gtksourceview/gtksourceencoding.c:204 gtksourceview/gtksourceencoding.c:206
+#: gtksourceview/gtksourceencoding.c:220
 msgid "Chinese Traditional"
 msgstr "čínske tradičné"
 
-#: gtksourceview/gtksourceencoding.c:200
+#: gtksourceview/gtksourceencoding.c:208
 msgid "Cyrillic/Russian"
 msgstr "Cyrilika/Ruština"
 
-#: gtksourceview/gtksourceencoding.c:203 gtksourceview/gtksourceencoding.c:205
-#: gtksourceview/gtksourceencoding.c:207 gtksourceview/gtksourceencoding.c:237
-#: gtksourceview/gtksourceencoding.c:252
+#: gtksourceview/gtksourceencoding.c:211 gtksourceview/gtksourceencoding.c:213
+#: gtksourceview/gtksourceencoding.c:215 gtksourceview/gtksourceencoding.c:245
+#: gtksourceview/gtksourceencoding.c:260
 msgid "Japanese"
 msgstr "japonské"
 
-#: gtksourceview/gtksourceencoding.c:210 gtksourceview/gtksourceencoding.c:239
-#: gtksourceview/gtksourceencoding.c:243 gtksourceview/gtksourceencoding.c:258
+#: gtksourceview/gtksourceencoding.c:218 gtksourceview/gtksourceencoding.c:247
+#: gtksourceview/gtksourceencoding.c:251 gtksourceview/gtksourceencoding.c:266
 msgid "Korean"
 msgstr "kórejské"
 
-#: gtksourceview/gtksourceencoding.c:215 gtksourceview/gtksourceencoding.c:217
-#: gtksourceview/gtksourceencoding.c:219
+#: gtksourceview/gtksourceencoding.c:223 gtksourceview/gtksourceencoding.c:225
+#: gtksourceview/gtksourceencoding.c:227
 msgid "Chinese Simplified"
 msgstr "čínske zjednodušené"
 
-#: gtksourceview/gtksourceencoding.c:221
+#: gtksourceview/gtksourceencoding.c:229
 msgid "Georgian"
 msgstr "gruzínske"
 
-#: gtksourceview/gtksourceencoding.c:232 gtksourceview/gtksourceencoding.c:273
+#: gtksourceview/gtksourceencoding.c:240 gtksourceview/gtksourceencoding.c:281
 msgid "Hebrew"
 msgstr "hebrejské"
 
-#: gtksourceview/gtksourceencoding.c:249
+#: gtksourceview/gtksourceencoding.c:257
 msgid "Cyrillic/Ukrainian"
 msgstr "Cyrilika/Ukrajinčina"
 
 #  style name
-#: gtksourceview/gtksourceencoding.c:254 gtksourceview/gtksourceencoding.c:260
-#: gtksourceview/gtksourceencoding.c:279
+#: gtksourceview/gtksourceencoding.c:262 gtksourceview/gtksourceencoding.c:268
+#: gtksourceview/gtksourceencoding.c:287
 msgid "Vietnamese"
 msgstr "vietnamské"
 
-#: gtksourceview/gtksourceencoding.c:256
-msgid "Thai"
-msgstr "thajské"
-
-#: gtksourceview/gtksourceencoding.c:485
+#: gtksourceview/gtksourceencoding.c:506
 msgid "Unknown"
 msgstr "Neznáme"
 
@@ -677,30 +690,26 @@ msgstr "Neznáme"
 #. * for a list of supported encodings.
 #. * Keep the same format: square brackets, single quotes, commas.
 #.
-#: gtksourceview/gtksourceencoding.c:628
+#: gtksourceview/gtksourceencoding.c:649
 msgid "['UTF-8', 'CURRENT', 'ISO-8859-15', 'UTF-16']"
 msgstr "['UTF-8', 'CURRENT', 'ISO-8859-2', 'ISO-8859-15']"
 
-#: gtksourceview/gtksourcefileloader.c:502
+#: gtksourceview/gtksourcefileloader.c:634
 msgid ""
 "There was an encoding conversion error so a fallback character was used."
-msgstr "Nastala chyba konverzie pri kódovaní a preto sa použil záchranný znak."
+msgstr "Pri konverzii kódovania nastala chyba, preto sa použil náhradný znak."
 
-#: gtksourceview/gtksourcefileloader.c:616
-msgid "File too big."
-msgstr "Súbor je príliš veľký."
-
-#: gtksourceview/gtksourcefileloader.c:771
+#: gtksourceview/gtksourcefileloader.c:899
 msgid "Not a regular file."
-msgstr "Nie je bežný súbor."
+msgstr "Nejde o obyčajný súbor."
 
-#: gtksourceview/gtksourcefilesaver.c:962
+#: gtksourceview/gtksourcefilesaver.c:958
 msgid "The file is externally modified."
-msgstr "Súbor je upravovaný externe."
+msgstr "Súbor bol zmenený mimo aplikácie."
 
-#: gtksourceview/gtksourcefilesaver.c:1403
+#: gtksourceview/gtksourcefilesaver.c:1399
 msgid "The buffer contains invalid characters."
-msgstr "Zásobník obsahuje neplatné znaky."
+msgstr "Textová vyrovnávacia pamäť obsahuje neplatné znaky."
 
 # laguage section
 #. *
@@ -718,12 +727,12 @@ msgstr "Zásobník obsahuje neplatné znaky."
 msgid "Others"
 msgstr "Ostatné"
 
-#: gtksourceview/gtksourcelanguage-parser-2.c:946
+#: gtksourceview/gtksourcelanguage-parser-2.c:957
 #, c-format
 msgid "Unknown id “%s” in regex “%s”"
 msgstr "Neznámy identifikátor „%s“ v regulárnom výraze „%s“"
 
-#: gtksourceview/gtksourcelanguage-parser-2.c:1176
+#: gtksourceview/gtksourcelanguage-parser-2.c:1187
 #, c-format
 msgid "in regex “%s”: backreferences are not supported"
 msgstr "pre regulárny výraz „%s“: spätné odkazy nie sú podporované"
@@ -736,7 +745,7 @@ msgstr "použitie \\C nie je podporované v definíciách jazyka"
 #. TODO: have a ChooserDialog?
 #: gtksourceview/gtksourcestyleschemechooserbutton.c:180
 msgid "Select a Style"
-msgstr "Výber štýlu"
+msgstr "Vybrať štýl"
 
 #: gtksourceview/gtksourcestyleschemechooserbutton.c:184
 msgid "_Cancel"
@@ -747,26 +756,26 @@ msgstr "_Zrušiť"
 msgid "_Select"
 msgstr "Vy_brať"
 
-#: gtksourceview/gtksourceview.c:1984
+#: gtksourceview/gtksourceview.c:2022
 msgid "All _Upper Case"
-msgstr "Všetko _veľkým písmom"
+msgstr "Všetko _veľkými písmenami"
 
-#: gtksourceview/gtksourceview.c:1988
+#: gtksourceview/gtksourceview.c:2026
 msgid "All _Lower Case"
-msgstr "Všetko _malým písmom"
+msgstr "Všetko _malými písmenami"
 
-#: gtksourceview/gtksourceview.c:1992
+#: gtksourceview/gtksourceview.c:2030
 msgid "_Invert Case"
-msgstr "Ob_rátiť veľkosť písma"
+msgstr "_Obrátiť veľkosť písmen"
 
-#: gtksourceview/gtksourceview.c:1996
+#: gtksourceview/gtksourceview.c:2034
 msgid "_Title Case"
-msgstr "_Počiatočné písmeno veľkým"
+msgstr "_Začiatočné písmená slov veľké"
 
 #  style name
-#: gtksourceview/gtksourceview.c:2000
+#: gtksourceview/gtksourceview.c:2038
 msgid "C_hange Case"
-msgstr "Z_meniť veľkosť písma"
+msgstr "Z_meniť veľkosť písmen"
 
 #: gtksourceview/implregex.c:615
 msgid "hexadecimal digit or “}” expected"
@@ -798,16 +807,16 @@ msgstr "neplatný symbolický odkaz"
 
 #: gtksourceview/implregex.c:779
 msgid "stray final “\\”"
-msgstr "zabudnuté koncové „\\“"
+msgstr "nadbytočné koncové „\\“"
 
 #: gtksourceview/implregex.c:783
 msgid "unknown escape sequence"
-msgstr "neznáma špeciálna (escape) sekvencia"
+msgstr "neznáma úniková sekvencia"
 
 #: gtksourceview/implregex.c:793
 #, c-format
 msgid "Error while parsing replacement text “%s” at char %lu: %s"
-msgstr "Chyba počas analyzovania nahrádzajúceho textu „%s“ pri znaku %lu: %s"
+msgstr "Chyba pri analýze náhradného textu „%s“ na pozícii znaku %lu: %s"
 
 #: gtksourceview/vim/gtksourceviminsert.c:523
 msgid "-- INSERT --"
