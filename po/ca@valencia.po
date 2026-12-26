@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gtksourceview\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gtksourceview/issues\n"
-"POT-Creation-Date: 2026-11-05 14:33+0000\n"
-"PO-Revision-Date: 2026-12-03 13:56+0000\n"
+"POT-Creation-Date: 2026-12-14 10:03+0000\n"
+"PO-Revision-Date: 2026-12-26 23:19+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
 "Language: ca@valencia\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Minairó 1.17.0\n"
+"X-Generator: Minairó 1.20.0\n"
 
 #. (itstool) path: abnf.lang/language@_section
 #. (itstool) path: actionscript.lang/language@_section
@@ -405,7 +405,7 @@ msgstr "Retalls"
 msgid "Document Words"
 msgstr "Paraules del document"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:607
+#: gtksourceview/gtksourcebufferoutputstream.c:648
 #: gtksourceview/gtksourcefileloader.c:242
 #: gtksourceview/gtksourcefileloader.c:271
 #: gtksourceview/gtksourcefileloader.c:284
@@ -414,30 +414,30 @@ msgstr "Paraules del document"
 msgid "File too big."
 msgstr "Fitxer massa gran."
 
-#: gtksourceview/gtksourcebufferoutputstream.c:949
+#: gtksourceview/gtksourcebufferoutputstream.c:992
 msgid "Invalid byte sequence in conversion input"
 msgstr "La seqüència de bytes a l'entrada de conversió no és vàlida"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:955
+#: gtksourceview/gtksourcebufferoutputstream.c:998
 #, c-format
 msgid "Error during conversion: %s"
 msgstr "S'ha produït un error durant la conversió: %s"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1048
+#: gtksourceview/gtksourcebufferoutputstream.c:1092
 #, c-format
 msgid "Conversion from character set “%s” to “UTF-8” is not supported"
 msgstr "No es pot realitzar la conversió del joc de caràcters «%s» a «UTF-8»"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1054
+#: gtksourceview/gtksourcebufferoutputstream.c:1098
 #, c-format
 msgid "Could not open converter from “%s” to “UTF-8”"
 msgstr "No s'ha pogut obrir el conversor de «%s» a «UTF-8»"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1122
+#: gtksourceview/gtksourcebufferoutputstream.c:1138
 msgid "Invalid object, not initialized"
 msgstr "L'objecte no és vàlid, no s'ha inicialitzat"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1343
+#: gtksourceview/gtksourcebufferoutputstream.c:1394
 #, c-format
 msgid "Incomplete UTF-8 sequence in input"
 msgstr "L'entrada conté una seqüència UTF-8 incompleta"
@@ -512,119 +512,123 @@ msgstr "context desconegut «%s»"
 msgid "Missing main language definition (id = “%s”)."
 msgstr "Falta la definició del llenguatge principal (id = «%s»)."
 
-#: gtksourceview/gtksourceencoding.c:136 gtksourceview/gtksourceencoding.c:179
-#: gtksourceview/gtksourceencoding.c:181 gtksourceview/gtksourceencoding.c:183
-#: gtksourceview/gtksourceencoding.c:185 gtksourceview/gtksourceencoding.c:187
+#: gtksourceview/gtksourceencoding.c:139 gtksourceview/gtksourceencoding.c:187
 #: gtksourceview/gtksourceencoding.c:189 gtksourceview/gtksourceencoding.c:191
+#: gtksourceview/gtksourceencoding.c:193 gtksourceview/gtksourceencoding.c:195
+#: gtksourceview/gtksourceencoding.c:197 gtksourceview/gtksourceencoding.c:199
 msgid "Unicode"
 msgstr "Unicode"
 
-#: gtksourceview/gtksourceencoding.c:150 gtksourceview/gtksourceencoding.c:174
-#: gtksourceview/gtksourceencoding.c:224 gtksourceview/gtksourceencoding.c:267
+#: gtksourceview/gtksourceencoding.c:153
+msgid "ASCII"
+msgstr "ASCII"
+
+#: gtksourceview/gtksourceencoding.c:156 gtksourceview/gtksourceencoding.c:182
+#: gtksourceview/gtksourceencoding.c:232 gtksourceview/gtksourceencoding.c:275
 msgid "Western"
 msgstr "Occidental"
 
-#: gtksourceview/gtksourceencoding.c:152 gtksourceview/gtksourceencoding.c:226
-#: gtksourceview/gtksourceencoding.c:263
+#: gtksourceview/gtksourceencoding.c:158 gtksourceview/gtksourceencoding.c:234
+#: gtksourceview/gtksourceencoding.c:271
 msgid "Central European"
 msgstr "Centreeuropeu"
 
-#: gtksourceview/gtksourceencoding.c:154
+#: gtksourceview/gtksourceencoding.c:160
 msgid "South European"
 msgstr "Sud-europeu"
 
-#: gtksourceview/gtksourceencoding.c:156 gtksourceview/gtksourceencoding.c:170
-#: gtksourceview/gtksourceencoding.c:277
+#: gtksourceview/gtksourceencoding.c:162 gtksourceview/gtksourceencoding.c:178
+#: gtksourceview/gtksourceencoding.c:285
 msgid "Baltic"
 msgstr "Bàltic"
 
-#: gtksourceview/gtksourceencoding.c:158 gtksourceview/gtksourceencoding.c:228
-#: gtksourceview/gtksourceencoding.c:241 gtksourceview/gtksourceencoding.c:245
-#: gtksourceview/gtksourceencoding.c:247 gtksourceview/gtksourceencoding.c:265
+#: gtksourceview/gtksourceencoding.c:164 gtksourceview/gtksourceencoding.c:236
+#: gtksourceview/gtksourceencoding.c:249 gtksourceview/gtksourceencoding.c:253
+#: gtksourceview/gtksourceencoding.c:255 gtksourceview/gtksourceencoding.c:273
 msgid "Cyrillic"
 msgstr "Ciríl·lic"
 
-#: gtksourceview/gtksourceencoding.c:160 gtksourceview/gtksourceencoding.c:234
-#: gtksourceview/gtksourceencoding.c:275
+#: gtksourceview/gtksourceencoding.c:166 gtksourceview/gtksourceencoding.c:242
+#: gtksourceview/gtksourceencoding.c:283
 msgid "Arabic"
 msgstr "Aràbic"
 
-#: gtksourceview/gtksourceencoding.c:162 gtksourceview/gtksourceencoding.c:269
+#: gtksourceview/gtksourceencoding.c:168 gtksourceview/gtksourceencoding.c:277
 msgid "Greek"
 msgstr "Grec"
 
-#: gtksourceview/gtksourceencoding.c:164
+#: gtksourceview/gtksourceencoding.c:170
 msgid "Hebrew Visual"
 msgstr "Hebreu visual"
 
-#: gtksourceview/gtksourceencoding.c:166 gtksourceview/gtksourceencoding.c:230
-#: gtksourceview/gtksourceencoding.c:271
+#: gtksourceview/gtksourceencoding.c:172 gtksourceview/gtksourceencoding.c:238
+#: gtksourceview/gtksourceencoding.c:279
 msgid "Turkish"
 msgstr "Turc"
 
-#: gtksourceview/gtksourceencoding.c:168
+#: gtksourceview/gtksourceencoding.c:174
 msgid "Nordic"
 msgstr "Nòrdic"
 
-#: gtksourceview/gtksourceencoding.c:172
-msgid "Celtic"
-msgstr "Cèltic"
-
-#: gtksourceview/gtksourceencoding.c:176
-msgid "Romanian"
-msgstr "Romanés"
-
-#: gtksourceview/gtksourceencoding.c:194
-msgid "Armenian"
-msgstr "Armeni"
-
-#: gtksourceview/gtksourceencoding.c:196 gtksourceview/gtksourceencoding.c:198
-#: gtksourceview/gtksourceencoding.c:212
-msgid "Chinese Traditional"
-msgstr "Xinés tradicional"
-
-#: gtksourceview/gtksourceencoding.c:200
-msgid "Cyrillic/Russian"
-msgstr "Ciríl·lic/Rus"
-
-#: gtksourceview/gtksourceencoding.c:203 gtksourceview/gtksourceencoding.c:205
-#: gtksourceview/gtksourceencoding.c:207 gtksourceview/gtksourceencoding.c:237
-#: gtksourceview/gtksourceencoding.c:252
-msgid "Japanese"
-msgstr "Japonés"
-
-#: gtksourceview/gtksourceencoding.c:210 gtksourceview/gtksourceencoding.c:239
-#: gtksourceview/gtksourceencoding.c:243 gtksourceview/gtksourceencoding.c:258
-msgid "Korean"
-msgstr "Coreà"
-
-#: gtksourceview/gtksourceencoding.c:215 gtksourceview/gtksourceencoding.c:217
-#: gtksourceview/gtksourceencoding.c:219
-msgid "Chinese Simplified"
-msgstr "Xinés simplificat"
-
-#: gtksourceview/gtksourceencoding.c:221
-msgid "Georgian"
-msgstr "Georgià"
-
-#: gtksourceview/gtksourceencoding.c:232 gtksourceview/gtksourceencoding.c:273
-msgid "Hebrew"
-msgstr "Hebreu"
-
-#: gtksourceview/gtksourceencoding.c:249
-msgid "Cyrillic/Ukrainian"
-msgstr "Ciríl·lic/Ucraïnés"
-
-#: gtksourceview/gtksourceencoding.c:254 gtksourceview/gtksourceencoding.c:260
-#: gtksourceview/gtksourceencoding.c:279
-msgid "Vietnamese"
-msgstr "Vietnamita"
-
-#: gtksourceview/gtksourceencoding.c:256
+#: gtksourceview/gtksourceencoding.c:176 gtksourceview/gtksourceencoding.c:264
 msgid "Thai"
 msgstr "Tailandés"
 
-#: gtksourceview/gtksourceencoding.c:485
+#: gtksourceview/gtksourceencoding.c:180
+msgid "Celtic"
+msgstr "Cèltic"
+
+#: gtksourceview/gtksourceencoding.c:184
+msgid "Romanian"
+msgstr "Romanés"
+
+#: gtksourceview/gtksourceencoding.c:202
+msgid "Armenian"
+msgstr "Armeni"
+
+#: gtksourceview/gtksourceencoding.c:204 gtksourceview/gtksourceencoding.c:206
+#: gtksourceview/gtksourceencoding.c:220
+msgid "Chinese Traditional"
+msgstr "Xinés tradicional"
+
+#: gtksourceview/gtksourceencoding.c:208
+msgid "Cyrillic/Russian"
+msgstr "Ciríl·lic/Rus"
+
+#: gtksourceview/gtksourceencoding.c:211 gtksourceview/gtksourceencoding.c:213
+#: gtksourceview/gtksourceencoding.c:215 gtksourceview/gtksourceencoding.c:245
+#: gtksourceview/gtksourceencoding.c:260
+msgid "Japanese"
+msgstr "Japonés"
+
+#: gtksourceview/gtksourceencoding.c:218 gtksourceview/gtksourceencoding.c:247
+#: gtksourceview/gtksourceencoding.c:251 gtksourceview/gtksourceencoding.c:266
+msgid "Korean"
+msgstr "Coreà"
+
+#: gtksourceview/gtksourceencoding.c:223 gtksourceview/gtksourceencoding.c:225
+#: gtksourceview/gtksourceencoding.c:227
+msgid "Chinese Simplified"
+msgstr "Xinés simplificat"
+
+#: gtksourceview/gtksourceencoding.c:229
+msgid "Georgian"
+msgstr "Georgià"
+
+#: gtksourceview/gtksourceencoding.c:240 gtksourceview/gtksourceencoding.c:281
+msgid "Hebrew"
+msgstr "Hebreu"
+
+#: gtksourceview/gtksourceencoding.c:257
+msgid "Cyrillic/Ukrainian"
+msgstr "Ciríl·lic/Ucraïnés"
+
+#: gtksourceview/gtksourceencoding.c:262 gtksourceview/gtksourceencoding.c:268
+#: gtksourceview/gtksourceencoding.c:287
+msgid "Vietnamese"
+msgstr "Vietnamita"
+
+#: gtksourceview/gtksourceencoding.c:506
 msgid "Unknown"
 msgstr "Desconeguda"
 
@@ -642,7 +646,7 @@ msgstr "Desconeguda"
 #. * for a list of supported encodings.
 #. * Keep the same format: square brackets, single quotes, commas.
 #.
-#: gtksourceview/gtksourceencoding.c:628
+#: gtksourceview/gtksourceencoding.c:649
 msgid "['UTF-8', 'CURRENT', 'ISO-8859-15', 'UTF-16']"
 msgstr "['UTF-8', 'CURRENT', 'ISO-8859-15', 'UTF-16']"
 
@@ -657,11 +661,11 @@ msgstr ""
 msgid "Not a regular file."
 msgstr "El fitxer no és normal."
 
-#: gtksourceview/gtksourcefilesaver.c:962
+#: gtksourceview/gtksourcefilesaver.c:958
 msgid "The file is externally modified."
 msgstr "S'ha modificat el fitxer externament."
 
-#: gtksourceview/gtksourcefilesaver.c:1403
+#: gtksourceview/gtksourcefilesaver.c:1399
 msgid "The buffer contains invalid characters."
 msgstr "La memòria intermèdia conté caràcters invàlids."
 
@@ -707,23 +711,23 @@ msgstr "_Cancel·la"
 msgid "_Select"
 msgstr "_Selecciona"
 
-#: gtksourceview/gtksourceview.c:1977
+#: gtksourceview/gtksourceview.c:2022
 msgid "All _Upper Case"
 msgstr "Tot en majúsc_ules"
 
-#: gtksourceview/gtksourceview.c:1981
+#: gtksourceview/gtksourceview.c:2026
 msgid "All _Lower Case"
 msgstr "Tot en minúscu_les"
 
-#: gtksourceview/gtksourceview.c:1985
+#: gtksourceview/gtksourceview.c:2030
 msgid "_Invert Case"
 msgstr "_Inverteix les majúscules/minúscules"
 
-#: gtksourceview/gtksourceview.c:1989
+#: gtksourceview/gtksourceview.c:2034
 msgid "_Title Case"
 msgstr "Majúscules/minúscules del _títol"
 
-#: gtksourceview/gtksourceview.c:1993
+#: gtksourceview/gtksourceview.c:2038
 msgid "C_hange Case"
 msgstr "Ca_nvia les majúscules/minúscules"
 
