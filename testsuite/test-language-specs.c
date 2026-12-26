@@ -51,7 +51,6 @@ main (int   argc,
 
 	skipped = g_hash_table_new (g_str_hash, g_str_equal);
 
-	g_hash_table_add (skipped, (char *)"gdb-log");
 	g_hash_table_add (skipped, (char *)"jsdoc");
 	g_hash_table_add (skipped, (char *)"js-expr");
 	g_hash_table_add (skipped, (char *)"js-fn");
