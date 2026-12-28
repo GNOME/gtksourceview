@@ -5,21 +5,21 @@
 # Raivis Dejus <orvils@gmail.com>, 2006, 2007.
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2010.
 # Rūdofls Mazurs <rudolfs.mazurs@gmail.com>, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2021, 2022.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: lv\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gtksourceview/issues\n"
-"POT-Creation-Date: 2022-03-21 18:59+0000\n"
-"PO-Revision-Date: 2022-03-27 23:27+0300\n"
-"Last-Translator: Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>\n"
-"Language-Team: Latvian <lata-l10n@googlegroups.com>\n"
+"POT-Creation-Date: 2026-12-14 09:25+0000\n"
+"PO-Revision-Date: 2026-12-28 17:30+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 :"
-" 2);\n"
-"X-Generator: Lokalize 21.08.1\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
 "X-Launchpad-Export-Date: 2009-01-04 13:24+0000\n"
 
 #. (itstool) path: abnf.lang/language@_section
@@ -92,21 +92,7 @@ msgstr ""
 #. (itstool) path: vbnet.lang/language@_section
 #. (itstool) path: verilog.lang/language@_section
 #. (itstool) path: vhdl.lang/language@_section
-#: abnf.lang:30 actionscript.lang:24 ada.lang:25 ansforth94.lang:24 asp.lang:23
-#: automake.lang:23 bennugd.lang:22 bluespec.lang:21 boo.lang:23 cg.lang:23
-#: chdr.lang:24 c.lang:24 cobol.lang:26 commonlisp.lang:24 cpphdr.lang:24
-#: cpp.lang:25 csharp.lang:26 cuda.lang:22 dart.lang:22 d.lang:29
-#: docker.lang:21 eiffel.lang:23 erlang.lang:23 forth.lang:23 fortran.lang:24
-#: fsharp.lang:24 genie.lang:23 glsl.lang:30 go.lang:24 gradle.lang:21
-#: groovy.lang:24 haskell.lang:24 haskell-literate.lang:23 haxe.lang:34
-#: idl.lang:23 java.lang:24 j.lang:23 kotlin.lang:24 lean.lang:23 lex.lang:24
-#: llvm.lang:22 logtalk.lang:23 makefile.lang:22 meson.lang:23 nemerle.lang:23
-#: netrexx.lang:23 objc.lang:23 objj.lang:26 ocaml.lang:26 ooc.lang:23
-#: opal.lang:23 opencl.lang:23 pascal.lang:24 pig.lang:26 powershell.lang:23
-#: prolog.lang:23 rust.lang:35 scala.lang:24 scheme.lang:23 sml.lang:23
-#: solidity.lang:28 sparql.lang:23 sql.lang:23 swift.lang:24
-#: systemverilog.lang:21 thrift.lang:20 vala.lang:27 vbnet.lang:23
-#: verilog.lang:23 vhdl.lang:23
+#: abnf.lang:30 actionscript.lang:24 ada.lang:25 ansforth94.lang:24 asp.lang:23 automake.lang:23 bennugd.lang:22 bluespec.lang:21 boo.lang:23 cg.lang:23 chdr.lang:24 c.lang:24 cobol.lang:26 commonlisp.lang:24 cpphdr.lang:24 cpp.lang:25 csharp.lang:26 cuda.lang:22 dart.lang:22 d.lang:29 docker.lang:21 eiffel.lang:23 erlang.lang:23 forth.lang:23 fortran.lang:24 fsharp.lang:24 genie.lang:23 glsl.lang:30 go.lang:24 gradle.lang:21 groovy.lang:24 haskell.lang:24 haskell-literate.lang:23 haxe.lang:34 idl.lang:23 java.lang:24 j.lang:23 kotlin.lang:24 lean.lang:23 lex.lang:24 llvm.lang:22 logtalk.lang:23 makefile.lang:22 meson.lang:23 nemerle.lang:23 netrexx.lang:23 objc.lang:23 objj.lang:26 ocaml.lang:26 ooc.lang:23 opal.lang:23 opencl.lang:23 pascal.lang:24 pig.lang:26 powershell.lang:23 prolog.lang:23 rust.lang:35 scala.lang:24 scheme.lang:23 sml.lang:23 solidity.lang:28 sparql.lang:23 sql.lang:23 swift.lang:24 systemverilog.lang:21 thrift.lang:20 vala.lang:27 vbnet.lang:23 verilog.lang:23 vhdl.lang:23
 msgid "Source"
 msgstr "Avots"
 
@@ -135,11 +121,7 @@ msgstr "Avots"
 #. (itstool) path: texinfo.lang/language@_section
 #. (itstool) path: xml.lang/language@_section
 #. (itstool) path: xslt.lang/language@_section
-#: asciidoc.lang:22 bibtex.lang:23 docbook.lang:23 dtd.lang:23 dtl.lang:25
-#: erb-html.lang:20 erb-js.lang:20 erb.lang:20 gtk-doc.lang:24 haddock.lang:23
-#: html.lang:25 jade.lang:24 jsdoc.lang:23 latex.lang:24 mallard.lang:22
-#: markdown.lang:25 mediawiki.lang:22 mxml.lang:23 rst.lang:22 sweave.lang:24
-#: t2t.lang:23 tera.lang:23 texinfo.lang:24 xml.lang:26 xslt.lang:23
+#: asciidoc.lang:22 bibtex.lang:23 docbook.lang:23 dtd.lang:23 dtl.lang:25 erb-html.lang:20 erb-js.lang:20 erb.lang:20 gtk-doc.lang:24 haddock.lang:23 html.lang:25 jade.lang:24 jsdoc.lang:23 latex.lang:24 mallard.lang:22 markdown.lang:25 mediawiki.lang:22 mxml.lang:23 rst.lang:22 sweave.lang:24 t2t.lang:23 tera.lang:23 texinfo.lang:24 xml.lang:26 xslt.lang:23
 msgid "Markup"
 msgstr "Marķējums"
 
@@ -174,17 +156,7 @@ msgstr "Marķējums"
 #. (itstool) path: typescript-type-expressions.lang/language@_section
 #. (itstool) path: typescript-type-generics.lang/language@_section
 #. (itstool) path: typescript-type-literals.lang/language@_section
-#: awk.lang:23 dosbatch.lang:23 fish.lang:19 gdscript.lang:22
-#: javascript-expressions.lang:27 javascript-functions-classes.lang:27
-#: javascript.lang:27 javascript-literals.lang:27 javascript-modules.lang:27
-#: javascript-statements.lang:27 javascript-values.lang:27 jsx.lang:23
-#: lua.lang:23 m4.lang:23 perl.lang:25 php.lang:28 python3.lang:23
-#: python.lang:27 ruby.lang:27 sh.lang:24 tcl.lang:23
-#: typescript-js-expressions.lang:23 typescript-js-functions-classes.lang:23
-#: typescript-js-literals.lang:23 typescript-js-modules.lang:23
-#: typescript-js-statements.lang:23 typescript-jsx.lang:23 typescript.lang:23
-#: typescript-type-expressions.lang:23 typescript-type-generics.lang:23
-#: typescript-type-literals.lang:23
+#: awk.lang:23 dosbatch.lang:23 fish.lang:19 gdscript.lang:22 javascript-expressions.lang:27 javascript-functions-classes.lang:27 javascript.lang:27 javascript-literals.lang:27 javascript-modules.lang:27 javascript-statements.lang:27 javascript-values.lang:27 jsx.lang:23 lua.lang:23 m4.lang:23 perl.lang:25 php.lang:28 python3.lang:23 python.lang:27 ruby.lang:27 sh.lang:24 tcl.lang:23 typescript-js-expressions.lang:23 typescript-js-functions-classes.lang:23 typescript-js-literals.lang:23 typescript-js-modules.lang:23 typescript-js-statements.lang:23 typescript-jsx.lang:23 typescript.lang:23 typescript-type-expressions.lang:23 typescript-type-generics.lang:23 typescript-type-literals.lang:23
 msgid "Script"
 msgstr "Skripts"
 
@@ -222,12 +194,7 @@ msgstr "CG Shader valoda"
 #. (itstool) path: yacc.lang/language@_section
 #. (itstool) path: yaml.lang/language@_section
 #. (itstool) path: yara.lang/language@_section
-#: changelog.lang:24 cmake.lang:23 css.lang:26 csv.lang:23 desktop.lang:24
-#: diff.lang:23 dot.lang:23 dpatch.lang:23 ftl.lang:23 gdb-log.lang:18
-#: gtkrc.lang:24 ini.lang:22 json.lang:29 less.lang:23 libtool.lang:23
-#: logcat.lang:23 nsis.lang:23 ocl.lang:32 pkgconfig.lang:23 po.lang:23
-#: protobuf.lang:21 puppet.lang:23 rpmspec.lang:24 scss.lang:23
-#: terraform.lang:23 toml.lang:23 yacc.lang:23 yaml.lang:21 yara.lang:26
+#: changelog.lang:24 cmake.lang:23 css.lang:26 csv.lang:23 desktop.lang:24 diff.lang:23 dot.lang:23 dpatch.lang:23 ftl.lang:23 gdb-log.lang:18 gtkrc.lang:24 ini.lang:22 json.lang:29 less.lang:23 libtool.lang:23 logcat.lang:23 nsis.lang:23 ocl.lang:32 pkgconfig.lang:23 po.lang:23 protobuf.lang:21 puppet.lang:23 rpmspec.lang:24 scss.lang:23 terraform.lang:23 toml.lang:23 yacc.lang:23 yaml.lang:21 yara.lang:26
 msgid "Other"
 msgstr "Citi"
 
@@ -263,11 +230,9 @@ msgstr "Django veidne"
 #. (itstool) path: R.lang/language@_section
 #. (itstool) path: scilab.lang/language@_section
 #. (itstool) path: star.lang/language@_section
-#: fcl.lang:23 gap.lang:23 idl-exelis.lang:20 imagej.lang:23 julia.lang:23
-#: matlab.lang:25 maxima.lang:24 modelica.lang:25 octave.lang:25 R.lang:25
-#: scilab.lang:23 star.lang:28
+#: fcl.lang:23 gap.lang:23 idl-exelis.lang:20 imagej.lang:23 julia.lang:23 matlab.lang:25 maxima.lang:24 modelica.lang:25 octave.lang:25 R.lang:25 scilab.lang:23 star.lang:28
 msgid "Scientific"
-msgstr "Zinātnisks"
+msgstr "Zinātniskās"
 
 #. (itstool) path: gdb-log.lang/language@_name
 #: gdb-log.lang:18
@@ -307,7 +272,7 @@ msgstr "Adwaita tumšs"
 #. (itstool) path: style-scheme/_description
 #: Adwaita-dark.xml:22 Adwaita.xml:22
 msgid "An style scheme for Adwaita"
-msgstr "Adwaita stila salikums"
+msgstr "Adwaita stila shēma"
 
 #. (itstool) path: Adwaita.xml/style-scheme@_name
 #: Adwaita.xml:20
@@ -336,7 +301,6 @@ msgstr "Klasiskā krāsu shēma"
 
 #. (itstool) path: cobalt-light.xml/style-scheme@_name
 #: cobalt-light.xml:20
-#| msgid "Cobalt"
 msgid "Cobalt Light"
 msgstr "Kobalts gaišs"
 
@@ -400,7 +364,7 @@ msgstr "Tango"
 msgid "Color scheme using Tango color palette"
 msgstr "Krāsu shēma, izmantojot Tango krāsu paleti"
 
-#: gtksourceview/completion-providers/snippets/gtksourcecompletionsnippets.c:407
+#: gtksourceview/completion-providers/snippets/gtksourcecompletionsnippets.c:461
 msgid "Snippets"
 msgstr "Fragmenti"
 
@@ -408,41 +372,44 @@ msgstr "Fragmenti"
 msgid "Document Words"
 msgstr "Dokumenta vārdi"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:838
-msgid "Invalid byte sequence in conversion input"
-msgstr "Nepareiza baitu secība konversijas ievadē"
+#: gtksourceview/gtksourcebufferoutputstream.c:648 gtksourceview/gtksourcefileloader.c:301 gtksourceview/gtksourcefileloader.c:678 gtksourceview/gtksourcefileloader.c:707 gtksourceview/gtksourcefileloader.c:720 gtksourceview/gtksourcefileloader.c:730 gtksourceview/gtksourcefileloader.c:1384
+msgid "File too big."
+msgstr "Datne ir pārāk liela."
 
-#: gtksourceview/gtksourcebufferoutputstream.c:844
+#: gtksourceview/gtksourcebufferoutputstream.c:992
+msgid "Invalid byte sequence in conversion input"
+msgstr "Nederīga baitu secība konversijas ievadē"
+
+#: gtksourceview/gtksourcebufferoutputstream.c:998
 #, c-format
 msgid "Error during conversion: %s"
 msgstr "Kļūda, konversējot — %s"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:925
+#: gtksourceview/gtksourcebufferoutputstream.c:1092
 #, c-format
 msgid "Conversion from character set “%s” to “UTF-8” is not supported"
-msgstr "Pārveidošana no rakstzīmju kopas “%s” uz “UTF-8” nav atbalstīta"
+msgstr "Pārveidošana no rakstzīmju kopas „%s” uz „UTF-8” nav atbalstīta"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:931
+#: gtksourceview/gtksourcebufferoutputstream.c:1098
 #, c-format
 msgid "Could not open converter from “%s” to “UTF-8”"
-msgstr "Nevarēja atvērt pārveidotāju no “%s” uz “UTF-8”"
+msgstr "Nevarēja atvērt pārveidotāju no „%s” uz „UTF-8”"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:991
+#: gtksourceview/gtksourcebufferoutputstream.c:1138
 msgid "Invalid object, not initialized"
 msgstr "Nederīgs objekts, nav inicializēts"
 
-#: gtksourceview/gtksourcebufferoutputstream.c:1183
+#: gtksourceview/gtksourcebufferoutputstream.c:1394
 #, c-format
 msgid "Incomplete UTF-8 sequence in input"
-msgstr "Nepilnīga UTF-8 sekvence ievadē"
+msgstr "Nepilnīga UTF-8 secība ievadē"
 
-#: gtksourceview/gtksourcecompletionlist.c:206
-#: gtksourceview/gtksourcecompletionlist.c:210
+#: gtksourceview/gtksourcecompletionlist.c:248 gtksourceview/gtksourcecompletionlist.c:252
 #, c-format
 msgid "%d of %u"
 msgstr "%d no %u"
 
-#: gtksourceview/gtksourcecompletionlist.ui:59
+#: gtksourceview/gtksourcecompletionlist.ui:56
 msgid "_Details"
 msgstr "_Sīkāka informācija"
 
@@ -450,177 +417,152 @@ msgstr "_Sīkāka informācija"
 #. * named sub-patterns with the same name or if resulting regex is
 #. * too long. In this case fixing lang file helps (e.g. renaming
 #. * subpatterns, making huge keywords use bigger prefixes, etc.)
-#: gtksourceview/gtksourcecontextengine.c:3124
+#: gtksourceview/gtksourcecontextengine.c:3524
 #, c-format
 msgid ""
-"Cannot create a regex for all the transitions, the syntax highlighting "
-"process will be slower than usual.\n"
+"Cannot create a regex for all the transitions, the syntax highlighting process will be slower than usual.\n"
 "The error was: %s"
 msgstr ""
-"Nevar izveidot regulāro izteiksmi (regexp) visām pārejām, sintakses "
-"izcelšanas process var būt lēnāks kā parasti.\n"
+"Nevar izveidot regulāro izteiksmi visām pārejām, sintakses izcelšana būs lēnāka nekā parasti.\n"
 "Kļūda: %s"
 
-#: gtksourceview/gtksourcecontextengine.c:4458
-msgid ""
-"Highlighting a single line took too much time, syntax highlighting will be "
-"disabled"
-msgstr ""
-"Vienas rindas izcelšana aizņēma pārāk daudz laika, sintakses izcelšana tiks "
-"izslēgta"
+#: gtksourceview/gtksourcecontextengine.c:5033
+msgid "Highlighting a single line took too much time, syntax highlighting will be disabled"
+msgstr "Vienas rindas izcelšana aizņēma pārāk daudz laika, sintakses izcelšana tiks atspējota"
 
-#: gtksourceview/gtksourcecontextengine.c:5708
+#: gtksourceview/gtksourcecontextengine.c:6348
 #, c-format
 msgid "context “%s” cannot contain a \\%%{...@start} command"
-msgstr "konteksts “%s” nevar saturēt \\%%{...@start} komandu"
+msgstr "konteksts „%s” nevar saturēt \\%%{...@start} komandu"
 
-#: gtksourceview/gtksourcecontextengine.c:5871
-#: gtksourceview/gtksourcecontextengine.c:5961
+#: gtksourceview/gtksourcecontextengine.c:6531 gtksourceview/gtksourcecontextengine.c:6621
 #, c-format
 msgid "duplicated context id “%s”"
-msgstr "konteksta id “%s” dublikāts"
+msgstr "konteksta id „%s” dublikāts"
 
-#: gtksourceview/gtksourcecontextengine.c:6075
-#: gtksourceview/gtksourcecontextengine.c:6135
+#: gtksourceview/gtksourcecontextengine.c:6735 gtksourceview/gtksourcecontextengine.c:6797
 #, c-format
-msgid ""
-"style override used with wildcard context reference in language “%s” in ref "
-"“%s”"
-msgstr ""
-"stila aizstāšana izmantojot aizstājējzīmes konteksta norādi valodā “%s” "
-"norādē “%s”"
+msgid "style override used with wildcard context reference in language “%s” in ref “%s”"
+msgstr "stila pārdefinēšana, izmantojot aizstājējzīmes konteksta norādi valodā „%s” norādē „%s”"
 
-#: gtksourceview/gtksourcecontextengine.c:6149
+#: gtksourceview/gtksourcecontextengine.c:6811
 #, c-format
 msgid "invalid context reference “%s”"
-msgstr "nederīga konteksta norāde “%s”"
+msgstr "nederīga konteksta norāde „%s”"
 
-#: gtksourceview/gtksourcecontextengine.c:6168
-#: gtksourceview/gtksourcecontextengine.c:6178
+#: gtksourceview/gtksourcecontextengine.c:6830 gtksourceview/gtksourcecontextengine.c:6840
 #, c-format
 msgid "unknown context “%s”"
-msgstr "nezināms konteksts “%s”"
+msgstr "nezināms konteksts „%s”"
 
-#: gtksourceview/gtksourcecontextengine.c:6279
+#: gtksourceview/gtksourcecontextengine.c:6941
 #, c-format
 msgid "Missing main language definition (id = “%s”)."
-msgstr "Trūkst galvenās valodas definīcija (id = “%s”)."
+msgstr "Trūkst galvenās valodas definīcijas (id = „%s”)."
 
-#: gtksourceview/gtksourceencoding.c:136 gtksourceview/gtksourceencoding.c:179
-#: gtksourceview/gtksourceencoding.c:181 gtksourceview/gtksourceencoding.c:183
-#: gtksourceview/gtksourceencoding.c:185 gtksourceview/gtksourceencoding.c:187
-#: gtksourceview/gtksourceencoding.c:189 gtksourceview/gtksourceencoding.c:191
+#: gtksourceview/gtksourceencoding.c:139 gtksourceview/gtksourceencoding.c:187 gtksourceview/gtksourceencoding.c:189 gtksourceview/gtksourceencoding.c:191 gtksourceview/gtksourceencoding.c:193 gtksourceview/gtksourceencoding.c:195 gtksourceview/gtksourceencoding.c:197 gtksourceview/gtksourceencoding.c:199
 msgid "Unicode"
 msgstr "Unikods"
 
-#: gtksourceview/gtksourceencoding.c:150 gtksourceview/gtksourceencoding.c:174
-#: gtksourceview/gtksourceencoding.c:224 gtksourceview/gtksourceencoding.c:267
+#: gtksourceview/gtksourceencoding.c:153
+msgid "ASCII"
+msgstr "ASCII"
+
+#: gtksourceview/gtksourceencoding.c:156 gtksourceview/gtksourceencoding.c:182 gtksourceview/gtksourceencoding.c:232 gtksourceview/gtksourceencoding.c:275
 msgid "Western"
 msgstr "Rietumu"
 
-#: gtksourceview/gtksourceencoding.c:152 gtksourceview/gtksourceencoding.c:226
-#: gtksourceview/gtksourceencoding.c:263
+#: gtksourceview/gtksourceencoding.c:158 gtksourceview/gtksourceencoding.c:234 gtksourceview/gtksourceencoding.c:271
 msgid "Central European"
 msgstr "Centrāleiropas"
 
-#: gtksourceview/gtksourceencoding.c:154
+#: gtksourceview/gtksourceencoding.c:160
 msgid "South European"
 msgstr "Dienvideiropas"
 
-#: gtksourceview/gtksourceencoding.c:156 gtksourceview/gtksourceencoding.c:170
-#: gtksourceview/gtksourceencoding.c:277
+#: gtksourceview/gtksourceencoding.c:162 gtksourceview/gtksourceencoding.c:178 gtksourceview/gtksourceencoding.c:285
 msgid "Baltic"
 msgstr "Baltu"
 
-#: gtksourceview/gtksourceencoding.c:158 gtksourceview/gtksourceencoding.c:228
-#: gtksourceview/gtksourceencoding.c:241 gtksourceview/gtksourceencoding.c:245
-#: gtksourceview/gtksourceencoding.c:247 gtksourceview/gtksourceencoding.c:265
+#: gtksourceview/gtksourceencoding.c:164 gtksourceview/gtksourceencoding.c:236 gtksourceview/gtksourceencoding.c:249 gtksourceview/gtksourceencoding.c:253 gtksourceview/gtksourceencoding.c:255 gtksourceview/gtksourceencoding.c:273
 msgid "Cyrillic"
 msgstr "Kirilica"
 
-#: gtksourceview/gtksourceencoding.c:160 gtksourceview/gtksourceencoding.c:234
-#: gtksourceview/gtksourceencoding.c:275
+#: gtksourceview/gtksourceencoding.c:166 gtksourceview/gtksourceencoding.c:242 gtksourceview/gtksourceencoding.c:283
 msgid "Arabic"
 msgstr "Arābu"
 
-#: gtksourceview/gtksourceencoding.c:162 gtksourceview/gtksourceencoding.c:269
+#: gtksourceview/gtksourceencoding.c:168 gtksourceview/gtksourceencoding.c:277
 msgid "Greek"
 msgstr "Grieķu"
 
-#: gtksourceview/gtksourceencoding.c:164
+#: gtksourceview/gtksourceencoding.c:170
 msgid "Hebrew Visual"
-msgstr "Ivrits vizuāls"
+msgstr "Ebreju vizuālais"
 
-#: gtksourceview/gtksourceencoding.c:166 gtksourceview/gtksourceencoding.c:230
-#: gtksourceview/gtksourceencoding.c:271
+#: gtksourceview/gtksourceencoding.c:172 gtksourceview/gtksourceencoding.c:238 gtksourceview/gtksourceencoding.c:279
 msgid "Turkish"
 msgstr "Turku"
 
-#: gtksourceview/gtksourceencoding.c:168
+#: gtksourceview/gtksourceencoding.c:174
 msgid "Nordic"
 msgstr "Skandināvu"
 
-#: gtksourceview/gtksourceencoding.c:172
-msgid "Celtic"
-msgstr "Ķeltu"
-
-#: gtksourceview/gtksourceencoding.c:176
-msgid "Romanian"
-msgstr "Rumāņu"
-
-#: gtksourceview/gtksourceencoding.c:194
-msgid "Armenian"
-msgstr "Armēņu"
-
-#: gtksourceview/gtksourceencoding.c:196 gtksourceview/gtksourceencoding.c:198
-#: gtksourceview/gtksourceencoding.c:212
-msgid "Chinese Traditional"
-msgstr "Ķīniešu tradicionālā"
-
-#: gtksourceview/gtksourceencoding.c:200
-msgid "Cyrillic/Russian"
-msgstr "Kirilica / krievu"
-
-#: gtksourceview/gtksourceencoding.c:203 gtksourceview/gtksourceencoding.c:205
-#: gtksourceview/gtksourceencoding.c:207 gtksourceview/gtksourceencoding.c:237
-#: gtksourceview/gtksourceencoding.c:252
-msgid "Japanese"
-msgstr "Japāņu"
-
-#: gtksourceview/gtksourceencoding.c:210 gtksourceview/gtksourceencoding.c:239
-#: gtksourceview/gtksourceencoding.c:243 gtksourceview/gtksourceencoding.c:258
-msgid "Korean"
-msgstr "Korejiešu"
-
-#: gtksourceview/gtksourceencoding.c:215 gtksourceview/gtksourceencoding.c:217
-#: gtksourceview/gtksourceencoding.c:219
-msgid "Chinese Simplified"
-msgstr "Ķīniešu vienkāršotā"
-
-#: gtksourceview/gtksourceencoding.c:221
-msgid "Georgian"
-msgstr "Gruzīnu"
-
-#: gtksourceview/gtksourceencoding.c:232 gtksourceview/gtksourceencoding.c:273
-msgid "Hebrew"
-msgstr "Ivrits"
-
-#: gtksourceview/gtksourceencoding.c:249
-msgid "Cyrillic/Ukrainian"
-msgstr "Kirilica / ukraiņu"
-
-#: gtksourceview/gtksourceencoding.c:254 gtksourceview/gtksourceencoding.c:260
-#: gtksourceview/gtksourceencoding.c:279
-msgid "Vietnamese"
-msgstr "Vjetnamiešu"
-
-#: gtksourceview/gtksourceencoding.c:256
+#: gtksourceview/gtksourceencoding.c:176 gtksourceview/gtksourceencoding.c:264
 msgid "Thai"
 msgstr "Taju"
 
-#: gtksourceview/gtksourceencoding.c:485
+#: gtksourceview/gtksourceencoding.c:180
+msgid "Celtic"
+msgstr "Ķeltu"
+
+#: gtksourceview/gtksourceencoding.c:184
+msgid "Romanian"
+msgstr "Rumāņu"
+
+#: gtksourceview/gtksourceencoding.c:202
+msgid "Armenian"
+msgstr "Armēņu"
+
+#: gtksourceview/gtksourceencoding.c:204 gtksourceview/gtksourceencoding.c:206 gtksourceview/gtksourceencoding.c:220
+msgid "Chinese Traditional"
+msgstr "Ķīniešu tradicionālā"
+
+#: gtksourceview/gtksourceencoding.c:208
+msgid "Cyrillic/Russian"
+msgstr "Kirilica / krievu"
+
+#: gtksourceview/gtksourceencoding.c:211 gtksourceview/gtksourceencoding.c:213 gtksourceview/gtksourceencoding.c:215 gtksourceview/gtksourceencoding.c:245 gtksourceview/gtksourceencoding.c:260
+msgid "Japanese"
+msgstr "Japāņu"
+
+#: gtksourceview/gtksourceencoding.c:218 gtksourceview/gtksourceencoding.c:247 gtksourceview/gtksourceencoding.c:251 gtksourceview/gtksourceencoding.c:266
+msgid "Korean"
+msgstr "Korejiešu"
+
+#: gtksourceview/gtksourceencoding.c:223 gtksourceview/gtksourceencoding.c:225 gtksourceview/gtksourceencoding.c:227
+msgid "Chinese Simplified"
+msgstr "Ķīniešu vienkāršotā"
+
+#: gtksourceview/gtksourceencoding.c:229
+msgid "Georgian"
+msgstr "Gruzīnu"
+
+#: gtksourceview/gtksourceencoding.c:240 gtksourceview/gtksourceencoding.c:281
+msgid "Hebrew"
+msgstr "Ebreju"
+
+#: gtksourceview/gtksourceencoding.c:257
+msgid "Cyrillic/Ukrainian"
+msgstr "Kirilica / ukraiņu"
+
+#: gtksourceview/gtksourceencoding.c:262 gtksourceview/gtksourceencoding.c:268 gtksourceview/gtksourceencoding.c:287
+msgid "Vietnamese"
+msgstr "Vjetnamiešu"
+
+#: gtksourceview/gtksourceencoding.c:506
 msgid "Unknown"
-msgstr "1"
+msgstr "Nezināms"
 
 #. Translators: This is the sorted list of encodings used by
 #. * GtkSourceView for automatic detection of the file encoding. You may
@@ -632,37 +574,35 @@ msgstr "1"
 #. * value used by GtkSourceView and it represents the encoding for the
 #. * current locale, so please don't translate the "CURRENT" term.  Only
 #. * recognized encodings are used. See
-#. * https://gitlab.gnome.org/GNOME/gtksourceview/blob/master/gtksourceview/gtksourceencoding.c#L142
+#. *
+#. https://gitlab.gnome.org/GNOME/gtksourceview/blob/master/gtksourceview/gtksourceencoding.c#L142
 #. * for a list of supported encodings.
 #. * Keep the same format: square brackets, single quotes, commas.
-#.
-#: gtksourceview/gtksourceencoding.c:628
+#: gtksourceview/gtksourceencoding.c:649
 msgid "['UTF-8', 'CURRENT', 'ISO-8859-15', 'UTF-16']"
-msgstr ""
-"['UTF-8', 'CURRENT', 'ISO-8859-15', 'UTF-16', 'WINDOWS-1257', 'ISO-8859-4', "
-"'ISO-8859-13']"
+msgstr "['UTF-8', 'CURRENT', 'ISO-8859-15', 'UTF-16', 'WINDOWS-1257', 'ISO-8859-4', 'ISO-8859-13']"
 
-#: gtksourceview/gtksourcefileloader.c:502
-msgid ""
-"There was a character encoding conversion error and it was needed to use a "
-"fallback character."
-msgstr ""
-"Gadījās rakstzīmes kodējuma konvertēšans kļūda un vajadzēja izmantot "
-"atkāpšanās rakstzīmi."
+#: gtksourceview/gtksourcefileloader.c:305
+msgid "File has a line that is too long."
+msgstr "Datnē ir pārāk gara rinda."
 
-#: gtksourceview/gtksourcefileloader.c:617
-msgid "File too big."
-msgstr "Datne ir pārāk liela."
+#: gtksourceview/gtksourcefileloader.c:309
+msgid "File has too many lines."
+msgstr "Datnē ir pārāk daudz rindu."
 
-#: gtksourceview/gtksourcefileloader.c:772
+#: gtksourceview/gtksourcefileloader.c:1242
+msgid "There was an encoding conversion error so a fallback character was used."
+msgstr "Radās kodējuma konvertēšanas kļūda, tāpēc tika izmantota rezerves rakstzīme."
+
+#: gtksourceview/gtksourcefileloader.c:1524
 msgid "Not a regular file."
 msgstr "Nav parasta datne."
 
-#: gtksourceview/gtksourcefilesaver.c:962
+#: gtksourceview/gtksourcefilesaver.c:1001
 msgid "The file is externally modified."
 msgstr "Datne ir mainīta no ārpuses."
 
-#: gtksourceview/gtksourcefilesaver.c:1402
+#: gtksourceview/gtksourcefilesaver.c:1442
 msgid "The buffer contains invalid characters."
 msgstr "Buferis satur nederīgas rakstzīmes."
 
@@ -671,1789 +611,128 @@ msgstr "Buferis satur nederīgas rakstzīmes."
 #. *
 #. * Represents a syntax highlighted language.
 #. *
-#. * A `GtkSourceLanguage` represents a programming or markup language, affecting
-#. * syntax highlighting and [context classes](./class.Buffer.html#context-classes).
+#. * A `GtkSourceLanguage` represents a programming or markup language,
+#. affecting
+#. * syntax highlighting and [context classes](./class.Buffer.html#context-
+#. classes).
 #. *
 #. * Use [class@LanguageManager] to obtain a `GtkSourceLanguage` instance, and
 #. * [method@Buffer.set_language] to apply it to a [class@Buffer].
-#.
-#: gtksourceview/gtksourcelanguage.c:52
+#. *
+#. * Since 5.24, assigning a language to a buffer prepares it asynchronously.
+#. * Use [method@Language.prepare_async] to wait until its highlighting data
+#. and
+#. * styles are available. Style queries return %NULL while preparation is
+#. pending;
+#. * when no preparation is pending, they can load the language synchronously.
+#: gtksourceview/gtksourcelanguage.c:57
 msgid "Others"
 msgstr "Citi"
 
-#: gtksourceview/gtksourcelanguage-parser-2.c:946
+#: gtksourceview/gtksourcelanguage-parser-2.c:960
 #, c-format
 msgid "Unknown id “%s” in regex “%s”"
-msgstr "Nezināms id “%s” regulārajā izteiksmē “%s”"
+msgstr "Nezināms id „%s” regulārajā izteiksmē „%s”"
 
-#: gtksourceview/gtksourcelanguage-parser-2.c:1176
+#: gtksourceview/gtksourcelanguage-parser-2.c:1203
 #, c-format
 msgid "in regex “%s”: backreferences are not supported"
-msgstr "regulārajā izteiksmē “%s”: atpakaļatsauces nav atbalstītas"
+msgstr "regulārajā izteiksmē „%s”: atpakaļatsauces nav atbalstītas"
 
-#: gtksourceview/gtksourceregex.c:128
+#: gtksourceview/gtksourceregex.c:129
 msgid "using \\C is not supported in language definitions"
 msgstr "\\C lietošana nav atbalstīta valodas definīcijās"
 
 #. TODO: have a ChooserDialog?
-#: gtksourceview/gtksourcestyleschemechooserbutton.c:178
+#: gtksourceview/gtksourcestyleschemechooserbutton.c:180
 msgid "Select a Style"
 msgstr "Izvēlieties stilu"
 
-#: gtksourceview/gtksourcestyleschemechooserbutton.c:182
+#: gtksourceview/gtksourcestyleschemechooserbutton.c:184
 msgid "_Cancel"
 msgstr "At_celt"
 
-#: gtksourceview/gtksourcestyleschemechooserbutton.c:183
+#: gtksourceview/gtksourcestyleschemechooserbutton.c:185
 msgid "_Select"
 msgstr "Izvēlētie_s"
 
-#: gtksourceview/gtksourceview.c:1806
+#: gtksourceview/gtksourceview.c:2017
 msgid "All _Upper Case"
 msgstr "Visi lielie b_urti"
 
-#: gtksourceview/gtksourceview.c:1810
+#: gtksourceview/gtksourceview.c:2021
 msgid "All _Lower Case"
 msgstr "Visi _mazie burti"
 
-#: gtksourceview/gtksourceview.c:1814
+#: gtksourceview/gtksourceview.c:2025
 msgid "_Invert Case"
 msgstr "Pārslēgt reģ_istru"
 
-#: gtksourceview/gtksourceview.c:1818
+#: gtksourceview/gtksourceview.c:2029
 msgid "_Title Case"
 msgstr "Virsraks_ta reģistrs"
 
-#: gtksourceview/gtksourceview.c:1822
+#: gtksourceview/gtksourceview.c:2033
 msgid "C_hange Case"
 msgstr "M_ainīt reģistru"
 
-#: gtksourceview/implregex.c:609
+#: gtksourceview/implregex.c:702
 msgid "hexadecimal digit or “}” expected"
-msgstr "tika gaidīts heksadecimālais cipars vai “}”"
+msgstr "tika gaidīts heksadecimālais cipars vai „}”"
 
-#: gtksourceview/implregex.c:625
+#: gtksourceview/implregex.c:718
 msgid "hexadecimal digit expected"
 msgstr "tika gaidīts heksadecimālais cipars"
 
-#: gtksourceview/implregex.c:665
+#: gtksourceview/implregex.c:758
 msgid "missing “<” in symbolic reference"
-msgstr "simboliskajā norādē trūkst “<”"
+msgstr "simboliskajā norādē trūkst „<”"
 
-#: gtksourceview/implregex.c:674
+#: gtksourceview/implregex.c:767
 msgid "unfinished symbolic reference"
 msgstr "nepabeigta simboliskā norāde"
 
-#: gtksourceview/implregex.c:681
+#: gtksourceview/implregex.c:774
 msgid "zero-length symbolic reference"
 msgstr "simboliskās norādes garums ir nulle"
 
-#: gtksourceview/implregex.c:692
+#: gtksourceview/implregex.c:785
 msgid "digit expected"
 msgstr "tika gaidīts cipars"
 
-#: gtksourceview/implregex.c:710
+#: gtksourceview/implregex.c:803
 msgid "illegal symbolic reference"
 msgstr "neatļauta simboliskā norāde"
 
-#: gtksourceview/implregex.c:773
+#: gtksourceview/implregex.c:866
 msgid "stray final “\\”"
-msgstr "noklīdis beigu “\\”"
+msgstr "noklīdis beigu „\\”"
 
-#: gtksourceview/implregex.c:777
+#: gtksourceview/implregex.c:870
 msgid "unknown escape sequence"
-msgstr "nezināma atsoļa sekvence"
+msgstr "nezināma atsoļa secība"
 
-#: gtksourceview/implregex.c:787
+#: gtksourceview/implregex.c:880
 #, c-format
 msgid "Error while parsing replacement text “%s” at char %lu: %s"
-msgstr "Kļūda, apstrādājot aizvietošanas tekstu “%s” pie rakstzīmes %lu — %s"
+msgstr "Kļūda, apstrādājot aizstāšanas tekstu „%s” pie rakstzīmes %lu — %s"
 
-#: gtksourceview/vim/gtksourceviminsert.c:490
+#: gtksourceview/vim/gtksourceviminsert.c:523
 msgid "-- INSERT --"
 msgstr "-- IEVIETOT --"
 
 #: gtksourceview/vim/gtksourcevimreplace.c:125
 msgid "-- REPLACE --"
-msgstr "-- AIZVIETOT --"
+msgstr "-- AIZSTĀT --"
 
-#: gtksourceview/vim/gtksourcevimvisual.c:299
+#: gtksourceview/vim/gtksourcevimvisual.c:300
 msgid "-- VISUAL --"
 msgstr "-- VIZUĀLS --"
 
-#: gtksourceview/vim/gtksourcevimvisual.c:302
+#: gtksourceview/vim/gtksourcevimvisual.c:303
 msgid "-- VISUAL LINE --"
 msgstr "-- VIZUĀLA RINDA --"
 
-#: gtksourceview/vim/gtksourcevimvisual.c:305
+#: gtksourceview/vim/gtksourcevimvisual.c:306
 msgid "-- VISUAL BLOCK --"
 msgstr "-- VIZUĀLS BLOKS --"
-
-#~ msgid "A dark color scheme matching GTK's default theme"
-#~ msgstr "Tumšais kārsu salikums, kas atbilst GTK noklusējuma motīvam"
-
-#~ msgid "A color scheme matching GTK's default theme"
-#~ msgstr "Kārsu salikums, kas atbilst GTK noklusējuma motīvam"
-
-#~ msgid "All"
-#~ msgstr "Visi"
-
-#~ msgid "Completion Info"
-#~ msgstr "Pabeigšanas stils"
-
-#~ msgid "Provider"
-#~ msgstr "Piegādātājs"
-
-#~ msgid "Show detailed proposal information"
-#~ msgstr "Rādīt detalizētu informāciju par piedāvājumu"
-
-#~ msgid "_Redo"
-#~ msgstr "A_tatsaukt"
-
-#~ msgid "_Undo"
-#~ msgstr "_Atsaukt"
-
-#~ msgid "Disabled"
-#~ msgstr "Izslēgts"
-
-#~ msgid "Before"
-#~ msgstr "Pirms"
-
-#~ msgid "After"
-#~ msgstr "Pēc"
-
-#~ msgid "Always"
-#~ msgstr "Vienmēr"
-
-#~ msgid "ABNF"
-#~ msgstr "ABNF"
-
-#~ msgid "Comment"
-#~ msgstr "Komentārs"
-
-#~ msgid "Rule Name"
-#~ msgstr "Kārtulas nosaukums"
-
-#~ msgid "Binary number"
-#~ msgstr "Binārs skaitlis"
-
-#~ msgid "Decimal number"
-#~ msgstr "Decimālskaitlis"
-
-#~ msgid "Hexadecimal number"
-#~ msgstr "Heksadecimāls skaitlis"
-
-#~ msgid "String"
-#~ msgstr "Virkne"
-
-#~ msgid "ActionScript"
-#~ msgstr "ActionScript"
-
-#~ msgid "Error"
-#~ msgstr "Kļūda"
-
-#~ msgid "External"
-#~ msgstr "Ārējs"
-
-#~ msgid "Declaration"
-#~ msgstr "Deklarācijas"
-
-#~ msgid "Storage Class"
-#~ msgstr "Glabātuves klase"
-
-#~ msgid "Scope Declaration"
-#~ msgstr "Tvēruma deklarācija"
-
-#~ msgid "Keyword"
-#~ msgstr "Atslēgvārds"
-
-#~ msgid "Null Value"
-#~ msgstr "Null vērtība"
-
-#~ msgid "Boolean value"
-#~ msgstr "Loģiskā vērtība"
-
-#~ msgid "Number"
-#~ msgstr "Skaitlis"
-
-#~ msgid "Future Reserved Keywords"
-#~ msgstr "Nākotnes rezervētie vārdi"
-
-#~ msgid "Data Type"
-#~ msgstr "Datu tips"
-
-#~ msgid "Ada"
-#~ msgstr "Ada"
-
-#~ msgid "Preprocessor"
-#~ msgstr "Priekšprocesors"
-
-#~ msgid "Arbitrary base number"
-#~ msgstr "Patvaļīgs bāzes skaitlis"
-
-#~ msgid "Real number"
-#~ msgstr "Reāls skaitlis"
-
-#~ msgid "Escaped Character"
-#~ msgstr "Atsoļa rakstzīme"
-
-#~ msgid "ANS-Forth94"
-#~ msgstr "ANS-Forth94"
-
-#~ msgid "Obsolete Keyword"
-#~ msgstr "Novecojis atslēgvārds"
-
-#~ msgid "Alert"
-#~ msgstr "Trauksme"
-
-#~ msgid "Character"
-#~ msgstr "Rakstzīme"
-
-#~ msgid "Word"
-#~ msgstr "Vārds"
-
-#~ msgid "Constant"
-#~ msgstr "Konstante"
-
-#~ msgid "Variable"
-#~ msgstr "Mainīgais"
-
-#~ msgid "Local Variable"
-#~ msgstr "Lokālais mainīgais"
-
-#~ msgid "Single Number"
-#~ msgstr "Viens skaitlis"
-
-#~ msgid "Double Number"
-#~ msgstr "Dubults skaitlis"
-
-#~ msgid "Float"
-#~ msgstr "Peldošs"
-
-#~ msgid "ASP"
-#~ msgstr "ASP"
-
-#~ msgid "Function"
-#~ msgstr "Funkcija"
-
-#~ msgid "Operator"
-#~ msgstr "Operators"
-
-#~ msgid "ASP Object"
-#~ msgstr "ASP Objekts"
-
-#~ msgid "VBScript and ADO constants"
-#~ msgstr "VBScript un ADO konstantes"
-
-#~ msgid "Special constant"
-#~ msgstr "Speciālā konstante"
-
-#~ msgid "Automake"
-#~ msgstr "Automake"
-
-#~ msgid "Automake Variable"
-#~ msgstr "Automake mainīgais"
-
-#~ msgid "Primary"
-#~ msgstr "Primārais"
-
-#~ msgid "Secondary"
-#~ msgstr "Sekundārais"
-
-#~ msgid "Prefix"
-#~ msgstr "Prefikss"
-
-#~ msgid "Optional Target"
-#~ msgstr "Neobligāts mērķis"
-
-#~ msgid "Built-in Target"
-#~ msgstr "Iebūvētais mērķis"
-
-#~ msgid "Other Keyword"
-#~ msgstr "Cits atslēgvārds"
-
-#~ msgid "Substitution"
-#~ msgstr "Substitūcija"
-
-#~ msgid "awk"
-#~ msgstr "awk"
-
-#~ msgid "Pattern"
-#~ msgstr "Struktūra"
-
-#~ msgid "Builtin Function"
-#~ msgstr "Iebūvētās funkcijas"
-
-#~ msgid "BennuGD"
-#~ msgstr "BennuGD"
-
-#~ msgid "Identifier"
-#~ msgstr "Identifikators"
-
-#~ msgid "Floating point number"
-#~ msgstr "Peldošā komata skaitlis"
-
-#~ msgid "BibTeX"
-#~ msgstr "BibTeX"
-
-#~ msgid "Entries"
-#~ msgstr "Ieraksti"
-
-#~ msgid "Field"
-#~ msgstr "Lauks"
-
-#~ msgid "Bluespec SystemVerilog"
-#~ msgstr "Bluespec SystemVerilog"
-
-#~ msgid "System Task"
-#~ msgstr "Sistēmas uzdevumi"
-
-#~ msgid "Annotation"
-#~ msgstr "Anotācija"
-
-#~ msgid "Attribute"
-#~ msgstr "Atribūts"
-
-#~ msgid "Import BVI"
-#~ msgstr "Importēt BVI"
-
-#~ msgid "Type"
-#~ msgstr "Tips"
-
-#~ msgid "Boo"
-#~ msgstr "Boo"
-
-#~ msgid "Multiline string"
-#~ msgstr "Vairāku rindu virkne"
-
-#~ msgid "Regular Expression"
-#~ msgstr "Regulāra izteiksme"
-
-#~ msgid "Namespace"
-#~ msgstr "Vārdtelpa"
-
-#~ msgid "Definition"
-#~ msgstr "Definīcija"
-
-#~ msgid "Special Variable"
-#~ msgstr "Speciālais mainīgais"
-
-#~ msgid "Boolean"
-#~ msgstr "Loģiskā vērtība"
-
-#~ msgid "Bindings"
-#~ msgstr "Saistījumi"
-
-#~ msgid "Included File"
-#~ msgstr "Iekļautā datne"
-
-#~ msgid "Octal number"
-#~ msgstr "Oktāls skaitlis"
-
-#~ msgid "Swizzle operator"
-#~ msgstr "Swizzle operators"
-
-#~ msgid "Builtin"
-#~ msgstr "Iebūvēts"
-
-#~ msgid "ChangeLog"
-#~ msgstr "ChangeLog"
-
-#~ msgid "Date"
-#~ msgstr "Datums"
-
-#~ msgid "Name"
-#~ msgstr "Nosaukums"
-
-#~ msgid "E-mail address"
-#~ msgstr "E-pasta adrese"
-
-#~ msgid "File"
-#~ msgstr "Datne"
-
-#~ msgid "Bullet"
-#~ msgstr "Aizzīme"
-
-#~ msgid "Release"
-#~ msgstr "Laidiens"
-
-#~ msgid "C"
-#~ msgstr "C"
-
-#~ msgid "Common Defines"
-#~ msgstr "Kopīgie definētie"
-
-#~ msgid "printf Conversion"
-#~ msgstr "printf pārveidojums"
-
-#~ msgid "Standard stream"
-#~ msgstr "Nestandarta plūsma"
-
-#~ msgid "Signal name"
-#~ msgstr "Signāla nosaukums"
-
-#~ msgid "CMake"
-#~ msgstr "CMake"
-
-#~ msgid "Builtin Command"
-#~ msgstr "Iebūvēta komanda"
-
-#~ msgid "Deprecated Builtin Command"
-#~ msgstr "Novecojusi iebūvēta komanda"
-
-#~ msgid "Builtin Variable"
-#~ msgstr "Iebūvēts mainīgais"
-
-#~ msgid "Control Keyword"
-#~ msgstr "Vadības atslēgvārds"
-
-#~ msgid "COBOL"
-#~ msgstr "COBOL"
-
-#~ msgid "Statement"
-#~ msgstr "Priekšraksts"
-
-#~ msgid "C++"
-#~ msgstr "C++"
-
-#~ msgid "C#"
-#~ msgstr "C#"
-
-#~ msgid "String Format"
-#~ msgstr "Virknes formāts"
-
-#~ msgid "CSS"
-#~ msgstr "CSS"
-
-#~ msgid "Others 2"
-#~ msgstr "Citi 2"
-
-#~ msgid "Color"
-#~ msgstr "Krāsa"
-
-#~ msgid "Others 3"
-#~ msgstr "Citi 3"
-
-#~ msgid "Decimal"
-#~ msgstr "Decimāls"
-
-#~ msgid "Dimension"
-#~ msgstr "Dimensija"
-
-#~ msgid "Property Value"
-#~ msgstr "Īpašību vērtība"
-
-#~ msgid "at-rules"
-#~ msgstr "pie noteikumiem"
-
-#~ msgid "ID Selector"
-#~ msgstr "ID selektors"
-
-#~ msgid "Class Selector"
-#~ msgstr "Klases selektors"
-
-#~ msgid "Tag Name Selector"
-#~ msgstr "Taga nosaukuma selektors"
-
-#~ msgid "CSV"
-#~ msgstr "CSV"
-
-#~ msgid "Escaped character"
-#~ msgstr "Atsoļa rakstzīme"
-
-#~ msgid "CUDA"
-#~ msgstr "CUDA"
-
-#~ msgid "Global Functions"
-#~ msgstr "Globālās funkcijas"
-
-#~ msgid "Device Functions"
-#~ msgstr "Ierīces funkcijas"
-
-#~ msgid "Global Variables"
-#~ msgstr "Globālie mainīgie"
-
-#~ msgid "Defaults"
-#~ msgstr "Noklusētie"
-
-#~ msgid "Shebang"
-#~ msgstr "Shebang"
-
-#~ msgid "Documentation comment"
-#~ msgstr "Dokumentācijas komentārs"
-
-#~ msgid "Documentation comment element"
-#~ msgstr "Dokumentācijas komentāra elements"
-
-#~ msgid "Special character (inside a string)"
-#~ msgstr "Īpaša rakstzīme (virknē)"
-
-#~ msgid "Base-N number"
-#~ msgstr "Bāzes-N vesels skaitlis"
-
-#~ msgid "Complex number"
-#~ msgstr "Komplekss skaitlis"
-
-#~ msgid "Built-in identifier"
-#~ msgstr "Iebūvēts identifikators"
-
-#~ msgid "Data type"
-#~ msgstr "Datu tips"
-
-#~ msgid "Preprocessor directive"
-#~ msgstr "Priekšprocesora direktīvas"
-
-#~ msgid "Warning"
-#~ msgstr "Brīdinājums"
-
-#~ msgid "Reserved keyword"
-#~ msgstr "Rezervētie atslēgvārdi"
-
-#~ msgid "Note (FIXME, TODO, XXX, etc.)"
-#~ msgstr "Piezīme (FIXME, TODO, XXX, utt.)"
-
-#~ msgid "Underlined"
-#~ msgstr "Pasvītrots"
-
-#~ msgid "Heading 0"
-#~ msgstr "Virsraksts 0"
-
-#~ msgid "Heading 1"
-#~ msgstr "Virsraksts 1"
-
-#~ msgid "Heading 2"
-#~ msgstr "Virsraksts 2"
-
-#~ msgid "Heading 3"
-#~ msgstr "Virsraksts 3"
-
-#~ msgid "Heading 4"
-#~ msgstr "Virsraksts 4"
-
-#~ msgid "Heading 5"
-#~ msgstr "Virsraksts 5"
-
-#~ msgid "Heading 6"
-#~ msgstr "Virsraksts 6"
-
-#~ msgid ".desktop"
-#~ msgstr ".desktop"
-
-#~ msgid "Group"
-#~ msgstr "Grupa"
-
-#~ msgid "Key"
-#~ msgstr "Atslēga"
-
-#~ msgid "Translation"
-#~ msgstr "Tulkojums"
-
-#~ msgid "Exec parameter"
-#~ msgstr "Exec parametrs"
-
-#~ msgid "Encoding"
-#~ msgstr "Kodējums"
-
-#~ msgid "Main Category"
-#~ msgstr "Galvenā kategorija"
-
-#~ msgid "Additional Category"
-#~ msgstr "Papildus kategorija"
-
-#~ msgid "Reserved Category"
-#~ msgstr "Rezervēta kategorija"
-
-#~ msgid "Diff"
-#~ msgstr "Diff"
-
-#~ msgid "Added line"
-#~ msgstr "Pievienota rinda"
-
-#~ msgid "Removed line"
-#~ msgstr "Noņemta rinda"
-
-#~ msgid "Changed line"
-#~ msgstr "Mainīta rinda"
-
-#~ msgid "Special case"
-#~ msgstr "Īpašs gadījums"
-
-#~ msgid "Location"
-#~ msgstr "Vieta"
-
-#~ msgid "Ignore"
-#~ msgstr "Ignorēt"
-
-#~ msgid "D"
-#~ msgstr "D"
-
-#~ msgid "Special Token"
-#~ msgstr "Speciāls marķieris"
-
-#~ msgid "DocBook"
-#~ msgstr "DocBook"
-
-#~ msgid "Header Elements"
-#~ msgstr "Galvenes elementi"
-
-#~ msgid "Formatting Elements"
-#~ msgstr "Formatēšanas elementi"
-
-#~ msgid "GUI Elements"
-#~ msgstr "GUI elementi"
-
-#~ msgid "Structural Elements"
-#~ msgstr "Strukturāli elementi"
-
-#~ msgid "Command"
-#~ msgstr "Komanda"
-
-#~ msgid "Graphviz Dot"
-#~ msgstr "Graphviz Dot"
-
-#~ msgid "Attribute name"
-#~ msgstr "Atribūta nosaukums"
-
-#~ msgid "DPatch"
-#~ msgstr "DPatch"
-
-#~ msgid "Patch Start"
-#~ msgstr "Ielāpa sākums"
-
-#~ msgid "DTD"
-#~ msgstr "DTD"
-
-#~ msgid "entity"
-#~ msgstr "entītija"
-
-#~ msgid "decl"
-#~ msgstr "decl"
-
-#~ msgid "error"
-#~ msgstr "kļūda"
-
-#~ msgid "Quoted Value"
-#~ msgstr "Citēta vērtība"
-
-#~ msgid "Eiffel"
-#~ msgstr "Eiffel"
-
-#~ msgid "Debug"
-#~ msgstr "Atkļūdot"
-
-#~ msgid "Assertion"
-#~ msgstr "Pieņēmums"
-
-#~ msgid "Design by Contract"
-#~ msgstr "Plānojums pēc līguma"
-
-#~ msgid "Exception Handling"
-#~ msgstr "Izņēmumu apstrāde"
-
-#~ msgid "Predefined Variable"
-#~ msgstr "Iepriekš definēts mainīgais"
-
-#~ msgid "Void Value"
-#~ msgstr "Tukša vērtība"
-
-#~ msgid "Boolean Value"
-#~ msgstr "Loģiskā vērtība"
-
-#~ msgid "Erlang"
-#~ msgstr "Erlang"
-
-#~ msgid "Atom"
-#~ msgstr "Atom"
-
-#~ msgid "Base-N Integer"
-#~ msgstr "Bāzes-N vesels skaitlis"
-
-#~ msgid "Compiler Directive"
-#~ msgstr "Kompilatora direktīva"
-
-#~ msgid "FCL"
-#~ msgstr "FCL"
-
-#~ msgid "Floating Point"
-#~ msgstr "Peldošais komats"
-
-#~ msgid "Block"
-#~ msgstr "Bloks"
-
-#~ msgid "Reserved Constant"
-#~ msgstr "Rezervētas konstantes"
-
-#~ msgid "Forth"
-#~ msgstr "Forth"
-
-#~ msgid "Debug Code"
-#~ msgstr "Atkļūdošanas kods"
-
-#~ msgid "Error Text"
-#~ msgstr "Kļūdas teksts"
-
-#~ msgid "Fortran 95"
-#~ msgstr "Fortran 95"
-
-#~ msgid "Intrinsic function"
-#~ msgstr "Iebūvēta funkcija"
-
-#~ msgid "BOZ Literal"
-#~ msgstr "BOZ literāļi"
-
-#~ msgid "OpenMP directives"
-#~ msgstr "OpenMP direktīvas"
-
-#~ msgid "F#"
-#~ msgstr "F#"
-
-#~ msgid "Floating Point number"
-#~ msgstr "Peldošā komata skaitlis"
-
-#~ msgid "Type, module or object keyword"
-#~ msgstr "Tipa, moduļa un objekta atslēgvārdi"
-
-#~ msgid "Builtin-function keyword"
-#~ msgstr "Iebūvētas funkcijas atslēgvārds"
-
-#~ msgid "Labeled argument"
-#~ msgstr "Arguments ar etiķeti"
-
-#~ msgid "Polymorphic Variant"
-#~ msgstr "Polimorfais variants"
-
-#~ msgid "Variant Constructor"
-#~ msgstr "Varianta konstruktors"
-
-#~ msgid "Type Variable"
-#~ msgstr "Tipa mainīgais"
-
-#~ msgid "Module Path"
-#~ msgstr "Moduļa ceļš"
-
-#~ msgid "GAP"
-#~ msgstr "GAP"
-
-#~ msgid "Thread Action"
-#~ msgstr "Pavediena darbība"
-
-#~ msgid "Thread Header"
-#~ msgstr "Pavediena galvene"
-
-#~ msgid "Frame Number"
-#~ msgstr "Ietvara numurs"
-
-#~ msgid "Address"
-#~ msgstr "Adrese"
-
-#~ msgid "Filename"
-#~ msgstr "Datnes nosaukums"
-
-#~ msgid "Optimized Out"
-#~ msgstr "Optimized Out"
-
-#~ msgid "Incomplete Sequence"
-#~ msgstr "Nepilnīga sekvence"
-
-#~ msgid "Prompt"
-#~ msgstr "Uzvedne"
-
-#~ msgid "Genie"
-#~ msgstr "Genie"
-
-#~ msgid "Builtin Constant"
-#~ msgstr "Iebūvēta konstante"
-
-#~ msgid "Reserved Keywords"
-#~ msgstr "Rezervētie atslēgvārdi"
-
-#~ msgid "Go"
-#~ msgstr "Go"
-
-#~ msgid "Imaginary number"
-#~ msgstr "Imaginārs skaitlis"
-
-#~ msgid "gtk-doc"
-#~ msgstr "gtk-doc"
-
-#~ msgid "Inline Documentation Section"
-#~ msgstr "Iekļauta dokumentācijas sadaļa"
-
-#~ msgid "Function Name"
-#~ msgstr "Funkcijas nosaukums"
-
-#~ msgid "Signal Name"
-#~ msgstr "Signāla nosaukums"
-
-#~ msgid "Property Name"
-#~ msgstr "Īpašības nosaukums"
-
-#~ msgid "Parameter"
-#~ msgstr "Parametrs"
-
-#~ msgid "Return"
-#~ msgstr "Atgriezt"
-
-#~ msgid "Since"
-#~ msgstr "Kopš"
-
-#~ msgid "Deprecated"
-#~ msgstr "Atmetams (deprecated)"
-
-#~ msgid "GtkRC"
-#~ msgstr "GtkRC"
-
-#~ msgid "Widget State"
-#~ msgstr "Sīkrīka stāvoklis"
-
-#~ msgid "Include directive"
-#~ msgstr "Iekļaušanas direktīva"
-
-#~ msgid "Haddock"
-#~ msgstr "Haddock"
-
-#~ msgid "Inline Haddock Section"
-#~ msgstr "Iekļauta Haddock sadaļa"
-
-#~ msgid "Haddock Directive"
-#~ msgstr "Haddock direktīva"
-
-#~ msgid "Hyperlinked Identifier"
-#~ msgstr "Hipersaitēts identifikators"
-
-#~ msgid "Hyperlinked Module Name"
-#~ msgstr "Hipersaitēts moduļa nosaukums"
-
-#~ msgid "Escape"
-#~ msgstr "Atsolis"
-
-#~ msgid "Emphasis"
-#~ msgstr "Uzsvars"
-
-#~ msgid "Monospace"
-#~ msgstr "Fiksēta platuma"
-
-#~ msgid "Code Block"
-#~ msgstr "Koda bloks"
-
-#~ msgid "Header Property"
-#~ msgstr "Galvenes īpašība"
-
-#~ msgid "Itemized list"
-#~ msgstr "Saraksts ar aizzīmēm"
-
-#~ msgid "Enumerated list"
-#~ msgstr "Uzskaitīts saraksts"
-
-#~ msgid "Definition list"
-#~ msgstr "Definīciju saraksts"
-
-#~ msgid "URL"
-#~ msgstr "URL"
-
-#~ msgid "Anchor"
-#~ msgstr "Enkurs"
-
-#~ msgid "Haskell"
-#~ msgstr "Haskell"
-
-#~ msgid "Symbol"
-#~ msgstr "Simbols"
-
-#~ msgid "Octal"
-#~ msgstr "Octal"
-
-#~ msgid "Hex"
-#~ msgstr "Hex"
-
-#~ msgid "Literate Haskell"
-#~ msgstr "Haskell literālis"
-
-#~ msgid "Haxe"
-#~ msgstr "Haxe"
-
-#~ msgid "Scope"
-#~ msgstr "Scope"
-
-#~ msgid "Metadata"
-#~ msgstr "Metadati"
-
-#~ msgid "Macro"
-#~ msgstr "Makross"
-
-#~ msgid "Identifier Prefix"
-#~ msgstr "Identifikatora prefikss"
-
-#~ msgid "HTML"
-#~ msgstr "HTML"
-
-#~ msgid "Tag"
-#~ msgstr "Tags"
-
-#~ msgid "Attribute Name"
-#~ msgstr "Atribūta nosaukums"
-
-#~ msgid "Attribute Value"
-#~ msgstr "Atribūta vērtība"
-
-#~ msgid "Page title"
-#~ msgstr "Lapas virsraksts"
-
-#~ msgid "Heading level 1"
-#~ msgstr "Virsraksta līmenis 1"
-
-#~ msgid "Heading level 2"
-#~ msgstr "Virsraksta līmenis 2"
-
-#~ msgid "Heading level 3"
-#~ msgstr "Virsraksta līmenis 3"
-
-#~ msgid "Heading level 4"
-#~ msgstr "Virsraksta līmenis 4"
-
-#~ msgid "Heading level 5"
-#~ msgstr "Virsraksta līmenis 5"
-
-#~ msgid "IDL-Exelis"
-#~ msgstr "IDL-Exelis"
-
-#~ msgid "IDL"
-#~ msgstr "IDL"
-
-#~ msgid "ImageJ"
-#~ msgstr "ImageJ"
-
-#~ msgid "Commands"
-#~ msgstr "Komandas"
-
-#~ msgid "Storage Type"
-#~ msgstr "Glabātuves tips"
-
-#~ msgid ".ini"
-#~ msgstr ".ini"
-
-#~ msgid "Jade"
-#~ msgstr "Jade"
-
-#~ msgid "DOCTYPE"
-#~ msgstr "DOCTYPE"
-
-#~ msgid "Processing instruction"
-#~ msgstr "Apstrādāšanas instrukcija"
-
-#~ msgid "Element name"
-#~ msgstr "Elementa nosaukums"
-
-#~ msgid "Attribute value"
-#~ msgstr "Atribūta vērtība"
-
-#~ msgid "Tags"
-#~ msgstr "Tagi"
-
-#~ msgid "Entity"
-#~ msgstr "Entītija"
-
-#~ msgid "Java"
-#~ msgstr "Java"
-
-#~ msgid "JavaScript"
-#~ msgstr "JavaScript"
-
-#~ msgid "Undefined Value"
-#~ msgstr "Nedefinēta vērtība"
-
-#~ msgid "Properties"
-#~ msgstr "Īpašības"
-
-#~ msgid "Constructors"
-#~ msgstr "Konstruktori"
-
-#~ msgid "J"
-#~ msgstr "J"
-
-#~ msgid "Adverb"
-#~ msgstr "Apstākļa vārds"
-
-#~ msgid "Conjunction"
-#~ msgstr "Savienojums"
-
-#~ msgid "Control"
-#~ msgstr "Vadīkla"
-
-#~ msgid "Explicit Argument"
-#~ msgstr "Skaidrs parametrs"
-
-#~ msgid "Global"
-#~ msgstr "Globāls"
-
-#~ msgid "Lab Text"
-#~ msgstr "Lab teksts"
-
-#~ msgid "Local"
-#~ msgstr "Lokāls"
-
-#~ msgid "Noun"
-#~ msgstr "Lietvārds"
-
-#~ msgid "Explicit Noun Definition"
-#~ msgstr "Skaidra lietvārda definīcija"
-
-#~ msgid "Parens"
-#~ msgstr "Iekavas"
-
-#~ msgid "Primitive"
-#~ msgstr "Primitīvs"
-
-#~ msgid "Verb"
-#~ msgstr "Darbības vārds"
-
-#~ msgid "Julia"
-#~ msgstr "Julia"
-
-#~ msgid "Math Constant"
-#~ msgstr "Matemātikas konstante"
-
-#~ msgid "Special Constant"
-#~ msgstr "Speciāla konstante"
-
-#~ msgid "External Command"
-#~ msgstr "Ārējā komanda"
-
-#~ msgid "Built-in Function"
-#~ msgstr "Iebūvētā funkcija"
-
-#~ msgid "Module"
-#~ msgstr "Modulis"
-
-#~ msgid "LaTeX"
-#~ msgstr "LaTeX"
-
-#~ msgid "Math Mode"
-#~ msgstr "Matemātikas metode"
-
-#~ msgid "Inline Math Mode"
-#~ msgstr "Iekļauta matemātikas metode"
-
-#~ msgid "Math Boundary"
-#~ msgstr "Matemātikas robežas"
-
-#~ msgid "Include"
-#~ msgstr "Iekļaut"
-
-#~ msgid "Verbatim"
-#~ msgstr "Burtisks"
-
-#~ msgid "Special Character"
-#~ msgstr "Īpaša rakstzīme"
-
-#~ msgid "Part Heading"
-#~ msgstr "Daļas virsraksts"
-
-#~ msgid "Chapter Heading"
-#~ msgstr "Nodaļas virsraksts"
-
-#~ msgid "Section Heading"
-#~ msgstr "Sadaļas virsraksts"
-
-#~ msgid "SubSection Heading"
-#~ msgstr "Apakšsadaļas virsraksts"
-
-#~ msgid "SubSubSection Heading"
-#~ msgstr "Apakšapakšsadaļas virsraksts"
-
-#~ msgid "Paragraph Heading"
-#~ msgstr "Paragrāfa virsraksts"
-
-#~ msgid "SubParagraph Heading"
-#~ msgstr "Apakšparagrāfa virsraksts"
-
-#~ msgid "Lex"
-#~ msgstr "Lex"
-
-#~ msgid "Token"
-#~ msgstr "Marķieris"
-
-#~ msgid "Expression"
-#~ msgstr "Izteiksme"
-
-#~ msgid "libtool"
-#~ msgstr "libtool"
-
-#~ msgid "Constants"
-#~ msgstr "Konstantes"
-
-#~ msgid "Lua"
-#~ msgstr "Lua"
-
-#~ msgid "Reserved Identifier"
-#~ msgstr "Rezervēts identifikators"
-
-#~ msgid "Label"
-#~ msgstr "Etiķete"
-
-#~ msgid "Nil Constant"
-#~ msgstr "Nil konstante"
-
-#~ msgid "m4"
-#~ msgstr "m4"
-
-#~ msgid "m4 Comment"
-#~ msgstr "m4 komentārs"
-
-#~ msgid "m4 Macro"
-#~ msgstr "m4 Macro"
-
-#~ msgid "Autoconf Macro"
-#~ msgstr "Autoconf Macro"
-
-#~ msgid "Obsolete Autoconf Macro"
-#~ msgstr "Novecojis Autoconf Macro"
-
-#~ msgid "Makefile"
-#~ msgstr "Makefile"
-
-#~ msgid "Assignment Right Hand Side"
-#~ msgstr "Uzdevuma labā puse"
-
-#~ msgid "Assignment Left Hand Side"
-#~ msgstr "Uzdevuma kreisā puse"
-
-#~ msgid "targets"
-#~ msgstr "mērķi"
-
-#~ msgid "prereq"
-#~ msgstr "prereq"
-
-#~ msgid "command"
-#~ msgstr "komanda"
-
-#~ msgid "Trailing Tab"
-#~ msgstr "Sekojošās tabulācijas"
-
-#~ msgid "function"
-#~ msgstr "funkcija"
-
-#~ msgid "keyword"
-#~ msgstr "atslēgvārds"
-
-#~ msgid "Mallard"
-#~ msgstr "Mallard"
-
-#~ msgid "Page Elements"
-#~ msgstr "Lapas elementi"
-
-#~ msgid "Section Elements"
-#~ msgstr "Sadaļas elementi"
-
-#~ msgid "Block Elements"
-#~ msgstr "Bloka elementi"
-
-#~ msgid "Inline Elements"
-#~ msgstr "Iekļautie elementi"
-
-#~ msgid "Markdown"
-#~ msgstr "Markdown"
-
-#~ msgid "Header"
-#~ msgstr "Galvene"
-
-#~ msgid "Horizontal Rule"
-#~ msgstr "Horizontālā līnija"
-
-#~ msgid "List Marker"
-#~ msgstr "Saraksta marķieris"
-
-#~ msgid "Code"
-#~ msgstr "Kods"
-
-#~ msgid "Blockquote Marker"
-#~ msgstr "Bloka citāta marķieris"
-
-#~ msgid "Link Text"
-#~ msgstr "Saites teksts"
-
-#~ msgid "Image Marker"
-#~ msgstr "Attēla marķieris"
-
-#~ msgid "Strong Emphasis"
-#~ msgstr "Spēcīgs uzsvars"
-
-#~ msgid "Backslash Escape"
-#~ msgstr "Atpakaļslīpsvītras atsolis"
-
-#~ msgid "Line Break"
-#~ msgstr "Līnijas pārtraukums"
-
-#~ msgid "Matlab"
-#~ msgstr "Matlab"
-
-#~ msgid "Maxima"
-#~ msgstr "Maxima"
-
-#~ msgid "MediaWiki"
-#~ msgstr "MediaWiki"
-
-#~ msgid "Light Emphasis"
-#~ msgstr "Viegls uzsvars"
-
-#~ msgid "Signature"
-#~ msgstr "Paraksts"
-
-#~ msgid "Link"
-#~ msgstr "Saite"
-
-#~ msgid "Symbol on a Link"
-#~ msgstr "Simbols uz saiti"
-
-#~ msgid "Line"
-#~ msgstr "Rinda"
-
-#~ msgid "List"
-#~ msgstr "Saraksts"
-
-#~ msgid "Magic Word"
-#~ msgstr "Burvju vārds"
-
-#~ msgid "Symbol of a Table"
-#~ msgstr "Tabulas simbols"
-
-#~ msgid "Preformatted"
-#~ msgstr "Iepriekš formatēts"
-
-#~ msgid "Redirect"
-#~ msgstr "Pāradresēt"
-
-#~ msgid "Title"
-#~ msgstr "Virsraksts"
-
-#~ msgid "Meson"
-#~ msgstr "Meson"
-
-#~ msgid "Modelica"
-#~ msgstr "Modelica"
-
-#~ msgid "Class type"
-#~ msgstr "Klases tips"
-
-#~ msgid "Default Attribute"
-#~ msgstr "Noklusējuma atribūts"
-
-#~ msgid "MXML"
-#~ msgstr "MXML"
-
-#~ msgid "CDATA delimiter"
-#~ msgstr "CDATA atdalītājs"
-
-#~ msgid "Nemerle"
-#~ msgstr "Nemerle"
-
-#~ msgid "NetRexx"
-#~ msgstr "NetRexx"
-
-#~ msgid "Externals"
-#~ msgstr "Ārējie"
-
-#~ msgid "Options"
-#~ msgstr "Opcijas"
-
-#~ msgid "Data Types"
-#~ msgstr "Datu tipi"
-
-#~ msgid "Special"
-#~ msgstr "Īpašs"
-
-#~ msgid "Visibility"
-#~ msgstr "Redzamība"
-
-#~ msgid "Modifiers"
-#~ msgstr "Modifikatori"
-
-#~ msgid "Keywords"
-#~ msgstr "Atslēgvārdi"
-
-#~ msgid "Sub Keywords"
-#~ msgstr "Apakšatslēgvārdi"
-
-#~ msgid "NSIS"
-#~ msgstr "NSIS"
-
-#~ msgid "Objective-C"
-#~ msgstr "Objective-C"
-
-#~ msgid "Objective-J"
-#~ msgstr "Objective-J"
-
-#~ msgid "OCaml"
-#~ msgstr "OCaml"
-
-#~ msgid "Ocamldoc Comments"
-#~ msgstr "Ocamldoc komentārs"
-
-#~ msgid "Standard Modules"
-#~ msgstr "Standarta moduļi"
-
-#~ msgid "OCL"
-#~ msgstr "OCL"
-
-#~ msgid "Type Operators"
-#~ msgstr "Tipa operators"
-
-#~ msgid "Operation operator"
-#~ msgstr "Darbību operators"
-
-#~ msgid "Octave"
-#~ msgstr "Octave"
-
-#~ msgid "Package Manager"
-#~ msgstr "Pakotņu pārvaldnieks"
-
-#~ msgid "OOC"
-#~ msgstr "OOC"
-
-#~ msgid "Opal"
-#~ msgstr "Opal"
-
-#~ msgid "Module Handler"
-#~ msgstr "Moduļa vadītājs"
-
-#~ msgid "Keysymbol"
-#~ msgstr "Atslēgas simbols"
-
-#~ msgid "OpenCL"
-#~ msgstr "OpenCL"
-
-#~ msgid "Global Function"
-#~ msgstr "Globālā funkcija"
-
-#~ msgid "Device Function"
-#~ msgstr "Ierīces funkcija"
-
-#~ msgid "Device Cast"
-#~ msgstr "Ierīces kāsts"
-
-#~ msgid "OpenCL Constant"
-#~ msgstr "OpenCL konstante"
-
-#~ msgid "Global Variable"
-#~ msgstr "Globālais mainīgais"
-
-#~ msgid "Pascal"
-#~ msgstr "Pascal"
-
-#~ msgid "Perl"
-#~ msgstr "Perl"
-
-#~ msgid "Line Directive"
-#~ msgstr "Rindas direktīva"
-
-#~ msgid "Include Statement"
-#~ msgstr "Iekļauts priekšraksts"
-
-#~ msgid "Heredoc"
-#~ msgstr "Heredoc"
-
-#~ msgid "Heredoc Bound"
-#~ msgstr "Heredoc robeža"
-
-#~ msgid "System Command"
-#~ msgstr "Sistēmas komanda"
-
-#~ msgid "File Descriptor"
-#~ msgstr "Datnes deskriptors"
-
-#~ msgid "POD"
-#~ msgstr "POD"
-
-#~ msgid "POD Escape"
-#~ msgstr "POD atsolis"
-
-#~ msgid "POD keyword"
-#~ msgstr "POD atslēgvārds"
-
-#~ msgid "POD heading"
-#~ msgstr "POD galva"
-
-#~ msgid "PHP"
-#~ msgstr "PHP"
-
-#~ msgid "Preprocessor tags"
-#~ msgstr "Priekšprocesora tags"
-
-#~ msgid "Common Function"
-#~ msgstr "Kopīgas funkcijas"
-
-#~ msgid "Pig"
-#~ msgstr "Pig"
-
-#~ msgid "Reserved Words"
-#~ msgstr "Rezervētie vārdi"
-
-#~ msgid "Built In Functions"
-#~ msgstr "Iebūvētās funkcijas"
-
-#~ msgid "Boolean values"
-#~ msgstr "Loģiskās vērtības"
-
-#~ msgid "Null"
-#~ msgstr "Null"
-
-#~ msgid "pkg-config"
-#~ msgstr "pkg-config"
-
-#~ msgid "Package Info"
-#~ msgstr "Pakotnes informācija"
-
-#~ msgid "Fuzzy"
-#~ msgstr "Aptuvens"
-
-#~ msgid "Prolog"
-#~ msgstr "Prolog"
-
-#~ msgid "Puppet"
-#~ msgstr "Marionete"
-
-#~ msgid "Resources"
-#~ msgstr "Resursi"
-
-#~ msgid "Parameters"
-#~ msgstr "Parametri"
-
-#~ msgid "Metaparameters"
-#~ msgstr "Metaparametri"
-
-#~ msgid "Functions"
-#~ msgstr "Funkcijas"
-
-#~ msgid "Values"
-#~ msgstr "Vērtības"
-
-#~ msgid "Variables"
-#~ msgstr "Mainīgie"
-
-#~ msgid "Class names"
-#~ msgstr "Klašu nosaukumi"
-
-#~ msgid "Python 3"
-#~ msgstr "Python 3"
-
-#~ msgid "Format"
-#~ msgstr "Formāts"
-
-#~ msgid "Builtin Object"
-#~ msgstr "Iebūvēts objekts"
-
-#~ msgid "Python"
-#~ msgstr "Python"
-
-#~ msgid "String Conversion"
-#~ msgstr "Virkņu pārveidojums"
-
-#~ msgid "Class Name"
-#~ msgstr "Klases nosaukums"
-
-#~ msgid "Decorator"
-#~ msgstr "Dekorators"
-
-#~ msgid "R"
-#~ msgstr "R"
-
-#~ msgid "Reserved Class"
-#~ msgstr "Rezervēta klase"
-
-#~ msgid "Assignment Operator"
-#~ msgstr "Piešķiršanas operators"
-
-#~ msgid "Delimiter"
-#~ msgstr "Atdalītājs"
-
-#~ msgid "Integer Number"
-#~ msgstr "Vesels skaitlis"
-
-#~ msgid "Define"
-#~ msgstr "Definēt"
-
-#~ msgid "Section"
-#~ msgstr "Sadaļa"
-
-#~ msgid "Spec Macro"
-#~ msgstr "Spec makross"
-
-#~ msgid "Directory Macro"
-#~ msgstr "Mapes makross"
-
-#~ msgid "Command Macro"
-#~ msgstr "Komandas makross"
-
-#~ msgid "Conditional Macro"
-#~ msgstr "Nosacījuma makross"
-
-#~ msgid "Other Macro"
-#~ msgstr "Cits makross"
-
-#~ msgid "Flow Conditional"
-#~ msgstr "Plūsmas nosacījums"
-
-#~ msgid "RPM Variable"
-#~ msgstr "RPM mainīgais"
-
-#~ msgid "Switch"
-#~ msgstr "Pārslēgs"
-
-#~ msgid "Email"
-#~ msgstr "E-pasts"
-
-#~ msgid "reStructuredText"
-#~ msgstr "reStructuredText"
-
-#~ msgid "Directive"
-#~ msgstr "Direktīva"
-
-#~ msgid "Ruby"
-#~ msgstr "Ruby"
-
-#~ msgid "Attribute Definition"
-#~ msgstr "Atribūta definīcija"
-
-#~ msgid "Module handler"
-#~ msgstr "Moduļa vadītājs"
-
-#~ msgid "Numeric literal"
-#~ msgstr "Skaitļa literālis"
-
-#~ msgid "Literal"
-#~ msgstr "Literālis"
-
-#~ msgid "Rust"
-#~ msgstr "Rust"
-
-#~ msgid "Scala"
-#~ msgstr "Scala"
-
-#~ msgid "Modifier"
-#~ msgstr "Modifikators"
-
-#~ msgid "Built In"
-#~ msgstr "Iebūvēts"
-
-#~ msgid "XML Tag"
-#~ msgstr "XML tags"
-
-#~ msgid "Scheme"
-#~ msgstr "Scheme"
-
-#~ msgid "Scilab"
-#~ msgstr "Scilab"
-
-#~ msgid "sh"
-#~ msgstr "sh"
-
-#~ msgid "Variable Definition"
-#~ msgstr "Mainīgā definīcija"
-
-#~ msgid "Common Commands"
-#~ msgstr "Kopīgas komandas"
-
-#~ msgid "Subshell"
-#~ msgstr "Apakščaula"
-
-#~ msgid "Standard ML"
-#~ msgstr "Standarta ML"
-
-#~ msgid "Module name, Variant, etc"
-#~ msgstr "Moduļa nosaukums, variants, utt."
-
-#~ msgid "SPARQL"
-#~ msgstr "SPARQL"
-
-#~ msgid "Class"
-#~ msgstr "Klase"
-
-#~ msgid "Individual"
-#~ msgstr "Individuāli"
-
-#~ msgid "Predicate"
-#~ msgstr "Predikāts"
-
-#~ msgid "QName"
-#~ msgstr "QName"
-
-#~ msgid "IRI"
-#~ msgstr "IRI"
-
-#~ msgid "SQL"
-#~ msgstr "SQL"
-
-#~ msgid "No idea what it is"
-#~ msgstr "Nav ne jausmas"
-
-#~ msgid "Sweave"
-#~ msgstr "Sweave"
-
-#~ msgid "Swift"
-#~ msgstr "Swift"
-
-#~| msgid "Builtin Variable"
-#~ msgid "Builtin Value"
-#~ msgstr "Iebūvēta vērtība"
-
-#~| msgid "Control"
-#~ msgid "Compiler Control"
-#~ msgstr "Kompilatora vadīkla"
-
-#~| msgid "Regular Expression"
-#~ msgid "Interpolated Expression"
-#~ msgstr "Interpolēta izteiksme"
-
-#~ msgid "SystemVerilog"
-#~ msgstr "SystemVerilog"
-
-#~ msgid "txt2tags"
-#~ msgstr "txt2tags"
-
-#~ msgid "Option"
-#~ msgstr "Opcija"
-
-#~ msgid "Option Name"
-#~ msgstr "Opcijas nosaukums"
-
-#~ msgid "Section 1"
-#~ msgstr "Sadaļa 1"
-
-#~ msgid "Section 2"
-#~ msgstr "Sadaļa 2"
-
-#~ msgid "Section 3"
-#~ msgstr "Sadaļa 3"
-
-#~ msgid "Section 4"
-#~ msgstr "Sadaļa 4"
-
-#~ msgid "Section 5"
-#~ msgstr "Sadaļa 5"
-
-#~ msgid "Italic"
-#~ msgstr "Slīpraksts"
-
-#~ msgid "Bold"
-#~ msgstr "Treknraksts"
-
-#~ msgid "Verbatim Block"
-#~ msgstr "Burtiskie bloki"
-
-#~ msgid "Tcl"
-#~ msgstr "Tcl"
-
-#~ msgid "Texinfo"
-#~ msgstr "Texinfo"
-
-#~ msgid "Macros"
-#~ msgstr "Makrosi"
-
-#~ msgid "File Attributes"
-#~ msgstr "Datnes atribūti"
-
-#~ msgid "Generated Content"
-#~ msgstr "Ģenerēts saturs"
-
-#~ msgid "Thrift"
-#~ msgstr "Thrift"
-
-#~ msgid "Vala"
-#~ msgstr "Vala"
-
-#~ msgid "VB.NET"
-#~ msgstr "VB.NET"
-
-#~ msgid "Verilog"
-#~ msgstr "Verilog"
-
-#~ msgid "IEEE System Task"
-#~ msgstr "IEEE sistēmas uzdevumi"
-
-#~ msgid "LRM Additional System Task"
-#~ msgstr "LRM papildus sistēmas uzdevumi"
-
-#~ msgid "Gate"
-#~ msgstr "Vārti"
-
-#~ msgid "VHDL"
-#~ msgstr "VHDL"
-
-#~ msgid "XML"
-#~ msgstr "XML"
-
-#~ msgid "XSLT"
-#~ msgstr "XSLT"
-
-#~ msgid "Element"
-#~ msgstr "Elements"
-
-#~ msgid "Yacc"
-#~ msgstr "Yacc"
-
-#~ msgid "token type"
-#~ msgstr "marķiera tips"
-
-#~ msgid "rule"
-#~ msgstr "kārtula"
-
-#~ msgid "YAML"
-#~ msgstr "YAML"
-
-#~ msgid "Block literal"
-#~ msgstr "Bloka literāļi"
-
-#~ msgid "Alias"
-#~ msgstr "Aizstājvārds"
-
-#~ msgid "Map key"
-#~ msgstr "Kartes atslēga"
-
-#~ msgid "Integer"
-#~ msgstr "Vesels skaitlis"
-
-#~ msgid "Floating point"
-#~ msgstr "Peldošā komata skaitlis"
-
-#~ msgid "Kate"
-#~ msgstr "Kate"
-
-#~ msgid "Space"
-#~ msgstr "Atstarpe"
-
-#~ msgid "Tab"
-#~ msgstr "Tabulācija"
-
-#~ msgid "Newline"
-#~ msgstr "Jauna rinda"
-
-#~ msgid "Non Breaking Whitespace"
-#~ msgstr "Bezatdalīšanas atstarpe"
-
-#~ msgid "Leading"
-#~ msgstr "Rindu atstarpes"
-
-#~ msgid "Text"
-#~ msgstr "Teksts"
-
-#~ msgid "Trailing"
-#~ msgstr "Sekojošās"
-
-#~ msgid "Escaped Characters"
-#~ msgstr "Atsoļa rakstzīmes"
-
-#~ msgid "translator-credits"
-#~ msgstr "Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>"
-
-#~ msgid "View"
-#~ msgstr "Skats"
-
-#~ msgid "The view this widget is mapping."
-#~ msgstr "Skats, uz ko attēlojas sīkrīks. "
-
-#~| msgid "File Descriptor"
-#~ msgid "Font Description"
-#~ msgstr "Fonta apraksts"
-
-#~ msgid "The Pango font description to use."
-#~ msgstr "Izmantojamais Pango fonta apraksts."
